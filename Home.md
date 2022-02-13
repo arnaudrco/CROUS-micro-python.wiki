@@ -2,9 +2,13 @@ Welcome to the CROUS-micro-python wiki!
 
 # CROUSmicro-python
 
+Ateliers Numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
 wiki : [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki), [jouets](https://github.com/anumby-source/jouets/wiki), [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) , [festisol](https://github.com/arnaudrco/festisol/wiki), [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki), [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) 
 
-Ateliers Numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) projets niveau 4 pour les ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) 
+# projets niveau 4 
+
+Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) 
 servo-moteur :
 servo.duty(30) butée basse 0°
 servo.duty(122) butée haute 180°
