@@ -12,6 +12,8 @@ Sommaire:
 
 # projets 
 
+[readme](https://github.com/arnaudrco/CROUS-micro-python#readme)
+
 ## faire tourner un servo moteur avec une ligne de commande !
 
 Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) 
@@ -43,6 +45,9 @@ esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 e
 [Montage d'une led multicolore avec un nouveau module esp32-c3](https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-neo)
 
 ## python sur rasberry pico
+
+![image](https://user-images.githubusercontent.com/90700891/191564345-5561b9a7-d225-4d70-b3d6-12c5eac1dadc.png)
+
 
 [Montages en python sur rasberry pico](https://github.com/anumby-source/raspberry-pico)
 
