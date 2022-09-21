@@ -12,12 +12,12 @@ Sommaire:
 
 # projets 
 
+## faire tourner un servo moteur avec une ligne de commande !
+
 Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) 
 
 ![image](https://user-images.githubusercontent.com/90700891/191561828-e5605053-27a2-478b-a89a-efa0267f1a6c.png)
 
-
-esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
 servo-moteur :
 
@@ -29,14 +29,20 @@ essayer une boucle avec un angle négatif servo.duty(10) : le servo va faire des
 
 code en python [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/servo-moteur/servo-moteur.py)
 
-Derniers ajouts
+Pour enregistrer l'interpréteur sur un esp [ici](https://www.lecluse.fr/blog/iot_micropython/installer-micropython-sur-un-esp826632/)
+
+Sur Linux, installer Micropython suivant la dernière version esp8266-20210902-v1.xx.bin
+
+esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
+
+## faire clignoter une led multicolore
 
 [Montage d'une led multicolore avec un nouveau module esp32-c3](https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-neo)
 
-La progression par niveaux des [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) est importante pour aborder des projets de plus en plus ambitieux. Compléter votre boite à outils avec des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs), des [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) en utilisant des [Instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures). Regarder les [Videos](https://github.com/arnaudrco/visio/wiki/Video) et montez vos propres projets pour construire des [jouets](https://github.com/anumby-source/jouets/wiki), refaire les jeux du festival [festisol](https://github.com/arnaudrco/festisol/wiki) et commencer à utiliser les nouveaux [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki). Voulez-vous nous aider à développer d'autres applications ? Commencez un peu de code [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki), participez au [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) Anumbyithub.com/arnaudrco/CROUS-micro-python/blob/main/read-me-esp-C3.pdf)
-
-Autres liens
+## python sur rasberry pico
 
 [Montages en python sur rasberry pico](https://github.com/anumby-source/raspberry-pico)
 
-[Exemples de montages faciles](https://github.com/arnaudrco/exemples)
+La progression par niveaux des [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) est importante pour aborder des projets de plus en plus ambitieux. Compléter votre boite à outils avec des [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs), des [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs) en utilisant des [Instruments de mesure](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures). Regarder les [Videos](https://github.com/arnaudrco/visio/wiki/Video) et montez vos propres projets pour construire des [jouets](https://github.com/anumby-source/jouets/wiki), refaire les jeux du festival [festisol](https://github.com/arnaudrco/festisol/wiki) et commencer à utiliser les nouveaux [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki). Voulez-vous nous aider à développer d'autres applications ? Commencez un peu de code [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki), participez au [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) Anumbyithub.com/arnaudrco/CROUS-micro-python/blob/main/read-me-esp-C3.pdf)
+
+aller plus loin avec des [Exemples de montages faciles](https://github.com/arnaudrco/exemples)
