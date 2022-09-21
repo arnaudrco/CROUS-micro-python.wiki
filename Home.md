@@ -37,6 +37,9 @@ esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 e
 
 ## faire clignoter une led multicolore
 
+![image](https://user-images.githubusercontent.com/90700891/191563844-20fd9733-dfb5-4abb-8dd4-08b39d7a42dd.png)
+
+
 [Montage d'une led multicolore avec un nouveau module esp32-c3](https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-neo)
 
 ## python sur rasberry pico
