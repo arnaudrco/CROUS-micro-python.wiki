@@ -6,8 +6,9 @@ Welcome to the CROUS-micro-python wiki!
 Sommaire:
 
 1. [Ateliers du CROUS](#projets)
-1. [Raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki)
 1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+1. [Raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
 1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
 1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
