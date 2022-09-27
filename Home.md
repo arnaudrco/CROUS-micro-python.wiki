@@ -25,7 +25,11 @@ Sommaire:
 
 ![image](https://user-images.githubusercontent.com/90700891/192459679-fff69088-7235-44be-8eaf-7a2785e6f754.png)
 
-Pour utiliser python, le module doit être programmé : j'utilise micro-python [ici](https://www.framboise314.fr/installer-micropython-sur-esp8266-esp12-nodemcu/) 
+Pour utiliser python, le module doit être programmé : j'utilise micro-python [ici](https://www.framboise314.fr/installer-micropython-sur-esp8266-esp12-nodemcu/) ou [ici](https://www.lecluse.fr/blog/iot_micropython/installer-micropython-sur-un-esp826632/)
+
+Sur Linux, installer Micropython suivant la dernière version esp8266-20210902-v1.xx.bin
+
+esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
 ## faire tourner un servo moteur avec une ligne de commande !
 
@@ -43,12 +47,6 @@ servo.duty(122) butée haute 180°
 essayer une boucle avec un angle négatif servo.duty(10) : le servo va faire des tours complets !
 
 code en python [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/servo-moteur/servo-moteur.py)
-
-Pour enregistrer l'interpréteur sur un esp [ici](https://www.lecluse.fr/blog/iot_micropython/installer-micropython-sur-un-esp826632/)
-
-Sur Linux, installer Micropython suivant la dernière version esp8266-20210902-v1.xx.bin
-
-esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
 ## faire clignoter une led multicolore
 
