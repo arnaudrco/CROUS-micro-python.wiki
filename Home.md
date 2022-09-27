@@ -23,6 +23,10 @@ Sommaire:
 
 # projets 
 
+![image](https://user-images.githubusercontent.com/90700891/192459679-fff69088-7235-44be-8eaf-7a2785e6f754.png)
+
+Pour utiliser python, le module doit être programmé : j'utilise micro-python [ici](https://www.framboise314.fr/installer-micropython-sur-esp8266-esp12-nodemcu/)
+
 [readme](https://github.com/arnaudrco/CROUS-micro-python#readme)
 
 ## faire tourner un servo moteur avec une ligne de commande !
