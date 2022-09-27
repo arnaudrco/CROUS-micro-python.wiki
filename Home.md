@@ -34,7 +34,7 @@ Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) av
 ![image](https://user-images.githubusercontent.com/90700891/191561828-e5605053-27a2-478b-a89a-efa0267f1a6c.png)
 
 
-Le servo-moteur  https://github.com/arnaudrco/exemples/wiki/servomoteurs est commandé en python
+Le [servo-moteur](https://github.com/arnaudrco/exemples/wiki/servomoteurs) est commandé en python
 
 servo.duty(30) butée basse 0°
 
