@@ -43,7 +43,7 @@ Avec un esp8266, la LED interne est connectée sur GPIO 2
    
     led=Pin(2,Pin.OUT)   /* LED interne */
 
-
+    led.value(1)
 
 ![image](https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png)
 
