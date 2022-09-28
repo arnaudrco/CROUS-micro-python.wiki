@@ -48,11 +48,8 @@ while True:
     time.sleep(0.5)
     led.value(0)
     time.sleep(0.5)
-
-  /*read input registor */
-
    
-    led=Pin(2,Pin.OUT)   /* stocké dans status */
+    led=Pin(2,Pin.OUT)   /* LED interne */
 
 
 
