@@ -52,7 +52,7 @@ while True:
   /*read input registor */
 
    
-    st r0, r2, 0   /* stocké dans status */
+    led=Pin(2,Pin.OUT)   /* stocké dans status */
 
 
 
