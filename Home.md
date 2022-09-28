@@ -35,6 +35,10 @@ Le logiciel crée automatique un programme boot.py qui fait clignoter la LED int
 
 ![image](https://user-images.githubusercontent.com/90700891/192722481-f27702ef-8fbe-4f38-9802-07e1f8e61947.png)
 
+Avec un esp8266, la LED interne est connectée sur GPIO 2
+
+![image](https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png)
+
 
 ## faire tourner un servo moteur avec une ligne de commande !
 
