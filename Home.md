@@ -37,6 +37,17 @@ Le logiciel crée automatique un programme boot.py qui fait clignoter la LED int
 
 Avec un esp8266, la LED interne est connectée sur GPIO 2
 
+import time
+from machine import Pin
+led=Pin(2,Pin.OUT)
+ 
+while True:
+    led.value(1)
+    time.sleep(0.5)
+    led.value(0)
+    time.sleep(0.5)
+
+
 ![image](https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png)
 
 
