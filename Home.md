@@ -37,6 +37,10 @@ Le logiciel crée automatique un programme boot.py qui fait clignoter la LED int
 
 Avec un esp8266, la LED interne est connectée sur GPIO 2
 
+
+
+  /* remplacer pin1_last par pin1_status */
+
 import time
 from machine import Pin
 led=Pin(2,Pin.OUT)
@@ -47,44 +51,11 @@ while True:
     led.value(0)
     time.sleep(0.5)
 
-…/…
-
-pin1_check:
-
-  /* remplacer pin1_last par pin1_status */
-
-    move r0, pin1_status
-
-    ld r0, r0, 0
-
-    move r2, pin1_last
-
-    st r0, r2, 0
-
   /*read input registor */
 
-    READ_RTC_REG(RTC_GPIO_IN_REG, RTC_GPIO_IN_NEXT_S, 16)
-
-    move r2, PIN_1_RTC_NUM
-
-    rsh r0, r0, r2
-
-    and r0, r0, 1 /* le bit significatifs est le poids le plus faible */
-
-    move r2, pin1_status
-
+   
     st r0, r2, 0   /* stocké dans status */
 
-    move r2, pin1_last
-
-    ld r2, r2, 0  /* pin_last dans r2 */
-
-    add r0, r0, r2
-
-    and r0, r0, 1
-
-    jump pin2_check, eq
-…/…
 
 
 ![image](https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png)
