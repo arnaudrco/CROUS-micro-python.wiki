@@ -31,6 +31,11 @@ Sur Linux, installer Micropython suivant la dernière version esp8266-20210902-v
 
 esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
+Le logiciel crée automatique un programme boot.py qui fait clignoter la LED interne 
+
+![image](https://user-images.githubusercontent.com/90700891/192722481-f27702ef-8fbe-4f38-9802-07e1f8e61947.png)
+
+
 ## faire tourner un servo moteur avec une ligne de commande !
 
 Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) avec des vidéos [ici](https://github.com/arnaudrco/CROUS-micro-python#readme)
