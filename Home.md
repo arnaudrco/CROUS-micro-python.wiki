@@ -41,7 +41,7 @@ Avec un esp8266, la LED interne est connectée sur GPIO 2
 
     from machine import Pin
    
-    led=Pin(2,Pin.OUT)   /* LED interne */
+    led=Pin(2,Pin.OUT)   
 
     led.value(1)
 
