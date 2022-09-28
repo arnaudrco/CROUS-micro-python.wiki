@@ -29,6 +29,10 @@ Pour utiliser python, le module doit être programmé en micro-python [avec un r
 
 Sur Linux, installer Micropython suivant la dernière version esp8266-20210902-v1.xx.bin
 
+   
+    esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
+
+
 esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
 Le logiciel crée automatique un programme boot.py qui fait clignoter la LED interne 
