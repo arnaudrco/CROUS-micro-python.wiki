@@ -47,7 +47,7 @@ Avec un esp8266, la LED interne est connectée sur GPIO 2 : ce programme allume 
 
 ![image](https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png)
 
-Pour un esp32, amusez vous à utiliser Thonny pour enregistrer micropython [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32-20220618-v1.19.1.bin) en ouvrant la boîte de dialogue
+Pour un esp32, amusez vous à utiliser Thonny pour enregistrer micropython [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32-20220618-v1.19.1.bin) en ouvrant la boîte de dialogue en bas
 
 ![image](https://user-images.githubusercontent.com/90700891/192988079-e3978f57-381f-4b57-9aca-94a6d16c05c9.png)
 
