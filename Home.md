@@ -79,14 +79,11 @@ code en python [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/s
 
 [Montages en python sur rasberry pico](https://github.com/anumby-source/raspberry-pico)
 
-![image](https://user-images.githubusercontent.com/90700891/192981340-45a13656-ec5d-4f7b-9b7c-b834e81a976b.png)
-
 ## Site web programmé en Python
 
 Amusez vous à allumer une lampe avec une interface web
 
-![image](https://user-images.githubusercontent.com/90700891/192981358-91592ecd-8d04-4e68-8560-6e1b1d76a769.png)
-
+![image](https://user-images.githubusercontent.com/90700891/192981340-45a13656-ec5d-4f7b-9b7c-b834e81a976b.png)
 
 ## Répéteur WiFi programmé en Python
 
