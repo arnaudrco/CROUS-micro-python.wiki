@@ -65,9 +65,9 @@ Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) av
 
 Le [servo-moteur](https://github.com/arnaudrco/exemples/wiki/servomoteurs) est commandé en python
 
-servo.duty(30) butée basse 0°
+    servo.duty(30) # butée basse 0°
 
-servo.duty(122) butée haute 180°
+    servo.duty(122) # butée haute 180°
 
 essayer une boucle avec un angle négatif servo.duty(10) : le servo va faire des tours complets !
 
