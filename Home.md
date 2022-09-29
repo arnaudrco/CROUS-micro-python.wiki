@@ -27,7 +27,7 @@ Sommaire:
 
 Mettez un python dans un esp : le module peut être programmé en micro-python [avec un raspberry ici](https://www.framboise314.fr/installer-micropython-sur-esp8266-esp12-nodemcu/) ou [ici](https://www.lecluse.fr/blog/iot_micropython/installer-micropython-sur-un-esp826632/)
 
-Sur Linux, installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.17.bin)
+Sur Linux, installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 19 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.19.bin)
 
    
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
