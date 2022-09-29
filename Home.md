@@ -51,6 +51,9 @@ Pour un esp32, amusez vous à utiliser Thonny pour enregistrer micropython [ici]
 
 ![image](https://user-images.githubusercontent.com/90700891/192988079-e3978f57-381f-4b57-9aca-94a6d16c05c9.png)
 
+Maintenant, vous pouvez allumer la LED bleue de cet esp !
+
+![image](https://user-images.githubusercontent.com/90700891/193066432-0491841f-751c-4c21-ac68-1d4b087b9c36.png)
 
 
 ## faire tourner un servo moteur avec une ligne de commande !
