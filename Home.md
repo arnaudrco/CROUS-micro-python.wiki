@@ -32,6 +32,9 @@ Sur Linux, installez Micropython suivant la dernière version esp8266-20210902-v
    
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
+Sur Windows 
+
+![image](https://user-images.githubusercontent.com/90700891/193312182-a6631a5b-289e-4d03-8a9d-2a139ecef178.png)
 
 Le logiciel crée automatiquement un programme boot.py qui fait clignoter la LED interne 
 
