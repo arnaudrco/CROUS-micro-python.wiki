@@ -27,12 +27,21 @@ Sommaire:
 
 Mettez un python dans un esp : le module peut être programmé en micro-python [avec un raspberry ici](https://www.framboise314.fr/installer-micropython-sur-esp8266-esp12-nodemcu/) ou [ici](https://www.lecluse.fr/blog/iot_micropython/installer-micropython-sur-un-esp826632/)
 
+## Windows 
+
+Avec Windows, j'aime bien utiliser Thonny 
+
+![image](https://user-images.githubusercontent.com/90700891/193312182-a6631a5b-289e-4d03-8a9d-2a139ecef178.png)
+
 ## Linux
 
 Sur Linux, installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 19 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20220618-v1.19.1.bin)
 
-   
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
+
+Je recommande de vérifier que le port USB est ouvert en écriture 
+
+    sudo usermod -a -G dialout <mon-nom-utilisateur>
 
 Le logiciel crée automatiquement un programme boot.py qui fait clignoter la LED interne 
 
@@ -56,10 +65,7 @@ Maintenant, vous pouvez allumer la LED bleue de cet esp !
 
 ![image](https://user-images.githubusercontent.com/90700891/193066432-0491841f-751c-4c21-ac68-1d4b087b9c36.png)
 
-## Windows 
-Sur Windows, j'aime bien utiliser Thonny 
 
-![image](https://user-images.githubusercontent.com/90700891/193312182-a6631a5b-289e-4d03-8a9d-2a139ecef178.png)
 
 ## faire tourner un servo moteur avec une ligne de commande !
 
