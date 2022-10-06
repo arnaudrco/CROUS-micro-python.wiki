@@ -39,7 +39,7 @@ Sur Linux, installez Micropython suivant la dernière version esp8266-20210902-v
 
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
-Je recommande de vérifier que le port USB est ouvert en écriture 
+L'installation échoue si le port USB est déjà utilisé par un autre programme comme auduino. Je peux vérifier que le port USB est ouvert en écriture 
 
     sudo usermod -a -G dialout <mon-nom-utilisateur>
 
