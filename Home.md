@@ -33,7 +33,7 @@ Avec Windows, j'aime bien utiliser Thonny
 
 ![image](https://user-images.githubusercontent.com/90700891/193312182-a6631a5b-289e-4d03-8a9d-2a139ecef178.png)
 
-Amusez vous à installer uPyCraft 
+Amusez vous à installer uPyCraft ou d'autres logiciels Python
 
 ![image](https://user-images.githubusercontent.com/90700891/194524873-9b93b36e-e422-416a-9d6e-82a16b4859bd.png)
 
@@ -49,10 +49,10 @@ installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la
 
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
-L'installation échoue si le port USB est déjà utilisé par un autre programme comme auduino. Si l'installation est faite en mode portable, je peux vérifier que le groupe dialout est créé , et déclarer le port USB est ouvert en écriture
+L'installation échoue si le port USB est déjà utilisé par un autre programme comme arduino. Si l'installation est faite en mode portable, je peux vérifier que le groupe dialout est créé , et déclarer le port USB est ouvert en écriture si une erreur apparaît ttyxxx
 
     sudo usermod -a -G dialout <mon-nom-utilisateur>
-    chmod +rw /dev/ttyxxx
+    sudo chmod a+rw /dev/ttyACM0
 
 Le logiciel crée automatiquement un programme boot.py qui fait clignoter la LED interne 
 
