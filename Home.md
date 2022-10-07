@@ -45,11 +45,11 @@ uPyCraft est une version téléchargeable au format appimage : je lui donne les 
 ![image](https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png)
 
 
-installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 19 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20220618-v1.19.1.bin). L'installation
+installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20220618-v1.17.bin). L'installation
 
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
-L'installation échoue si le port USB est déjà utilisé par un autre programme comme arduino. Si l'installation est faite en mode portable, je peux vérifier que le groupe dialout est créé , et déclarer le port USB est ouvert en écriture si une erreur apparaît ttyxxx
+L'installation échoue si le port USB est déjà utilisé par un autre programme comme une console arduino ouverte par ailleurs. Si l'installation est faite en mode portable, je peux vérifier que le groupe dialout est créé , et déclarer le port USB est ouvert en écriture si une erreur apparaît ttyxxx. Mais heureusement cette installation est faite en installant complètement l'interface de développement (IDE) arduino
 
     sudo usermod -a -G dialout <mon-nom-utilisateur>
     sudo chmod a+rw /dev/ttyACM0
