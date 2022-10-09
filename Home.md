@@ -67,6 +67,8 @@ Avec un esp8266, la LED interne est connectée sur GPIO 2 : ce programme allume 
 
     led.value(1)
 
+code en python [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/clignote.py)
+
 ![image](https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png)
 
 Pour un esp32, amusez vous à utiliser Thonny pour enregistrer micropython [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32-20220618-v1.19.1.bin) en ouvrant la boîte de dialogue en bas
@@ -116,7 +118,9 @@ Amusez vous à allumer une lampe avec une interface web
 
 ![image](https://user-images.githubusercontent.com/90700891/192981340-45a13656-ec5d-4f7b-9b7c-b834e81a976b.png)
 
-La page HTML affichée est déclarée 
+code en python [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/boot.py)
+
+La page web est écrite en langage lisible sur n'importe que navigateur en HMTL 
 
     html = """<html><head> <title>ESP Web Server</title> <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="data:,"> <style>html{font-family: Helvetica; display:inline-block; margin: 0px auto; text-align: center;}
