@@ -52,6 +52,9 @@ Amusez vous à installer Mu
 
 ![image](https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png)
 
+Choisissez le mode esp
+![image](https://user-images.githubusercontent.com/90700891/194857119-1aa9f1ab-05f5-47e5-b336-2834861499b0.png)
+
 cliquez sur lancer
 ![image](https://user-images.githubusercontent.com/90700891/194855991-68383103-763a-43ce-9da5-3ef0cea5c2dd.png)
 
