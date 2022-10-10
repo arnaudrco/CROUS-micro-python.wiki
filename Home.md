@@ -34,9 +34,10 @@ Avec Windows, j'aime bien utiliser Thonny
 
 ![image](https://user-images.githubusercontent.com/90700891/193312182-a6631a5b-289e-4d03-8a9d-2a139ecef178.png)
 
-Amusez vous à installer uPyCraft ou d'autres logiciels Python
+Amusez vous à installer uPyCraft 
 
 ![image](https://user-images.githubusercontent.com/90700891/194524873-9b93b36e-e422-416a-9d6e-82a16b4859bd.png)
+
 
 
 ## Linux
@@ -45,6 +46,9 @@ uPyCraft est une version téléchargeable au format appimage : je lui donne les 
 
 ![image](https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png)
 
+Amusez vous à installer Mu
+
+![image](https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png)
 
 installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20220618-v1.17.bin). L'installation
 
