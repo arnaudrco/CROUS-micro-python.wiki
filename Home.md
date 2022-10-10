@@ -48,11 +48,12 @@ uPyCraft est une version téléchargeable au format appimage : je lui donne les 
 
 ![image](https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png)
 
-Amusez vous à installer Mu et cliquez sur lancer
-![image](https://user-images.githubusercontent.com/90700891/194855991-68383103-763a-43ce-9da5-3ef0cea5c2dd.png)
-
+Amusez vous à installer Mu 
 
 ![image](https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png)
+
+cliquez sur lancer
+![image](https://user-images.githubusercontent.com/90700891/194855991-68383103-763a-43ce-9da5-3ef0cea5c2dd.png)
 
 installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.17.bin). L'installation
 
