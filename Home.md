@@ -52,7 +52,8 @@ Amusez vous à installer Mu
 
 ![image](https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png)
 
-Choisissez le mode esp
+Choisissez le mode ESP micropython
+
 ![image](https://user-images.githubusercontent.com/90700891/194857119-1aa9f1ab-05f5-47e5-b336-2834861499b0.png)
 
 cliquez sur lancer
