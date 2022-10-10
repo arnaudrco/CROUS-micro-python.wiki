@@ -50,7 +50,7 @@ Amusez vous à installer Mu
 
 ![image](https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png)
 
-installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20220618-v1.17.bin). L'installation
+installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.17.bin). L'installation
 
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
