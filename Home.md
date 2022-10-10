@@ -43,6 +43,8 @@ Amusez vous à installer uPyCraft
 ## Linux
 
 uPyCraft est une version téléchargeable au format appimage : je lui donne les droits pour s'exécuter
+![image](https://user-images.githubusercontent.com/90700891/194856655-8eac8e8c-a61f-461b-b305-25442e88511a.png)
+
 
 ![image](https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png)
 
