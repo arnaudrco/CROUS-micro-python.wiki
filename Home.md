@@ -134,7 +134,7 @@ Amusez vous à allumer une lampe avec une interface web
 
 code en python [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/boot.py)
 
-La page web est écrite en langage lisible sur n'importe que navigateur en HMTL 
+La page web est écrite en langage lisible sur n'importe que navigateur en HMTL. Cela parait compliqué. Le HTML (HyperText Markup Language) est un langage utilisant des balises. Ici, nous ouvrons une page par la balise <html> et nous la fermons par </html>.  Il permet de créer et structurer des pages Web. Par définition, toutes les pages Web utilisent le format HTML.
 
     html = """<html><head> <title>ESP Web Server</title> <meta name="viewport" content="width=device-width, initial-scale=1">
     <link rel="icon" href="data:,"> <style>html{font-family: Helvetica; display:inline-block; margin: 0px auto; text-align: center;}
