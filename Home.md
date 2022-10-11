@@ -26,7 +26,7 @@ Sommaire:
 
 ![image](https://user-images.githubusercontent.com/90700891/192459679-fff69088-7235-44be-8eaf-7a2785e6f754.png)
 
-Mettez un python dans un esp : le module peut être programmé en micro-python 
+Mettez un python dans un esp : le module peut être programmé en micro-python et elle répond en ouvrant une console arduino. Les environnements de développement sont très sympathiques en Python : Thonny, Mu ou uPyCraft.
 
 ## Windows 
 
@@ -48,7 +48,7 @@ uPyCraft est une version téléchargeable au format appimage : je lui donne les 
 
 ![image](https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png)
 
-Amusez vous à installer Mu 
+Amusez vous à installer Mu. Il n'y a pas de bouton d’arrêt d'urgence comme pour uPyCraft mais il est très pratique pour les débutants avec une jolie mise en forme ! 
 
 ![image](https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png)
 
