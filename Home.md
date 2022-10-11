@@ -48,7 +48,8 @@ uPyCraft est une version téléchargeable au format appimage : je lui donne les 
 
 ![image](https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png)
 
-Amusez vous à installer Mu. Il n'y a pas de bouton d’arrêt d'urgence comme pour uPyCraft mais il est très pratique pour les débutants. Appuyez sur tidy ![image](https://user-images.githubusercontent.com/90700891/195032682-372afc03-9d2b-4f18-9802-4540bf92dd11.png) pour une jolie mise en forme ! 
+Amusez vous à installer Mu. Il n'y a pas de bouton d’arrêt d'urgence comme pour uPyCraft mais il est très pratique pour les débutants. Appuyez sur tidy ![image](https://user-images.githubusercontent.com/90700891/195032682-372afc03-9d2b-4f18-9802-4540bf92dd11.png) pour une jolie mise en forme ou vérifier![image](https://user-images.githubusercontent.com/90700891/195033119-f3bb60ab-2a12-4c46-99dc-213db3db3dd5.png)
+ ! 
 
 ![image](https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png)
 
