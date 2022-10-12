@@ -148,4 +148,4 @@ La page web est écrite en langage lisible sur n'importe que navigateur en HMTL.
 
 Répéteur WiFi programmé en Python est [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
 
-aller plus loin avec des [Exemples de montages faciles](https://github.com/arnaudrco/exemples) et le cours micro python de Chris [ici](https://github.com/anumby-source/developpements_arduino/blob/main/microPython.pptx)
+aller plus loin avec des [Exemples de montages faciles](https://github.com/arnaudrco/exemples) et le cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
