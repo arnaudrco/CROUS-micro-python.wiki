@@ -1,4 +1,4 @@
-Pour les esp, les pins (GPIO) sont notées Dxx
+Pour certains esp (NodeMCU) les pins (GPIO) sont notées en Dxx
 
 # Tableau de correspondance DATA > GPIO  
 
@@ -19,3 +19,4 @@ D8 15
 
 ![image](https://user-images.githubusercontent.com/90700891/196109334-f2a510ad-f51b-45c1-82aa-784a641617de.png)
 
+Les NodeMCU sont préprogrammés en langage LUA. Les premières broches sont réservées. GPIO0 par exemple sert à rentrer en mode spécial pour mettre à jour la mémoire de démarrage (boot)
