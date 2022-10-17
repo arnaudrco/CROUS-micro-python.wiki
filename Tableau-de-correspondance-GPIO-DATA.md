@@ -4,6 +4,15 @@ Pour les esp, les pins (GPIO) sont notées Dxx
 
 ![image](https://user-images.githubusercontent.com/90700891/196106712-778e6e06-3c43-4668-b9cd-dabff615ba1b.png)
 
+D0     16
+D1
+D2
+D3
+D4
+D5
+D6
+D7
+D8
 
 ![image](https://user-images.githubusercontent.com/90700891/196106527-d62c9339-e80b-4d7a-b06a-9f89d60a0da2.png)
 
