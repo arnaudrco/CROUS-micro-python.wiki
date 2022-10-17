@@ -2,6 +2,9 @@ Pour les esp, les pins (GPIO) sont notées Dxx
 
 # Tableau de correspondance GPIO DATA esp8266
 
+![image](https://user-images.githubusercontent.com/90700891/196106712-778e6e06-3c43-4668-b9cd-dabff615ba1b.png)
+
+
 ![image](https://user-images.githubusercontent.com/90700891/196106527-d62c9339-e80b-4d7a-b06a-9f89d60a0da2.png)
 
 
