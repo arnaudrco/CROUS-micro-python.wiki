@@ -61,7 +61,7 @@ Choisissez le mode ESP micropython
 cliquez sur lancer
 ![image](https://user-images.githubusercontent.com/90700891/194855991-68383103-763a-43ce-9da5-3ef0cea5c2dd.png)
 
-installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.17.bin). L'installation
+installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.17.bin). Version pour esp32 [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32-20220618-v1.19.1.bin)
 
     esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin
 
