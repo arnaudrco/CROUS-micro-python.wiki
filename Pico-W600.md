@@ -189,4 +189,4 @@ For a list of available modules, type help('modules')
 >>> led.value(0)
 
 
->>> 
+aller plus loin avec des [Exemples de montages faciles](https://github.com/arnaudrco/exemples) et le cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
