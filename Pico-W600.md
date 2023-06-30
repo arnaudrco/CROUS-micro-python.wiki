@@ -2,6 +2,17 @@
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/b210428d-7e63-4b0e-b786-af91b7430a24)
 
+# faire clignoter la LED interne
+
+     from machine import Pin
+     import time
+     led = Pin(Pin.PB_06, Pin.OUT, Pin.PULL_FLOATING)
+     while True:
+         led.value(1)
+         time.sleep(0.2)
+         led.value(0)
+         time.sleep(0.2)
+
 # connexion internet
 
      import easyw600
