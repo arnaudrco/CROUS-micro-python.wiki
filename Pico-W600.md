@@ -19,6 +19,8 @@ le nouveau processeur W600 est économique, peu puissant avec 1Mo de mémoire ma
 
 # connexion internet
 
+la bibliothèque easyw600 est très intéressante
+
      import easyw600
      easyw600.connect("NAME OF ACCESS POINT","PASSWORD")
 
