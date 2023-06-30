@@ -1,3 +1,11 @@
+# un switch WIFI pour une installation de domotique
+ 
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/a58b7ac8-ec8a-45a8-98c1-2d1b957f6137)
+
+https://sigmdel.ca/michel/ha/w600/first_look_w600_en.html
+
+# essai avec le microPython livré en usine
+
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/37ca1403-fec6-4037-9e3f-4757d19a7606)
 
 avec un bouton 
