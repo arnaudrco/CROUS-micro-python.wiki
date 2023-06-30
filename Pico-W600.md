@@ -1,5 +1,8 @@
-
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/37ca1403-fec6-4037-9e3f-4757d19a7606)
+
+avec un bouton 
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/96e0e9e5-fec6-473a-9005-e70448976939)
 
 J'ai utilisé le mode d'emploi du constructeur [ici]( https://www.wemos.cc/en/latest/tutorials/w600/get_started_with_micropython_w600.html)
 
