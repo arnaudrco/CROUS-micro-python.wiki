@@ -1,6 +1,10 @@
 # un switch WIFI 
 
 un switch WIFI pour une installation de domotique
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/3e12bb48-3d57-4708-9d06-1663a3828dc5)
+
+# un serveur WIFI
  
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/a58b7ac8-ec8a-45a8-98c1-2d1b957f6137)
 
