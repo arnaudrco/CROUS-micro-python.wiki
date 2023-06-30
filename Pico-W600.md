@@ -1,31 +1,11 @@
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/37ca1403-fec6-4037-9e3f-4757d19a7606)
 
- __            __
+J'ai utilisé le mode d'emploi du constructeur [ici]( https://www.wemos.cc/en/latest/tutorials/w600/get_started_with_micropython_w600.html)
 
+j'utilise l'interface arduino pour allumer la LED interne 
 
-    \ \    /\    / /
-
-
-     \ \  /  \  / /
-
-
-      \ \/ /\ \/ / 
-
-
-       \  /  \  /
-
-
-       / /\  / /\ 
-
-
-      / /\ \/ /\ \ 
-
-
-     / /  \  /  \ \ 
-
-
-    /_/    \/    \_\ 
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/920d52c0-d7c0-4cc9-85f5-70c8e139f674)
 
 
 MicroPython v1.10-282-g6a9b3cb-dirty on 2019-09-17; WinnerMicro module with W600
