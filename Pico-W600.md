@@ -7,6 +7,19 @@
      import easyw600
      easyw600.connect("NAME OF ACCESS POINT","PASSWORD")
 
+# création d'un point d'accès internet
+
+     import easyw600
+     easyw600.createap()
+
+# création d'un serveur ftp
+
+     import easyw600
+     easyw600.ftpserver()
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/cd9809f3-299e-4ebf-9deb-7636824f7696)
+
+
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/a7cf19b7-4fb9-481b-bdf1-4210803c246d)
 
 
