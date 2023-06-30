@@ -1,3 +1,7 @@
+# interface
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/b210428d-7e63-4b0e-b786-af91b7430a24)
+
 # un switch WIFI 
 
 un switch WIFI pour une installation de domotique [ici](https://sigmdel.ca/michel/ha/w600/first_look_w600_en.html)
