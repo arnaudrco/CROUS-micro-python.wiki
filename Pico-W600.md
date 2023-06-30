@@ -4,6 +4,9 @@
 
 # connexion internet
 
+     import easyw600
+     easyw600.connect("NAME OF ACCESS POINT","PASSWORD")
+
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/a7cf19b7-4fb9-481b-bdf1-4210803c246d)
 
 
