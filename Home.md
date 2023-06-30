@@ -149,4 +149,99 @@ La page web est écrite en langage lisible sur n'importe que navigateur en HMTL.
 
 Répéteur WiFi programmé en Python est [ici](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
 
+# Pico W600
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/55ca6c3a-b4e2-4d5b-94c1-bda2e71c88f8)
+
+
+ __            __
+
+    \ \    /\    / /
+
+     \ \  /  \  / /
+
+      \ \/ /\ \/ / 
+
+       \  /  \  /
+
+       / /\  / /\ 
+
+      / /\ \/ /\ \ 
+
+     / /  \  /  \ \ 
+
+    /_/    \/    \_\ 
+
+MicroPython v1.10-282-g6a9b3cb-dirty on 2019-09-17; WinnerMicro module with W600
+
+Type "help()" for more information.
+
+>>> from machine import Pin
+
+>>> led = Pin(Pin.PA_00, Pin.OUT, Pin.PULL_FLOATING)
+
+>>> led.value(1)
+
+>>> led.value(0)
+
+>>> led.value(1)
+
+>>> led.value(0)
+
+>>> help()
+
+Welcome to MicroPython on the W600!
+
+For generic online docs please visit http://docs.micropython.org/
+
+For access to the hardware use the 'machine' module:
+
+import machine
+
+pb26 = machine.Pin(machine.Pin.PB_26, machine.Pin.OUT, machine.Pin.PULL_DOWN)
+
+pb26.value(1)
+
+pb27 = machine.Pin(machine.Pin.PB_27, machine.Pin.IN, machine.Pin.PULL_UP)
+
+print(pb27.value())
+
+Basic WiFi configuration:
+
+import network
+
+sta_if = network.WLAN(network.STA_IF)
+
+sta_if.active(True)
+
+sta_if.scan()                             # Scan for available access points
+
+sta_if.connect("<AP_name>", "<password>") # Connect to an AP
+
+sta_if.isconnected()                      # Check for successful connection
+
+Control commands:
+
+  CTRL-A        -- on a blank line, enter raw REPL mode
+
+  CTRL-B        -- on a blank line, enter normal REPL mode
+
+  CTRL-C        -- interrupt a running program
+
+  CTRL-D        -- on a blank line, do a soft reset of the board
+
+  CTRL-E        -- on a blank line, enter paste mode
+
+For further help on a specific object, type help(obj)
+
+For a list of available modules, type help('modules')
+
+>>> led.value(0)
+
+>>> led.value(1)
+
+>>> led.value(0)
+
+>>> 
+
 aller plus loin avec des [Exemples de montages faciles](https://github.com/arnaudrco/exemples) et le cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
