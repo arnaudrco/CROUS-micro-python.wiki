@@ -34,6 +34,10 @@ le nouveau processeur W600 est économique, peu puissant avec 1Mo de mémoire ma
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/cd9809f3-299e-4ebf-9deb-7636824f7696)
 
+Les transferts de fichiers sont possibles : ici, j'ai pris Filezilla sous Linux
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/760b758f-3a64-4869-a6b2-187ce09b895c)
+
 # un switch WIFI 
 
 un switch WIFI pour une installation de domotique [ici](https://sigmdel.ca/michel/ha/w600/first_look_w600_en.html)
