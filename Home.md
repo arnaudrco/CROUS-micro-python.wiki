@@ -12,6 +12,7 @@ Sommaire:
 1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
 1. [Serveur Web en micropython](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web)
 1. [Répéteur WiFi](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
+1. [Pico W600](https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600)
 1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
 1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
