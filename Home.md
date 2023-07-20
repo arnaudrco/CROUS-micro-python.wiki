@@ -13,6 +13,8 @@ Capteur ultrason sur esp8266 [ici](https://randomnerdtutorials.com/micropython-h
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/788520b0-c878-49b1-aeb9-950e54c6e236)
 
+code sur esp8266 [ici](https://raw.githubusercontent.com/RuiSantosdotme/Random-Nerd-Tutorials/master/Projects/ESP-MicroPython/HCSR04/hcsr04.py)
+
 # projets 
 
 ![image](https://user-images.githubusercontent.com/90700891/192459679-fff69088-7235-44be-8eaf-7a2785e6f754.png)
