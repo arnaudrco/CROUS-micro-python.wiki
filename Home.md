@@ -3,26 +3,15 @@ Welcome to the CROUS-micro-python wiki!
 # CROUS micro-python
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-Sommaire:
+# Ultrason
 
-1. [Ateliers du CROUS](#projets)
-1. [Tableau de correspondance GPIO DATA](https://github.com/arnaudrco/CROUS-micro-python/wiki/Tableau-de-correspondance-GPIO-DATA)
-1. [Raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki)
-1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
-1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
-1. [Serveur Web en micropython](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web)
-1. [Répéteur WiFi](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
-1. [Pico W600](https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600)
-1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
-1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
-1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
-1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
-1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
-1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
-1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
+Capteur ultrason sur esp32 [ici](https://randomnerdtutorials.com/micropython-hc-sr04-ultrasonic-esp32-esp8266/)
 
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/42ec452a-1728-4942-87b6-da98b14327d3)
 
-***
+Capteur ultrason sur esp8266 [ici](https://randomnerdtutorials.com/micropython-hc-sr04-ultrasonic-esp32-esp8266/)
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/788520b0-c878-49b1-aeb9-950e54c6e236)
 
 # projets 
 
@@ -157,5 +146,24 @@ Exemple de montage d'un W600
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36761133-4650-4460-b8b7-7185f3594e96)
  
 https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600
+
+
+Pages connexes :
+
+1. [Ateliers du CROUS](#projets)
+1. [Tableau de correspondance GPIO DATA](https://github.com/arnaudrco/CROUS-micro-python/wiki/Tableau-de-correspondance-GPIO-DATA)
+1. [Raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [développement IA en python](https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python)
+1. [Développements de code anumby](https://github.com/anumby-source/developpements_raspberry)
+1. [Serveur Web en micropython](https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web)
+1. [Répéteur WiFi](https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python)
+1. [Pico W600](https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600)
+1. [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+1. [Afficheurs](https://github.com/arnaudrco/exemples/wiki/Les-afficheurs)
+1. [Actionneurs](https://github.com/arnaudrco/exemples/wiki/servomoteurs)
+1. [Instruments](https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures)
+1. [Processeur](https://github.com/anumby-source/raspberry-pico/wiki)
+1. [Visio](https://github.com/arnaudrco/visio/wiki/Visio)
+1. [Video](https://github.com/arnaudrco/visio/wiki/Video)
 
 aller plus loin avec des [Exemples de montages faciles](https://github.com/arnaudrco/exemples) et le cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
