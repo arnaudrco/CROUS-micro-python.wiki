@@ -1,10 +1,8 @@
 # Projets arduino uno
 
-## caméléon
+Le modèle arduino uno est mon préféré : faites un [caméléon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on) qui adopte la couleur de la surface sur lequel il est posé !
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/92f0f243-8a35-4858-af87-b9a1e6e7ad33)
-
-https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on
 
 # Projets arduino nano
 
