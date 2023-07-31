@@ -2,18 +2,21 @@
 
 # archive des montages 
 
-Les codes des montages sont archivés dans un répertoire en vrac. Pour les montages sans soudure, j'ai utilisé le terme "board" suivi du nom des composants
+Les codes des montages sont archivés dans un [répertoire](https://github.com/anumby-source/jouets) en vrac. Pour les montages sans soudure, j'ai utilisé le terme "board" suivi du nom des composants
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/7f4d29db-525f-495b-8d56-f2c7c9346cfe)
 
-Le répertoire est dans le dépot jouets
+Le répertoire est dans le dépôt jouets
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36c69634-1de1-492c-b991-c5fa974e8059)
 
-En prenant le programme
+En prenant le programme, j'ai la license d'utilisation suivi des définitions des pin
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/54bea345-9715-4f6e-a4c3-40a242e7b50f)
 
+Certains noms sont peu explicite : 5110 est utilisé pour l'afficheur Nokia 5110. De nombreux composants sont très peu gourmands en énergie : nous les alimentons directement avec les sorties arduino ou esp ! 
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/0fa3a82d-4d65-4ec9-a617-c8d0a5f52b99)
 
 
 # Projets arduino uno
