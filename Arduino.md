@@ -10,13 +10,17 @@ Le répertoire est dans le dépôt jouets
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36c69634-1de1-492c-b991-c5fa974e8059)
 
-En prenant le programme, j'ai la license d'utilisation suivi des définitions des pin
+En prenant le programme, j'ai la license d'utilisation suivi des définitions des pins
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/54bea345-9715-4f6e-a4c3-40a242e7b50f)
 
 Certains noms sont peu explicite : 5110 est utilisé pour l'afficheur Nokia 5110. De nombreux composants sont très peu gourmands en énergie : nous les alimentons directement avec les sorties arduino ou esp ! 
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/0fa3a82d-4d65-4ec9-a617-c8d0a5f52b99)
+
+Les bibliothèques ne sont pas toujours stables. Elles sont à recopier en version compressée zip ou à enregistrer en utilisant arduino >> outils >> gérer les bibliothèques
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/30242cf6-0877-42fa-8fc2-37ed009f1e78)
 
 
 # Projets arduino uno
