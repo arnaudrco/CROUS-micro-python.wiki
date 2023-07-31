@@ -1,5 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# archive des montages 
+
+Les codes des montages sont archivés dans un répertoire en vrac. Pour les montages sans soudure, j'ai utilisé le terme "board" suivi du nom des composants
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/7f4d29db-525f-495b-8d56-f2c7c9346cfe)
+
+Le répertoire est dans le dépot jouets
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36c69634-1de1-492c-b991-c5fa974e8059)
+
+En prenant le programme
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/54bea345-9715-4f6e-a4c3-40a242e7b50f)
+
+
+
 # Projets arduino uno
 
 Le modèle arduino uno est mon préféré : faites un [caméléon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on) qui adopte la couleur de la surface sur lequel il est posé !
