@@ -1,28 +1,5 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-# archive des montages 
-
-Les codes des montages sont archivés dans un [répertoire](https://github.com/anumby-source/jouets) en vrac. Pour les montages sans soudure, j'ai utilisé le terme "board" suivi du nom des composants
-
-![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/7f4d29db-525f-495b-8d56-f2c7c9346cfe)
-
-Le répertoire est dans le dépôt jouets
-
-![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36c69634-1de1-492c-b991-c5fa974e8059)
-
-En prenant le programme, j'ai la license d'utilisation suivi des définitions des pins
-
-![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/54bea345-9715-4f6e-a4c3-40a242e7b50f)
-
-Certains noms sont peu explicite : 5110 est utilisé pour l'afficheur Nokia 5110. De nombreux composants sont très peu gourmands en énergie : nous les alimentons directement avec les sorties arduino ou esp ! 
-
-![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/0fa3a82d-4d65-4ec9-a617-c8d0a5f52b99)
-
-Les bibliothèques ne sont pas toujours stables. Elles sont à recopier en version compressée zip ou à enregistrer en utilisant arduino >> outils >> gérer les bibliothèques
-
-![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/30242cf6-0877-42fa-8fc2-37ed009f1e78)
-
-
 # Projets arduino uno
 
 Le modèle arduino uno est mon préféré : faites un [caméléon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on) qui adopte la couleur de la surface sur lequel il est posé !
@@ -43,6 +20,29 @@ A réaliser dans le wiki [Domotique](https://github.com/arnaudrco/exemples/wiki/
 Nous obtenons une lampe connectée 
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/76c0e34e-324a-4fd4-881a-05fcda987a48)
+
+
+# archive des montages 
+
+Les codes des montages sont archivés dans un [répertoire](https://github.com/anumby-source/jouets) en vrac. Pour les montages sans soudure, j'ai utilisé le terme "board" suivi du nom des composants
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/7f4d29db-525f-495b-8d56-f2c7c9346cfe)
+
+Le répertoire est dans le dépôt jouets
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36c69634-1de1-492c-b991-c5fa974e8059)
+
+En prenant le programme, j'ai la licence d'utilisation suivi des définitions des pins
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/54bea345-9715-4f6e-a4c3-40a242e7b50f)
+
+Certains noms sont peu explicites : 5110 est utilisé pour l'afficheur Nokia 5110. De nombreux composants sont très peu gourmands en énergie : nous les alimentons directement avec les sorties arduino ou esp ! 
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/0fa3a82d-4d65-4ec9-a617-c8d0a5f52b99)
+
+Les bibliothèques ne sont pas toujours stables. Elles sont à recopier en version compressée zip ou à enregistrer en utilisant arduino >> outils >> gérer les bibliothèques
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/30242cf6-0877-42fa-8fc2-37ed009f1e78)
 
 1. [ Domotique / Énergie / Objets connectés](https://github.com/arnaudrco/exemples/wiki/Domotique)
 1. [Lampe connectée](https://github.com/arnaudrco/exemples/wiki/Une-lampe-connect%C3%A9e-LED-multicolore)
