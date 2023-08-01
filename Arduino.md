@@ -1,5 +1,35 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
+# le monde arduino
+
+## une multitude de bibliothèques
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/0b65fe50-a625-4370-bc1e-639dd0047ac8)
+
+## Des composants multiples
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/5cd9b8c3-09ce-4d90-be7a-6048a3dae786)
+
+## Allumer des LEDs
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/a4bb9b4e-eb91-4d4f-8792-412affbbc5b8)
+
+## Afficher sans consommer
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/629f63bc-c171-4576-86ed-ab1107243e02)
+
+## Des circuits pour mesurer
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/42e13c87-00ee-4700-a3b5-829822760c1f)
+
+## Peser : réparation d’une balance de ménage à piles
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/97fbccd1-b3c4-420b-bce4-09ff4415a078)
+
+J'ai réalisé un prototype numérique
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/2a5383f7-e06d-4e63-934d-c9918d4bbdeb)
+
 # Projets arduino uno
 
 Le modèle arduino uno est mon préféré : faites un [caméléon](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on) qui adopte la couleur de la surface sur lequel il est posé !
