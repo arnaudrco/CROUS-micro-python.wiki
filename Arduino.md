@@ -2,6 +2,18 @@
 
 # le monde arduino
 
+## une famille de micro-ordinateurs
+
+plein de cartes différentes sont gérés par le même environnement "arduino IDE"
+
+https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+
+Une fois installée, je choisis la carte
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/2072782d-3094-41ce-92e0-f7be3af52c33)
+
+
+
 ## une multitude de bibliothèques
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/0b65fe50-a625-4370-bc1e-639dd0047ac8)
