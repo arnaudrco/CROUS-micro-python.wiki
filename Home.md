@@ -30,7 +30,7 @@ code sur esp8266 [ici](https://raw.githubusercontent.com/RuiSantosdotme/Random-N
 
 Mettez un python dans un esp : le module peut être programmé en micro-python et elle répond en ouvrant une console arduino. Les environnements de développement sont très sympathiques en Python : Thonny, Mu ou uPyCraft.
 
-## Windows 
+## avec Windows 
 
 Avec Windows, j'aime bien utiliser Thonny 
 
@@ -42,7 +42,7 @@ Amusez vous à installer uPyCraft
 
 
 
-## Linux
+## avec Linux
 
 uPyCraft est une version téléchargeable au format appimage : je lui donne les droits pour s'exécuter
 ![image](https://user-images.githubusercontent.com/90700891/194856655-8eac8e8c-a61f-461b-b305-25442e88511a.png)
