@@ -121,13 +121,6 @@ code en python [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/s
 
 [Montage d'une led multicolore avec un nouveau module esp32-c3](https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-neo)
 
-## python sur rasberry pico
-
-![image](https://user-images.githubusercontent.com/90700891/191564345-5561b9a7-d225-4d70-b3d6-12c5eac1dadc.png)
-
-
-[Montages en python sur rasberry pico](https://github.com/anumby-source/raspberry-pico)
-
 ## Site web programmé en Python
 
 Amusez vous à allumer une lampe avec une interface web
