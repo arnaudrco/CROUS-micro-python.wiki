@@ -4,9 +4,13 @@
 
 ## une famille de micro-ordinateurs
 
-plein de cartes différentes sont gérés par le même environnement "arduino IDE"
+Beaucoup de cartes différentes sont gérés par le même environnement "arduino IDE" ; je peux changer la carte en utilisant pour rasberry pico :
 
-https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+    https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+
+Pour installer le clone nano 3 de la carte arduino nano V3.0 :
+
+    https://raw.githubusercontent.com/dbuezas/lgt8fx/master/package_lgt8fx_index.json
 
 Une fois installée, je choisis la carte
 
