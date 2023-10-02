@@ -2,7 +2,7 @@
 
 # le monde arduino
 
-## une famille de micro-ordinateurs
+## une famille de cartes
 
 Beaucoup de cartes différentes sont gérés par le même environnement "arduino IDE" ; je peux changer la carte en utilisant pour rasberry pico :
 
