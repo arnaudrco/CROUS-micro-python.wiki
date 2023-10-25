@@ -8,10 +8,10 @@ le nouveau processeur W600 est économique, peu puissant avec 1Mo de mémoire ma
 
 # faire clignoter la LED interne
 
-     from machine import Pin
-     import time
-     led = Pin(Pin.PB_06, Pin.OUT, Pin.PULL_FLOATING)
-     while True:
+    from machine import Pin
+    import time
+    led = Pin(Pin.PA_00, Pin.OUT, Pin.PULL_FLOATING)
+    while True:
          led.value(1)
          time.sleep(0.2)
          led.value(0)
