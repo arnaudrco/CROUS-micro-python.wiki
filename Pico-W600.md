@@ -194,5 +194,11 @@ For a list of available modules, type help('modules')
 
 >>> led.value(0)
 
+# référence
+
+![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/bc2473ed-3df5-4bc2-aedb-0f03a6a1f9c9)
+
+https://sigmdel.ca/michel/ha/w600/second_look_w600_en.html
+
 
 aller plus loin avec des [Exemples de montages faciles](https://github.com/arnaudrco/exemples) et le cours micro python de Chris [ici](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx)
