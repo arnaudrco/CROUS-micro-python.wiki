@@ -10,6 +10,11 @@ L'univers [Arduino](https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino
 
 # micro-python
 
+Gilles donne un cours de micro-python en utilisant un mini esp32 C3
+
+![image](https://github.com/user-attachments/assets/a7e8d7ae-e281-4a10-b99e-21a311270131)
+
+
 ## Ultrason
 
 Capteur ultrason sur esp32 [ici](https://randomnerdtutorials.com/micropython-hc-sr04-ultrasonic-esp32-esp8266/)
