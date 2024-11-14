@@ -18,7 +18,7 @@ Gilles donne un cours de micro-python en utilisant un mini esp32 C3
 
 ![image](https://github.com/user-attachments/assets/a7e8d7ae-e281-4a10-b99e-21a311270131)
 
-Tuto Micropython [ICI](https://github.com/anumby-source/Tuto-Micropython)
+Tuto Micropython [ICI](https://github.com/anumby-source/Tuto-Micropython) avec de nombreux exemples : allumer la LED interne ( pin 8 ), lire le bouton BOOT ( pin 9 ), créer des interruptions, activer un servo moteur ...
 
 ![image](https://github.com/user-attachments/assets/c2371a82-7d39-41dc-a7cf-9917994c7b43)
 
