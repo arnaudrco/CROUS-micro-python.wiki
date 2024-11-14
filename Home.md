@@ -2,6 +2,10 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
 
+# cours 
+
+Pour commencer je recommande de le cours-d'électricité [ICI](https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9)
+
 Le repair café a fait des séances de réparation au CROUS pendant le confinement en rencontrant beaucoup d'étudiants désemparés. Certains avaient des projets numériques. Il existe des kits très bien faits dans le commerce mais souvent peu accessibles. Comment faire simple et avec peu de moyens avec des modules esp à 2 euros ou [raspberry pico](https://github.com/anumby-source/raspberry-pico/wiki) ?
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/5f65b87f-a153-4409-a0d6-e60072dacaeb)
