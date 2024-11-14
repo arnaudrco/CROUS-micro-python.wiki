@@ -24,10 +24,6 @@ Tuto Micropython [ICI](https://github.com/anumby-source/Tuto-Micropython) avec d
 
 ## Ultrason
 
-Capteur ultrason sur esp32 [ici](https://randomnerdtutorials.com/micropython-hc-sr04-ultrasonic-esp32-esp8266/)
-
-![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/42ec452a-1728-4942-87b6-da98b14327d3)
-
 Capteur ultrason sur esp8266 [ici](https://randomnerdtutorials.com/micropython-hc-sr04-ultrasonic-esp32-esp8266/)
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/788520b0-c878-49b1-aeb9-950e54c6e236)
