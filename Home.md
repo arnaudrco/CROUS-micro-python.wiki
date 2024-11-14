@@ -16,9 +16,7 @@ Gilles donne un cours de micro-python en utilisant un mini esp32 C3
 
 Tuto Micropython [ICI](https://github.com/anumby-source/Tuto-Micropython)
 
-![image](https://github.com/user-attachments/assets/44811973-ef59-4df3-af73-4c8caee57877)
-
-
+![image](https://github.com/user-attachments/assets/c2371a82-7d39-41dc-a7cf-9917994c7b43)
 
 ## Ultrason
 
