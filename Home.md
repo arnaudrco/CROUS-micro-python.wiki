@@ -2,6 +2,18 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
 
+# Premiers essais
+
+Pas facile de commencer ; souvent une erreur de port et rien ne marche ; c'est simple sous Linux avec Thonny
+
+voir aussi https://github.com/anumby-source/raspberry-pico/wiki
+
+    sudo apt-get install thonny
+
+Pensez à ouvrir les ports de communication
+
+    sudo chmod 777 /dev/ttyACM0
+
 # cours 
 
 Pour commencer je recommande de le cours-d'électricité [ICI](https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9)
