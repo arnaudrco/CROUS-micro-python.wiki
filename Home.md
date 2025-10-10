@@ -2,6 +2,13 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
 
+# Developpement micropython pour le contrôleur de vol esp-drone
+
+<img width="848" height="716" alt="image" src="https://github.com/user-attachments/assets/29373488-c312-4388-9b34-92cdb1ebd3c8" />
+
+
+installation sur esp32 [ici](https://github.com/gildeb/Drone-Anumby/tree/main/Micropython)
+
 # Premiers essais
 
 Pas facile de commencer ; souvent une erreur de port et rien ne marche ; c'est simple sous Linux avec Thonny
