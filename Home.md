@@ -4,12 +4,12 @@
 
 # Développement micropython
 
-Développement micropython pour le contrôleur de vol esp-drone
+Pas facile à utiliser Python ? Gilles a rédiger un guide ; suivez la fiche sur le développement micropython pour le contrôleur de vol esp-drone avec installation sur esp32 [ici](https://github.com/gildeb/Drone-Anumby/tree/main/Micropython)
 
 <img width="848" height="716" alt="image" src="https://github.com/user-attachments/assets/29373488-c312-4388-9b34-92cdb1ebd3c8" />
 
 
-installation sur esp32 [ici](https://github.com/gildeb/Drone-Anumby/tree/main/Micropython)
+
 
 # Premiers essais
 
