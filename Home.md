@@ -21,7 +21,7 @@ voir aussi https://github.com/anumby-source/raspberry-pico/wiki
 
 Pensez à ouvrir les ports de communication
 
-    sudo chmod 777 /dev/ttyACM0
+    sudo chmod 777 /dev/tty*
 
 # cours 
 
