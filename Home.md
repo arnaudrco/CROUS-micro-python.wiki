@@ -2,6 +2,14 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
 
+# Affichage sur écran OLED
+
+Une [télécommande](https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now) pour commander un drone
+
+<img width="579" height="590" alt="image" src="https://github.com/user-attachments/assets/2906325f-5f01-423b-b0f7-56141f6132ae" />
+
+SCL(fil vert) et SDA(fil jaune) sont reliés aux broches 3 et 4 
+
 # Développement micropython
 
 Pas facile à utiliser Python ? Gilles a rédiger un guide ; suivez la fiche sur le développement micropython pour le contrôleur de vol esp-drone avec installation sur esp32 [ici](https://github.com/gildeb/Drone-Anumby/tree/main/Micropython)
