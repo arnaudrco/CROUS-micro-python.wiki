@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
 
-# esp32sxx
+# cours esp32sxx
 
 ## documentation constructeur
 
