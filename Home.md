@@ -17,6 +17,7 @@ pour les interfaces
 
 <img width="580" height="261" alt="image" src="https://github.com/user-attachments/assets/50f81913-7a09-4fe3-a907-6b3ef6270b89" />
 
+cours [ICI](https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-tutorial.html)
 
 # Affichage sur écran OLED
 
