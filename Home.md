@@ -21,7 +21,7 @@ cours [ICI](https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-
 
 # Affichage sur écran OLED pour esp32
 
-https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/ssd.png
+<img width="516" height="260" alt="ssd" src="https://github.com/user-attachments/assets/4b37de0e-5e70-4aea-9eee-a071c79de512" />
 
 ## C3
 
