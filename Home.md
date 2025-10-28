@@ -2,6 +2,8 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
 
+comment trouver l'emplacement d'une LED ? les contrôleurs ne sont pas simples ; j'ai mis des photos et des exemples
+
 # cours esp32sxx
 
 ## documentation constructeur
@@ -33,14 +35,17 @@ SCL(fil vert) et SDA(fil jaune) sont reliés aux broches 3 et 4
 
 ## S3
 
-brochage
+brochage : cette fois, aucun fil n'est nécessaire !
 
 <img width="822" height="702" alt="image" src="https://github.com/user-attachments/assets/8f7553ac-3ab2-43c4-bb68-e7dd790f4153" />
 
-code
+[code pour esp-now](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/mac.py)
 
 <img width="424" height="168" alt="mac" src="https://github.com/user-attachments/assets/83e587b6-8184-405c-8c87-a5f8dd6d6548" />
 
+devinette sur quelle broche est la LED néopixel : pin 21
+
+[code](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/neo.py)
 
 # Développement micropython
 
