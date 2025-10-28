@@ -2,7 +2,7 @@
 
 ![image](https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d)
 
-comment trouver l'emplacement d'une LED ? les contrôleurs ne sont pas simples ; j'ai mis des photos et des exemples
+Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je recommande de lire les cours [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) ; j'ai remis quelques explications sommaires : comment trouver l'emplacement d'une LED ? Voici des photos et des exemples
 
 # cours esp32sxx
 
