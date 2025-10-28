@@ -6,6 +6,8 @@
 
 ## documentation constructeur
 
+[PDF](https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pdf)
+
 La documentation constructeur du controleur est trop mal faite pour débuter ; des [constructeurs](https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-tutorial.html) de kits ont des cours très complets
 
 <img width="226" height="356" alt="image" src="https://github.com/user-attachments/assets/387fe61d-8535-439b-969c-80aed033605e" />
