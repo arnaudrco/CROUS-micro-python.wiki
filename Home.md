@@ -19,13 +19,26 @@ pour les interfaces
 
 cours [ICI](https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-tutorial.html)
 
-# Affichage sur écran OLED
+# Affichage sur écran OLED pour esp32
+
+## C3
 
 Une [télécommande](https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now) pour commander un drone
 
 <img width="579" height="590" alt="image" src="https://github.com/user-attachments/assets/2906325f-5f01-423b-b0f7-56141f6132ae" />
 
 SCL(fil vert) et SDA(fil jaune) sont reliés aux broches 3 et 4 
+
+## S3
+
+brochage
+
+<img width="822" height="702" alt="image" src="https://github.com/user-attachments/assets/8f7553ac-3ab2-43c4-bb68-e7dd790f4153" />
+
+code
+
+<img width="424" height="168" alt="mac" src="https://github.com/user-attachments/assets/83e587b6-8184-405c-8c87-a5f8dd6d6548" />
+
 
 # Développement micropython
 
