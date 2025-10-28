@@ -21,6 +21,8 @@ cours [ICI](https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-
 
 # Affichage sur écran OLED pour esp32
 
+https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/ssd.png
+
 ## C3
 
 Une [télécommande](https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now) pour commander un drone
