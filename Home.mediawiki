@@ -11,7 +11,7 @@ Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je r
 </div>
 
 <span id="documentation-constructeur esp32sxx"></span>
-== documentation constructeur ==
+== documentation constructeur esp32 ==
 
 [https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python_Tutorial.pdf tuto] [https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes Exemples Python] pour esp32sxx
 
@@ -72,7 +72,7 @@ voir aussi https://github.com/anumby-source/raspberry-pico/wiki
 Pensez à ouvrir les ports de communication
 
 <pre>sudo chmod 777 /dev/tty*</pre>
-= cours =
+= cours électricité =
 
 Pour commencer je recommande de le cours-d’électricité [https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9 ICI]
 
