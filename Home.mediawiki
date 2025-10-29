@@ -2,7 +2,8 @@
 
 <div class="figure">
 
-[[File:https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d|image]]
+<img width="1665" height="300" alt="image" src="https://github.com/user-attachments/assets/006079cb-bc69-46fe-bb14-f3ffbedb2c33" />
+
 
 </div>
 Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je recommande de lire les cours [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS] ; j’ai remis quelques explications sommaires : comment trouver l’emplacement d’une LED ? Voici des photos et des exemples
