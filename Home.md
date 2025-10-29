@@ -8,9 +8,9 @@ Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je r
 
 ## documentation constructeur
 
-[tuto](https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python_Tutorial.pdf) [Python](https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes) pour esp32sxx
+[tuto](https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python_Tutorial.pdf) [Exemples Python](https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes) pour esp32sxx
 
-La documentation constructeur du controleur est trop mal faite pour débuter ; des [constructeurs](https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-tutorial.html) de kits ont des cours très complets
+La documentation constructeur du contrôleur est complexe pour débuter ; des [fabricants](https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-tutorial.html) de kits ont des cours très complets
 
 <img width="226" height="356" alt="image" src="https://github.com/user-attachments/assets/387fe61d-8535-439b-969c-80aed033605e" />
 
