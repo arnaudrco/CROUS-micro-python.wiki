@@ -1,0 +1,300 @@
+8 dépôts github : [https://github.com/arnaudrco/exemples/wiki exemples-de-montages] avec les ateliers et projets réalisés au repair café [https://github.com/arnaudrco/festisol/wiki festisol] animations et projets réalisés pendant FESTISOL et à la MJC ; [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS-micro-python] animations et projets commencés au CROUS et poursuivis pendant les ateliers numériques ; [https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki piano] une nouvelle passion réalisée à coup de marteau [https://github.com/arnaudrco/visio/wiki visio] et communication ; [https://github.com/anumby-source/jouets/wiki jouets] réparations, récréations mathématiques, création de nouveaux jouets [https://github.com/anumby-source/developpement-voiture/wiki developpement-voiture] robot, intelligence artificielle ; [https://github.com/anumby-source/raspberry-pico/wiki raspberry-pico] et micro-python ; [https://www.repaircafe-orsay.org/category/blog/ Repair Café d’Orsay] Blog
+
+<div class="figure">
+
+[[File:https://github.com/arnaudrco/exemples/assets/90700891/61cd93e8-2e1a-4734-9a72-ab0152bac30d|image]]
+
+</div>
+Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je recommande de lire les cours [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS] ; j’ai remis quelques explications sommaires : comment trouver l’emplacement d’une LED ? Voici des photos et des exemples
+
+<span id="cours-esp32sxx"></span>
+= cours esp32sxx =
+
+<span id="documentation-constructeur"></span>
+== documentation constructeur ==
+
+[https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python_Tutorial.pdf tuto] [https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes Exemples Python] pour esp32sxx
+
+La documentation constructeur du contrôleur est complexe pour débuter ; des [https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-tutorial.html fabricants] de kits ont des cours très complets
+
+<img width="226" height="356" alt="image" src="https://github.com/user-attachments/assets/387fe61d-8535-439b-969c-80aed033605e" />
+
+pour les interfaces
+
+<img width="580" height="261" alt="image" src="https://github.com/user-attachments/assets/50f81913-7a09-4fe3-a907-6b3ef6270b89" />
+
+cours [https://docs.freenove.com/projects/fnk0025/en/latest/fnk0025/python-tutorial.html ICI]
+
+<span id="affichage-sur-écran-oled-pour-esp32"></span>
+= Affichage sur écran OLED pour esp32 =
+
+<img width="516" height="260" alt="ssd" src="https://github.com/user-attachments/assets/4b37de0e-5e70-4aea-9eee-a071c79de512" />
+
+<span id="c3"></span>
+== C3 ==
+
+Une [https://github.com/anumby-source/developpement-voiture/wiki/T%C3%A9l%C3%A9commande-esp%E2%80%90now télécommande] pour commander un drone
+
+<img width="579" height="590" alt="image" src="https://github.com/user-attachments/assets/2906325f-5f01-423b-b0f7-56141f6132ae" />
+
+SCL(fil vert) et SDA(fil jaune) sont reliés aux broches 3 et 4
+
+<span id="s3"></span>
+== S3 ==
+
+brochage : cette fois, aucun fil n’est nécessaire !
+
+<img width="822" height="702" alt="image" src="https://github.com/user-attachments/assets/8f7553ac-3ab2-43c4-bb68-e7dd790f4153" />
+
+[https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/mac.py code pour esp-now]
+
+<img width="424" height="168" alt="mac" src="https://github.com/user-attachments/assets/83e587b6-8184-405c-8c87-a5f8dd6d6548" />
+
+devinette sur quelle broche est la LED néopixel : pin 21
+
+[https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/neo.py code]
+
+<span id="développement-micropython"></span>
+= Développement micropython =
+
+Pas facile à utiliser Python ? Gilles a rédiger un guide ; suivez la fiche sur le développement micropython pour le contrôleur de vol esp-drone avec installation sur esp32 [https://github.com/gildeb/Drone-Anumby/tree/main/Micropython ici]
+
+<img width="848" height="716" alt="image" src="https://github.com/user-attachments/assets/29373488-c312-4388-9b34-92cdb1ebd3c8" />
+
+<span id="premiers-essais"></span>
+= Premiers essais =
+
+Pas facile de commencer ; souvent une erreur de port et rien ne marche ; c’est simple sous Linux avec Thonny
+
+voir aussi https://github.com/anumby-source/raspberry-pico/wiki
+
+<pre>sudo apt-get install thonny</pre>
+Pensez à ouvrir les ports de communication
+
+<pre>sudo chmod 777 /dev/tty*</pre>
+= cours =
+
+Pour commencer je recommande de le cours-d’électricité [https://github.com/arnaudrco/visio/wiki/cours-d'%C3%A9lectricit%C3%A9 ICI]
+
+Le repair café a fait des séances de réparation au CROUS pendant le confinement en rencontrant beaucoup d’étudiants désemparés. Certains avaient des projets numériques. Il existe des kits très bien faits dans le commerce mais souvent peu accessibles. Comment faire simple et avec peu de moyens avec des modules esp à 2 euros ou [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico] ?
+
+<div class="figure">
+
+[[File:https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/5f65b87f-a153-4409-a0d6-e60072dacaeb|image]]
+
+</div>
+L’univers [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino Arduino] est vaste ; découvrez des [https://github.com/anumby-source/jouets/wiki/Montages montages] en quelques clics pour faire des [https://github.com/anumby-source/jouets/wiki jouets] avec des [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino arduino], les nouveaux modules [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico] ou avec du wifi les petits esp [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS-micro-python]
+
+<span id="micro-python-orienté-c3"></span>
+= micro-python orienté C3 =
+
+Gilles donne un cours de micro-python en utilisant un mini esp32 C3
+
+<div class="figure">
+
+[[File:https://github.com/user-attachments/assets/a7e8d7ae-e281-4a10-b99e-21a311270131|image]]
+
+</div>
+Tuto Micropython [https://github.com/anumby-source/Tuto-Micropython ICI] avec de nombreux exemples : allumer la LED interne ( pin 8 ), lire le bouton BOOT ( pin 9 ), créer des interruptions, activer un servo moteur …
+
+<div class="figure">
+
+[[File:https://github.com/user-attachments/assets/c2371a82-7d39-41dc-a7cf-9917994c7b43|image]]
+
+</div>
+<span id="ultrason"></span>
+== Ultrason ==
+
+Capteur ultrason sur esp8266 [https://randomnerdtutorials.com/micropython-hc-sr04-ultrasonic-esp32-esp8266/ ici]
+
+<div class="figure">
+
+[[File:https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/788520b0-c878-49b1-aeb9-950e54c6e236|image]]
+
+</div>
+code sur esp8266 [https://raw.githubusercontent.com/RuiSantosdotme/Random-Nerd-Tutorials/master/Projects/ESP-MicroPython/HCSR04/hcsr04.py ici]
+
+== projets ==
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/192459679-fff69088-7235-44be-8eaf-7a2785e6f754.png|image]]
+
+</div>
+Mettez un python dans un esp : le module peut être programmé en micro-python et elle répond en ouvrant une console arduino. Les environnements de développement sont très sympathiques en Python : Thonny, Mu ou uPyCraft.
+
+<span id="avec-windows"></span>
+== avec Windows ==
+
+Avec Windows, j’aime bien utiliser Thonny
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/193312182-a6631a5b-289e-4d03-8a9d-2a139ecef178.png|image]]
+
+</div>
+Amusez vous à installer uPyCraft
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/194524873-9b93b36e-e422-416a-9d6e-82a16b4859bd.png|image]]
+
+</div>
+<span id="avec-linux"></span>
+== avec Linux ==
+
+uPyCraft est une version téléchargeable au format appimage : je lui donne les droits pour s’exécuter [[File:https://user-images.githubusercontent.com/90700891/194856655-8eac8e8c-a61f-461b-b305-25442e88511a.png|image]]
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png|image]]
+
+</div>
+Amusez vous à installer Mu. Il n’y a pas de bouton d’arrêt d’urgence comme pour uPyCraft mais il est très pratique pour les débutants. Appuyez sur tidy [[File:https://user-images.githubusercontent.com/90700891/195032682-372afc03-9d2b-4f18-9802-4540bf92dd11.png|image]] pour une jolie mise en forme ou vérifier[[File:https://user-images.githubusercontent.com/90700891/195033119-f3bb60ab-2a12-4c46-99dc-213db3db3dd5.png|image]] !
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png|image]]
+
+</div>
+Choisissez le mode ESP micropython
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/194857119-1aa9f1ab-05f5-47e5-b336-2834861499b0.png|image]]
+
+</div>
+cliquez sur lancer [[File:https://user-images.githubusercontent.com/90700891/194855991-68383103-763a-43ce-9da5-3ef0cea5c2dd.png|image]]
+
+installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.17.bin ici]. Version pour esp32 [https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32-20220618-v1.19.1.bin ici]
+
+<pre>esptool.py --port /dev/ttyUSB0 --baud 460800 write_flash --flash_size=detect 0 esp8266-20210902-v1.17.bin</pre>
+L’installation échoue si le port USB est déjà utilisé par un autre programme comme une console arduino ouverte par ailleurs. Si l’installation est faite en mode portable, je dois vérifier que le groupe dialout est créé , et déclarer le port USB est ouvert en écriture si une erreur apparaît sur la lecture du port se terminant par ttyxxx ou ACMxxx. Mais heureusement cette installation est faite en installant complètement l’interface de développement (IDE) arduino
+
+<pre>sudo usermod -a -G dialout &lt;mon-nom-utilisateur&gt;
+sudo chmod a+rw /dev/ttyACM0</pre>
+Le logiciel crée automatiquement un programme boot.py qui fait clignoter la LED interne
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/192722481-f27702ef-8fbe-4f38-9802-07e1f8e61947.png|image]]
+
+</div>
+Avec un esp8266, la LED interne est connectée sur GPIO 2 : ce programme allume la LED
+
+<pre>from machine import Pin
+
+led=Pin(2,Pin.OUT)   
+
+led.value(1)</pre>
+code en python [https://github.com/arnaudrco/CROUS-micro-python/blob/main/clignote.py ici]
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png|image]]
+
+</div>
+Pour un esp32, amusez vous à utiliser Thonny pour enregistrer micropython en ouvrant la boîte de dialogue en bas
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/192988079-e3978f57-381f-4b57-9aca-94a6d16c05c9.png|image]]
+
+</div>
+Maintenant, vous pouvez allumer la LED bleue de cet esp !
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/193066432-0491841f-751c-4c21-ac68-1d4b087b9c36.png|image]]
+
+</div>
+<span id="faire-tourner-un-servo-moteur-avec-une-ligne-de-commande"></span>
+== faire tourner un servo moteur avec une ligne de commande ! ==
+
+Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) avec des vidéos [https://github.com/arnaudrco/CROUS-micro-python#readme ici]
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/191561828-e5605053-27a2-478b-a89a-efa0267f1a6c.png|image]]
+
+</div>
+Le [https://github.com/arnaudrco/exemples/wiki/servomoteurs servo-moteur] est commandé en python
+
+<pre>servo.duty(30) # butée basse 0°
+
+servo.duty(122) # butée haute 180°</pre>
+essayer une boucle avec un angle négatif servo.duty(10) : le servo va faire des tours complets !
+
+code en python [https://github.com/arnaudrco/CROUS-micro-python/blob/main/servo-moteur/servo-moteur.py ici]
+
+<span id="faire-clignoter-une-led-multicolore"></span>
+== faire clignoter une led multicolore ==
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/191563844-20fd9733-dfb5-4abb-8dd4-08b39d7a42dd.png|image]]
+
+</div>
+[https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-neo Montage d’une led multicolore avec un nouveau module esp32-c3]
+
+<span id="site-web-programmé-en-python"></span>
+== Site web programmé en Python ==
+
+Amusez vous à allumer une lampe avec une interface web
+
+<div class="figure">
+
+[[File:https://user-images.githubusercontent.com/90700891/192981340-45a13656-ec5d-4f7b-9b7c-b834e81a976b.png|image]]
+
+</div>
+code en python [https://github.com/arnaudrco/CROUS-micro-python/blob/main/boot.py ici]
+
+La page web est écrite en langage lisible sur n’importe que navigateur en HMTL. Cela parait compliqué. Le HTML (HyperText Markup Language) est un langage utilisant des balises. Ici, nous ouvrons une page par la balise &lt;html&gt; et nous la fermons par &lt;/html&gt;. Il permet de créer et structurer des pages Web. Par définition, toutes les pages Web utilisent le format HTML.
+
+<pre>html = &quot;&quot;&quot;&lt;html&gt;&lt;head&gt; &lt;title&gt;ESP Web Server&lt;/title&gt; &lt;meta name=&quot;viewport&quot; content=&quot;width=device-width, initial-scale=1&quot;&gt;
+&lt;link rel=&quot;icon&quot; href=&quot;data:,&quot;&gt; &lt;style&gt;html{font-family: Helvetica; display:inline-block; margin: 0px auto; text-align: center;}
+h1{color: #0F3376; padding: 2vh;}p{font-size: 1.5rem;}.button{display: inline-block; background-color: #e7bd3b; border: none; 
+border-radius: 4px; color: white; padding: 16px 40px; text-decoration: none; font-size: 30px; margin: 2px; cursor: pointer;}
+.button2{background-color: #4286f4;}&lt;/style&gt;&lt;/head&gt;&lt;body&gt; &lt;h1&gt;ESP Web Server&lt;/h1&gt; 
+&lt;p&gt;GPIO state: &lt;strong&gt;&quot;&quot;&quot; + gpio_state + &quot;&quot;&quot;&lt;/strong&gt;&lt;/p&gt;&lt;p&gt;&lt;a href=&quot;/?led=on&quot;&gt;&lt;button class=&quot;button&quot;&gt;ON&lt;/button&gt;&lt;/a&gt;&lt;/p&gt;
+&lt;p&gt;&lt;a href=&quot;/?led=off&quot;&gt;&lt;button class=&quot;button button2&quot;&gt;OFF&lt;/button&gt;&lt;/a&gt;&lt;/p&gt;&lt;/body&gt;&lt;/html&gt;&quot;&quot;&quot;</pre>
+<span id="répéteur-wifi-programmé-en-python"></span>
+== Répéteur WiFi programmé en Python ==
+
+Répéteur WiFi programmé en Python est [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python ici]
+
+<span id="pico-w600"></span>
+= Pico W600 =
+
+Exemple de montage d’un W600
+
+<div class="figure">
+
+[[File:https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36761133-4650-4460-b8b7-7185f3594e96|image]]
+
+</div>
+https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600
+
+Pages connexes :
+
+# [[#projets|Ateliers du CROUS]]
+# [https://github.com/arnaudrco/CROUS-micro-python/wiki/Tableau-de-correspondance-GPIO-DATA Tableau de correspondance GPIO DATA]
+# [https://github.com/anumby-source/raspberry-pico/wiki Raspberry pico]
+# [https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python développement IA en python]
+# [https://github.com/anumby-source/developpements_raspberry Développements de code anumby]
+# [https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web Serveur Web en micropython]
+# [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python Répéteur WiFi]
+# [https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600 Pico W600]
+# [https://github.com/arnaudrco/exemples/wiki/Capteurs Capteurs]
+# [https://github.com/arnaudrco/exemples/wiki/Les-afficheurs Afficheurs]
+# [https://github.com/arnaudrco/exemples/wiki/servomoteurs Actionneurs]
+# [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures Instruments]
+# [https://github.com/anumby-source/raspberry-pico/wiki Processeur]
+# [https://github.com/arnaudrco/visio/wiki/Visio Visio]
+# [https://github.com/arnaudrco/visio/wiki/Video Video]
+
+aller plus loin avec des [https://github.com/arnaudrco/exemples Exemples de montages faciles] et le cours micro python de Chris [https://github.com/arnaudrco/CROUS-micro-python/blob/main/microPython-2.pptx ici]
+
+[https://github.com/arnaudrco/visio/wiki/Mots-cl%C3%A9s Mots clés]
+
+A [https://github.com/arnaudrco/exemples/wiki/servomoteurs Actionneurs] [https://github.com/arnaudrco/exemples/wiki/Les-afficheurs Afficheurs] [https://github.com/arnaudrco/visio/wiki/Animations-2021 Animations2021] [https://github.com/arnaudrco/visio/wiki/Animations-2022 Animations2022] [https://github.com/arnaudrco/visio/wiki/Animations-2023 Animations2023] [https://github.com/arnaudrco/visio/wiki/Animations-2024 Animations2024] [https://github.com/arnaudrco/exemples/wiki/Archives Archives] B [https://github.com/anumby-source/jouets/wiki#%C3%A9tape-1--la-bo%C3%AEte-%C3%A0-outils Boite à outils] [https://github.com/arnaudrco/exemples/wiki/Boomerang Boomerang] C [https://github.com/arnaudrco/exemples/wiki/Capteurs Capteurs] [https://github.com/arnaudrco/visio/wiki/CLIMAT CLIMAT] [https://github.com/anumby-source/developpements_raspberry code anumby] [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS] [https://github.com/arnaudrco/festisol/wiki/Reparation-de-jouets cymbales électroniques] D [https://github.com/arnaudrco/visio/wiki/D%C3%A9veloppements Développements] [https://github.com/arnaudrco/exemples/wiki/Domotique Domotique / Énergie / Objets connectés] E [https://github.com/arnaudrco/exemples/wiki/Installation-%C3%A9lectrique électricité] [https://github.com/arnaudrco/exemples/wiki/%C3%A9lectrom%C3%A9nager Electroménager] [https://github.com/arnaudrco/exemples/wiki/Eolienne Eolienne] [https://github.com/arnaudrco/exemples/wiki/Escape-Game Escape Game] F [https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021 Festisol] [https://github.com/arnaudrco/festisol/wiki/Festisol-2022 Festisol] G [https://github.com/arnaudrco/visio/wiki/REPAIR-CAFE-%C3%A0-GOMETZ-LE-CHATEL Gometz le Chatel] [https://github.com/arnaudrco/CROUS-micro-python/wiki/Tableau-de-correspondance-GPIO-DATA GPIO] I [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures Instruments] [https://github.com/arnaudrco/exemples/wiki/G%C3%A9n%C3%A9rateurs-et-mesures Instruments] [https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR IR] [https://github.com/arnaudrco/festisol/wiki/Animation-Panneaux-solaires jardin solaire] J [https://github.com/arnaudrco/exemples/wiki/Jeux-anciens Jeux informatiques anciens] [https://github.com/anumby-source/jouets/wiki Jouets] [https://github.com/arnaudrco/exemples/wiki/Jouets-%C3%A0-construire-pour-tout-petit Jouets pour petit] [https://github.com/arnaudrco/exemples/wiki/Jouets-amusants Jouets amusants] L [https://github.com/arnaudrco/exemples/wiki/Logiciels-libres-PC Logiciels] [https://github.com/arnaudrco/visio/wiki/Low-Tech Low-Tech] [https://github.com/arnaudrco/visio/wiki/LUDOMAT LUDOMAT] [https://github.com/arnaudrco/exemples/wiki/Ludoth%C3%A8que ludothèque] M [https://github.com/arnaudrco/exemples/wiki/Machine-%C3%A0-caf%C3%A9 Machine à café] [https://github.com/anumby-source/jouets/wiki/Math Math] [https://github.com/anumby-source/RobotServiceJeunesse2023/wiki/Serveur-Web micropython] [https://github.com/arnaudrco/exemples/wiki/Mini-Austin-avec-batterie-plomb Mini-Austin-avec-batterie-plomb] [https://github.com/arnaudrco/visio/wiki/Mode-d'emploi-pour-ajouter-des-animations Mode-d’emploi] [https://github.com/anumby-source/jouets/wiki/Montages Montages] N [https://github.com/arnaudrco/exemples/wiki/Carte-m%C3%A8re-PC-avec-acc%C3%A9l%C3%A9ration-nvme nvme] O [https://github.com/arnaudrco/visio/wiki/OLYMPIADE Olympiade] [https://github.com/arnaudrco/visio/wiki/Organigramme Organigramme] P [https://github.com/arnaudrco/exemples/wiki/Tour-PC PC] [https://github.com/arnaudrco/exemples/wiki/R%C3%A9aliser-une-installation-photo-volta%C3%AFque Photovoltaïque] [https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600 Pico W600] [https://github.com/arnaudrco/exemples/wiki/Piscine Piscine] [https://github.com/anumby-source/raspberry-pico/wiki Processeur] [https://github.com/arnaudrco/exemples/wiki/Proto-204 Proto] [https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python python] R [https://github.com/anumby-source/raspberry-pico/wiki Raspberry pico] [https://github.com/arnaudrco/exemples/wiki/R%C3%A9p%C3%A9teur-WiFi-programm%C3%A9-en-Python Répéteur WiFi] [https://github.com/anumby-source/developpement-voiture/wiki/voiture-%C3%A9clair%C3%A9e Robot éclairé Festisol 2021] [https://github.com/anumby-source/developpement-voiture/wiki/Robot-voiture-tournesol-Festisol-2021 Robot tournesol] [[https://github.com/arnaudrco/exemples/wiki/robot-%C3%A0-deux-roues-motoris%C3%A9es#odom%C3%A9trie###|Robot]] [https://github.com/anumby-source/jouets/wiki/Rust Rust] S [https://github.com/anumby-source/RobotServiceJeunesse2023/wiki Service Jeunesse] [https://github.com/arnaudrco/exemples/wiki/simulateur-de-vol Simulateur] [https://github.com/arnaudrco/exemples/wiki/Telephone-portable Smartphone] [https://github.com/anumby-source/jouets/wiki/Sonnette-programmable Sonnette programmable] [https://github.com/arnaudrco/visio/blob/main/Statuts%20RCO%20TMP.pdf Status] [https://github.com/arnaudrco/exemples/wiki/stockage-d'%C3%A9nergie Stockage] T [https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande-IR télécommande IR pour tractopelle] [https://github.com/arnaudrco/exemples/wiki/T%C3%A9l%C3%A9commande Télécommandes diverses] [https://github.com/arnaudrco/visio/wiki/Tiers-Lieu Tiers Lieu] [https://github.com/arnaudrco/exemples/wiki/Projet-Tournesol-:-Commande-de-cellule-solaire Tournesol] [https://github.com/arnaudrco/visio/wiki/Transmission-des-savoirs Transmission] V [https://github.com/arnaudrco/visio/wiki/Video Video] [https://github.com/arnaudrco/visio/wiki/Visio Visio] Z [https://github.com/arnaudrco/visio/wiki/D%C3%A9fi-Z%C3%A9ro-D%C3%A9chet Zéro déchet]
