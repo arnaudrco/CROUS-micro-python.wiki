@@ -1,5 +1,5 @@
 <span id="cours-esp32sxx"></span>
-= cours esp32sxx =
+= prologue =
 
 Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je recommande de lire les cours [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS] ; j’ai remis quelques explications sommaires : comment trouver l’emplacement d’une LED ? Voici des photos et des exemples
 
@@ -11,7 +11,7 @@ Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je r
 
 </div>
 
-<span id="documentation-constructeur"></span>
+<span id="documentation-constructeur esp32sxx"></span>
 == documentation constructeur ==
 
 [https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python_Tutorial.pdf tuto] [https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes Exemples Python] pour esp32sxx
