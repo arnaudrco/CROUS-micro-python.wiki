@@ -80,8 +80,6 @@ Le repair café a fait des séances de réparation au CROUS pendant le confineme
 
 <div class="figure">
 
-<https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/5f65b87f-a153-4409-a0d6-e60072dacaeb />
-
 </div>
 L’univers [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino Arduino] est vaste ; découvrez des [https://github.com/anumby-source/jouets/wiki/Montages montages] en quelques clics pour faire des [https://github.com/anumby-source/jouets/wiki jouets] avec des [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino arduino], les nouveaux modules [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico] ou avec du wifi les petits esp [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS-micro-python]
 
