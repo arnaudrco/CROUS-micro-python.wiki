@@ -80,11 +80,8 @@ Pour commencer je recommande de le cours-d’électricité [https://github.com/a
 
 Le repair café a fait des séances de réparation au CROUS pendant le confinement en rencontrant beaucoup d’étudiants désemparés. Certains avaient des projets numériques. Il existe des kits très bien faits dans le commerce mais souvent peu accessibles. Comment faire simple et avec peu de moyens avec des modules esp à 2 euros ou [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico] ?
 
-<div class="figure">
+<img width="550" height="363" alt="image" src="https://github.com/user-attachments/assets/f4fa3edb-64cc-4f8d-99d7-962ec3e646ac" />
 
-[[File:https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/5f65b87f-a153-4409-a0d6-e60072dacaeb|image]]
-
-</div>
 L’univers [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino Arduino] est vaste ; découvrez des [https://github.com/anumby-source/jouets/wiki/Montages montages] en quelques clics pour faire des [https://github.com/anumby-source/jouets/wiki jouets] avec des [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino arduino], les nouveaux modules [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico] ou avec du wifi les petits esp [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS-micro-python]
 
 <span id="micro-python-orienté-c3"></span>
@@ -92,37 +89,25 @@ L’univers [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino Arduin
 
 Gilles donne un cours de micro-python en utilisant un mini esp32 C3
 
-<div class="figure">
+<img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/4b160e0b-a127-406c-9f00-64dcff6d619e" />
 
-[[File:https://github.com/user-attachments/assets/a7e8d7ae-e281-4a10-b99e-21a311270131|image]]
-
-</div>
 Tuto Micropython [https://github.com/anumby-source/Tuto-Micropython ICI] avec de nombreux exemples : allumer la LED interne ( pin 8 ), lire le bouton BOOT ( pin 9 ), créer des interruptions, activer un servo moteur …
 
-<div class="figure">
+<img width="715" height="476" alt="image" src="https://github.com/user-attachments/assets/6402e2f5-69cc-48ef-b1e3-526c21fae929" />
 
-[[File:https://github.com/user-attachments/assets/c2371a82-7d39-41dc-a7cf-9917994c7b43|image]]
-
-</div>
 <span id="ultrason"></span>
 == Ultrason ==
 
 Capteur ultrason sur esp8266 [https://randomnerdtutorials.com/micropython-hc-sr04-ultrasonic-esp32-esp8266/ ici]
 
-<div class="figure">
+<img width="465" height="355" alt="image" src="https://github.com/user-attachments/assets/42d08016-e7bc-4b96-86c6-ce7d53f62d06" />
 
-[[File:https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/788520b0-c878-49b1-aeb9-950e54c6e236|image]]
-
-</div>
 code sur esp8266 [https://raw.githubusercontent.com/RuiSantosdotme/Random-Nerd-Tutorials/master/Projects/ESP-MicroPython/HCSR04/hcsr04.py ici]
 
 == projets ==
 
-<div class="figure">
+<img width="201" height="163" alt="image" src="https://github.com/user-attachments/assets/22344e26-e72a-45db-818b-7eec0df304f7" />
 
-[[File:https://user-images.githubusercontent.com/90700891/192459679-fff69088-7235-44be-8eaf-7a2785e6f754.png|image]]
-
-</div>
 Mettez un python dans un esp : le module peut être programmé en micro-python et elle répond en ouvrant une console arduino. Les environnements de développement sont très sympathiques en Python : Thonny, Mu ou uPyCraft.
 
 <span id="avec-windows"></span>
@@ -130,11 +115,9 @@ Mettez un python dans un esp : le module peut être programmé en micro-python e
 
 Avec Windows, j’aime bien utiliser Thonny
 
-<div class="figure">
+<img width="470" height="327" alt="image" src="https://github.com/user-attachments/assets/5c32b6ee-b3cc-4805-ae7c-25160405271b" />
 
-[[File:https://user-images.githubusercontent.com/90700891/193312182-a6631a5b-289e-4d03-8a9d-2a139ecef178.png|image]]
 
-</div>
 Amusez vous à installer uPyCraft
 
 <div class="figure">
@@ -145,20 +128,10 @@ Amusez vous à installer uPyCraft
 <span id="avec-linux"></span>
 == avec Linux ==
 
-uPyCraft est une version téléchargeable au format appimage : je lui donne les droits pour s’exécuter [[File:https://user-images.githubusercontent.com/90700891/194856655-8eac8e8c-a61f-461b-b305-25442e88511a.png|image]]
-
-<div class="figure">
-
-[[File:https://user-images.githubusercontent.com/90700891/194526370-4a435506-7300-4124-b338-7243d832ddc2.png|image]]
-
-</div>
 Amusez vous à installer Mu. Il n’y a pas de bouton d’arrêt d’urgence comme pour uPyCraft mais il est très pratique pour les débutants. Appuyez sur tidy [[File:https://user-images.githubusercontent.com/90700891/195032682-372afc03-9d2b-4f18-9802-4540bf92dd11.png|image]] pour une jolie mise en forme ou vérifier[[File:https://user-images.githubusercontent.com/90700891/195033119-f3bb60ab-2a12-4c46-99dc-213db3db3dd5.png|image]] !
 
-<div class="figure">
+<img width="768" height="537" alt="image" src="https://github.com/user-attachments/assets/b4246dc2-d39b-4ecc-85f6-8bc3259512db" />
 
-[[File:https://user-images.githubusercontent.com/90700891/194855365-98318fd3-3cb9-45f9-b3af-00565f4172fe.png|image]]
-
-</div>
 Choisissez le mode ESP micropython
 
 <div class="figure">
