@@ -120,11 +120,6 @@ Avec Windows, j’aime bien utiliser Thonny
 
 Amusez vous à installer uPyCraft
 
-<div class="figure">
-
-[[File:https://user-images.githubusercontent.com/90700891/194524873-9b93b36e-e422-416a-9d6e-82a16b4859bd.png|image]]
-
-</div>
 <span id="avec-linux"></span>
 == avec Linux ==
 
@@ -134,11 +129,8 @@ Amusez vous à installer Mu. Il n’y a pas de bouton d’arrêt d’urgence com
 
 Choisissez le mode ESP micropython
 
-<div class="figure">
+<img width="593" height="418" alt="image" src="https://github.com/user-attachments/assets/c10cbc9e-d480-4196-8917-9e67a4e4bd4b" />
 
-[[File:https://user-images.githubusercontent.com/90700891/194857119-1aa9f1ab-05f5-47e5-b336-2834861499b0.png|image]]
-
-</div>
 cliquez sur lancer [[File:https://user-images.githubusercontent.com/90700891/194855991-68383103-763a-43ce-9da5-3ef0cea5c2dd.png|image]]
 
 installez Micropython suivant la dernière version esp8266-20210902-v1.xx.bin la version 17 est disponible [https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp8266-20210902-v1.17.bin ici]. Version pour esp32 [https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32-20220618-v1.19.1.bin ici]
@@ -150,11 +142,8 @@ L’installation échoue si le port USB est déjà utilisé par un autre program
 sudo chmod a+rw /dev/ttyACM0</pre>
 Le logiciel crée automatiquement un programme boot.py qui fait clignoter la LED interne
 
-<div class="figure">
+<img width="814" height="395" alt="image" src="https://github.com/user-attachments/assets/e436ae14-7c53-41d8-9b17-9b31cc8d81cf" />
 
-[[File:https://user-images.githubusercontent.com/90700891/192722481-f27702ef-8fbe-4f38-9802-07e1f8e61947.png|image]]
-
-</div>
 Avec un esp8266, la LED interne est connectée sur GPIO 2 : ce programme allume la LED
 
 <pre>from machine import Pin
@@ -164,35 +153,20 @@ led=Pin(2,Pin.OUT)
 led.value(1)</pre>
 code en python [https://github.com/arnaudrco/CROUS-micro-python/blob/main/clignote.py ici]
 
-<div class="figure">
+<img width="242" height="211" alt="image" src="https://github.com/user-attachments/assets/8f491385-b2de-4375-9bd8-60bdc3749590" />
 
-[[File:https://user-images.githubusercontent.com/90700891/192726218-e2588286-5498-43df-8e77-4b56eeaafa10.png|image]]
-
-</div>
 Pour un esp32, amusez vous à utiliser Thonny pour enregistrer micropython en ouvrant la boîte de dialogue en bas
 
-<div class="figure">
-
-[[File:https://user-images.githubusercontent.com/90700891/192988079-e3978f57-381f-4b57-9aca-94a6d16c05c9.png|image]]
-
-</div>
+<img width="716" height="614" alt="image" src="https://github.com/user-attachments/assets/93434084-485a-4d99-82c1-183488625fd5" />
 Maintenant, vous pouvez allumer la LED bleue de cet esp !
 
-<div class="figure">
-
-[[File:https://user-images.githubusercontent.com/90700891/193066432-0491841f-751c-4c21-ac68-1d4b087b9c36.png|image]]
-
-</div>
+<img width="320" height="225" alt="image" src="https://github.com/user-attachments/assets/34116db6-30df-4fd8-86fb-eed433ebd9f7" />
 <span id="faire-tourner-un-servo-moteur-avec-une-ligne-de-commande"></span>
 == faire tourner un servo moteur avec une ligne de commande ! ==
 
 Ateliers du CROUS pour des montages simples en python (pico) ou en C (esp C3) avec des vidéos [https://github.com/arnaudrco/CROUS-micro-python#readme ici]
 
-<div class="figure">
-
-[[File:https://user-images.githubusercontent.com/90700891/191561828-e5605053-27a2-478b-a89a-efa0267f1a6c.png|image]]
-
-</div>
+<img width="909" height="696" alt="image" src="https://github.com/user-attachments/assets/1a643002-160c-4637-bb37-1a80ff4dd3e5" />
 Le [https://github.com/arnaudrco/exemples/wiki/servomoteurs servo-moteur] est commandé en python
 
 <pre>servo.duty(30) # butée basse 0°
@@ -205,11 +179,8 @@ code en python [https://github.com/arnaudrco/CROUS-micro-python/blob/main/servo-
 <span id="faire-clignoter-une-led-multicolore"></span>
 == faire clignoter une led multicolore ==
 
-<div class="figure">
+<img width="588" height="311" alt="image" src="https://github.com/user-attachments/assets/96a3bb38-f565-4452-ad1f-11b9b02a70e5" />
 
-[[File:https://user-images.githubusercontent.com/90700891/191563844-20fd9733-dfb5-4abb-8dd4-08b39d7a42dd.png|image]]
-
-</div>
 [https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-neo Montage d’une led multicolore avec un nouveau module esp32-c3]
 
 <span id="site-web-programmé-en-python"></span>
@@ -217,11 +188,7 @@ code en python [https://github.com/arnaudrco/CROUS-micro-python/blob/main/servo-
 
 Amusez vous à allumer une lampe avec une interface web
 
-<div class="figure">
-
-[[File:https://user-images.githubusercontent.com/90700891/192981340-45a13656-ec5d-4f7b-9b7c-b834e81a976b.png|image]]
-
-</div>
+<img width="256" height="301" alt="image" src="https://github.com/user-attachments/assets/b8a8844f-490e-402c-85da-70a84ff53f58" />
 code en python [https://github.com/arnaudrco/CROUS-micro-python/blob/main/boot.py ici]
 
 La page web est écrite en langage lisible sur n’importe que navigateur en HMTL. Cela parait compliqué. Le HTML (HyperText Markup Language) est un langage utilisant des balises. Ici, nous ouvrons une page par la balise &lt;html&gt; et nous la fermons par &lt;/html&gt;. Il permet de créer et structurer des pages Web. Par définition, toutes les pages Web utilisent le format HTML.
@@ -243,11 +210,7 @@ Répéteur WiFi programmé en Python est [https://github.com/arnaudrco/exemples/
 
 Exemple de montage d’un W600
 
-<div class="figure">
-
-[[File:https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/36761133-4650-4460-b8b7-7185f3594e96|image]]
-
-</div>
+<img width="680" height="396" alt="image" src="https://github.com/user-attachments/assets/2c78bf62-4dc8-4ac0-9029-a2d5d5314c42" />
 https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600
 
 Pages connexes :
