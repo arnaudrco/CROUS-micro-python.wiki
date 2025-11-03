@@ -58,7 +58,7 @@ devinette sur quelle broche est la LED néopixel : pin 21
 
 [https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/neo.py code]
 
-La version "wroom" est encore différente ; RGB doit être soudé pour allumer la LED 
+La version "wroom" est encore différente ; RGB doit être soudé pour allumer la LED ; devinette sur quelle broche est la LED néopixel : pin 48
 
 <img width="718" height="319" alt="image" src="https://github.com/user-attachments/assets/37aedac2-3fc7-4592-a13f-2fb39ad9a187" />
 
