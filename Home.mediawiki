@@ -89,6 +89,17 @@ L’univers [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino Arduin
 <span id="micro-python-orienté-c3"></span>
 = micro-python orienté C3 =
 
+Pour faire clignoter une LED
+
+    from machine import Pin
+    import time
+    led=Pin(8,Pin.OUT)   
+    while True:
+        time.sleep(1)
+        led.value(0)
+        time.sleep(1)
+        led.value(1)
+
 Gilles donne un cours de micro-python en utilisant un mini esp32 C3
 
 <img width="225" height="225" alt="image" src="https://github.com/user-attachments/assets/4b160e0b-a127-406c-9f00-64dcff6d619e" />
