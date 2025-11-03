@@ -86,10 +86,10 @@ Le repair café a fait des séances de réparation au CROUS pendant le confineme
 
 L’univers [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino Arduino] est vaste ; découvrez des [https://github.com/anumby-source/jouets/wiki/Montages montages] en quelques clics pour faire des [https://github.com/anumby-source/jouets/wiki jouets] avec des [https://github.com/arnaudrco/CROUS-micro-python/wiki/Arduino arduino], les nouveaux modules [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico] ou avec du wifi les petits esp [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS-micro-python]
 
-<span id="micro-python-orienté-c3"></span>
-= micro-python orienté C3 =
+<span id="micro-python"></span>
+= micro-python =
 
-Pour faire clignoter une LED
+Pour faire clignoter une LED sur un esp32C3
 
     from machine import Pin
     import time
