@@ -233,6 +233,11 @@ Exemple de montage d’un W600
 <img width="680" height="396" alt="image" src="https://github.com/user-attachments/assets/2c78bf62-4dc8-4ac0-9029-a2d5d5314c42" />
 https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600
 
+
+Cours d'électricité :
+<img width="708" height="546" alt="image" src="https://github.com/user-attachments/assets/9f63057f-809b-47b5-8a52-245f8f890831" />
+
+
 Pages connexes :
 
 # [[#projets|Ateliers du CROUS]]
