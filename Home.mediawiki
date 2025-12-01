@@ -235,6 +235,9 @@ https://github.com/arnaudrco/CROUS-micro-python/wiki/Pico-W600
 
 
 Cours d'électricité :
+
+cours d'Electricité de Pascal pour l' association "Auxilia" 
+
 <img width="708" height="546" alt="image" src="https://github.com/user-attachments/assets/9f63057f-809b-47b5-8a52-245f8f890831" />
 
 
