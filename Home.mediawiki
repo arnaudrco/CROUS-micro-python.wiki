@@ -53,9 +53,7 @@ Il est possible de réaliser le montage sans fil en utilisant les deux broches 5
    plus = Pin(6, Pin.OUT)
    plus.value(1)
    gnd.value(0)
-   led=Pin(8,Pin.OUT)
-   time.sleep(1)
-   led.value(0)
+   time.sleep(0.1)
    i2c = I2C(0, sda=Pin(8), scl=Pin(7))
 
 <img width="329" height="333" alt="image" src="https://github.com/user-attachments/assets/05e19e4d-162d-493d-894f-929fa19fe497" />
