@@ -12,6 +12,13 @@ Pour installer le clone nano 3 de la carte arduino nano V3.0 :
 
     https://raw.githubusercontent.com/dbuezas/lgt8fx/master/package_lgt8fx_index.json
 
+Pour l'environnement esp32
+
+    https://raw.githubusercontent.com/espressif/arduino-esp32/gh-pages/package_esp32_index.json
+
+<img width="800" height="588" alt="image" src="https://github.com/user-attachments/assets/4ff0157f-b92e-41dd-b578-69d5e3ca6fd2" />
+
+
 Une fois installée, je choisis la carte
 
 ![image](https://github.com/arnaudrco/CROUS-micro-python/assets/90700891/2072782d-3094-41ce-92e0-f7be3af52c33)
