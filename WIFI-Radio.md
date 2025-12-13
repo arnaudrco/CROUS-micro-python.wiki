@@ -39,6 +39,8 @@ Stations ici
 
 code [ICI](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
 
+[otronic-wifi-radio](https://github.com/arnaudrco/CROUS-micro-python/blob/main/otronic-wifi-radio.zip)
+
 MAX98357A (sortie haut parleur 3W)ou PCM5102a (sortie jack)
 
 <img width="354" height="216" alt="image" src="https://github.com/user-attachments/assets/396b09ae-e90e-4480-ba76-0d340b9fba5f" />
