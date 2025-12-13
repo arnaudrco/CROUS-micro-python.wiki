@@ -2,6 +2,7 @@
 
 # Recevoir la radio par internet
 
+La reception de la bande FM est mauvaise ? Vous voulez une "webradio" qui n’existe pas sur DAB+ ? La réalisation est possible pour quelques euros
 
 [comment-ecouter-radio-france](https://www.radiofrance.fr/comment-ecouter-radio-france)
 
@@ -31,3 +32,8 @@ Stations France Culture
 Stations ici
 
     100% Chanson Française : https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?id=radiofranceBose
+
+## [sortie haut parleur](https://www.otronic.nl/fr/schemas-de-raccordement-et-code-dexemple/schema-de-connexion-pour-la-radio-wifi-max98357a-e/)
+
+<img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
+
