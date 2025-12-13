@@ -37,10 +37,6 @@ Stations ici
 
 <img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
 
-version miniature
-
-<img width="497" height="207" alt="image" src="https://github.com/user-attachments/assets/62fe72f9-152e-43ea-b406-f0b299da44c7" />
-
 code [ICI](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
 
 <img width="354" height="216" alt="image" src="https://github.com/user-attachments/assets/396b09ae-e90e-4480-ba76-0d340b9fba5f" />
