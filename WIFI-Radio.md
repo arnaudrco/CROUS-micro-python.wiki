@@ -33,13 +33,16 @@ Stations ici
 
     100% Chanson Française : https://stream.radiofrance.fr/fbchansonfrancaise/fbchansonfrancaise.m3u8?id=radiofranceBose
 
-## [sortie haut parleur](https://www.otronic.nl/fr/schemas-de-raccordement-et-code-dexemple/schema-de-connexion-pour-la-radio-wifi-max98357a-e/)
+## [sortie haut parleur](https://www.otronic.nl/fr/schemas-de-raccordement-et-code-dexemple/schema-de-connexion-pour-la-radio-wifi-max98357a-e/) ou [jack](https://forum.arduino.cc/t/web-radio-esp32/1333441)
 
 <img width="803" height="503" alt="image" src="https://github.com/user-attachments/assets/563072d1-b113-4df3-915e-7a012ba56169" />
 
-## [sortie jack](https://forum.arduino.cc/t/web-radio-esp32/1333441)
+version miniature
 
 <img width="497" height="207" alt="image" src="https://github.com/user-attachments/assets/62fe72f9-152e-43ea-b406-f0b299da44c7" />
 
 code [ICI](https://github.com/arnaudrco/CROUS-micro-python/blob/main/jack.h)
+
+<img width="354" height="216" alt="image" src="https://github.com/user-attachments/assets/396b09ae-e90e-4480-ba76-0d340b9fba5f" />
+
 
