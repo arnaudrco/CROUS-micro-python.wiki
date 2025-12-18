@@ -78,6 +78,15 @@ La version "wroom" est encore différente ; RGB doit être soudé pour allumer l
 
 <img width="718" height="319" alt="image" src="https://github.com/user-attachments/assets/37aedac2-3fc7-4592-a13f-2fb39ad9a187" />
 
+Pour un afficheur SPI
+
+spi = SPI(1, baudrate=40000000, sck=Pin(1), mosi=Pin(2), miso=None)
+reset = Pin(3, Pin.OUT)
+dc    = Pin(4, Pin.OUT)
+cs    = Pin(5, Pin.OUT)
+bl    = Pin(6, Pin.OUT)
+
+
 
 <span id="développement-micropython"></span>
 = Développement micropython =
