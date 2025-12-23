@@ -18,6 +18,10 @@ Pour l'environnement esp32
 
 <img width="800" height="588" alt="image" src="https://github.com/user-attachments/assets/4ff0157f-b92e-41dd-b578-69d5e3ca6fd2" />
 
+Pour l'environnement esp8266
+
+    https://dl.espressif.com/dl/package_esp32_index.json
+
 
 Une fois installée, je choisis la carte
 
