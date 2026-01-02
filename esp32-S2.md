@@ -2,16 +2,25 @@
 
 <img width="199" height="256" alt="image" src="https://github.com/user-attachments/assets/1cdddcba-6079-423c-b01d-e637845d1061" />
 
-## web radio simple
+## banc de test 
+
+Une web radio simple
+
+Lire [webradio](https://github.com/arnaudrco/exemples/wiki/Webradio) 
+
+Code à compiler avec les options  outils > partition > HUGE APP et "enable" SPRAM
+
+https://github.com/arnaudrco/exemples/tree/main/jack3
 
 ## comprendre le fonctionnement
 
+Comment savoir si le signal audio fonctionne ? il utilise le format I2S ; avec un oscilloscope je mesure
 
-signal B 700 KHz
+signal Bck 700 KHz
 
 <img width="438" height="470" alt="image" src="https://github.com/user-attachments/assets/539e2a98-e762-4be4-a015-f4d21fb98ae8" />
 
-signal D à 21 KHz
+signal Din à 21 KHz environ
 
 <img width="440" height="476" alt="image" src="https://github.com/user-attachments/assets/2d032443-f4aa-4a81-a4e2-2ab842db5469" />
 
