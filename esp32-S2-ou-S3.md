@@ -1,5 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+
+
 # banc de test S2
 
 <img width="199" height="256" alt="image" src="https://github.com/user-attachments/assets/1cdddcba-6079-423c-b01d-e637845d1061" />
@@ -26,6 +28,8 @@ https://github.com/arnaudrco/exemples/tree/main/jack3
 
 code [ICI](https://github.com/arnaudrco/exemples/blob/main/S3-jack/S3-jack.ino)
 
+Code à compiler avec les options outils > partition > HUGE APP et SPRAM > QSPI
+
 ## comprendre le fonctionnement
 
 Comment savoir si le signal audio fonctionne ? il utilise le format I2S ; avec un oscilloscope je mesure
@@ -37,5 +41,7 @@ signal Bck 700 KHz
 signal Din à 21 KHz environ
 
 <img width="440" height="476" alt="image" src="https://github.com/user-attachments/assets/2d032443-f4aa-4a81-a4e2-2ab842db5469" />
+
+Lire de nombreux essais en [Python](https://github.com/arnaudrco/CROUS-micro-python/wiki) 
 
 
