@@ -13,8 +13,9 @@ les broches sont sur 4 rangées
 
 ## Une web radio simple avec un S2
 
-<img width="383" height="463" alt="image" src="https://github.com/user-attachments/assets/7b9632b4-a3f7-444d-9231-e8e452935ec7" />
+La broche SCK doit être mise à 0V (GND ).
 
+<img width="693" height="718" alt="image" src="https://github.com/user-attachments/assets/a1e75963-dccd-4137-8385-eee513524571" />
 
 Lire [webradio](https://github.com/arnaudrco/exemples/wiki/Webradio) 
 
