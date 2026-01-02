@@ -1,5 +1,7 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
+# banc de test S2
+
 <img width="199" height="256" alt="image" src="https://github.com/user-attachments/assets/1cdddcba-6079-423c-b01d-e637845d1061" />
 
 les broches sont sur 4 rangées
@@ -7,15 +9,22 @@ les broches sont sur 4 rangées
 <img width="397" height="502" alt="image" src="https://github.com/user-attachments/assets/61150557-ee4d-4b4b-ad29-b101eb3d87de" />
 
 
-## banc de test 
+## Une web radio simple avec un S2
 
-Une web radio simple
+<img width="383" height="463" alt="image" src="https://github.com/user-attachments/assets/7b9632b4-a3f7-444d-9231-e8e452935ec7" />
+
 
 Lire [webradio](https://github.com/arnaudrco/exemples/wiki/Webradio) 
 
 Code à compiler avec les options  outils > partition > HUGE APP et "enable" SPRAM
 
 https://github.com/arnaudrco/exemples/tree/main/jack3
+
+## web radio S3
+
+<img width="607" height="503" alt="image" src="https://github.com/user-attachments/assets/c5eb76aa-a7a7-4b2a-b42d-571c417727f9" />
+
+code [ICI](https://github.com/arnaudrco/exemples/blob/main/S3-jack/S3-jack.ino)
 
 ## comprendre le fonctionnement
 
