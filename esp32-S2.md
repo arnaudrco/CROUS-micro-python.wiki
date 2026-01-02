@@ -2,6 +2,11 @@
 
 <img width="199" height="256" alt="image" src="https://github.com/user-attachments/assets/1cdddcba-6079-423c-b01d-e637845d1061" />
 
+les broches sont sur 4 rangées
+
+<img width="397" height="502" alt="image" src="https://github.com/user-attachments/assets/61150557-ee4d-4b4b-ad29-b101eb3d87de" />
+
+
 ## banc de test 
 
 Une web radio simple
