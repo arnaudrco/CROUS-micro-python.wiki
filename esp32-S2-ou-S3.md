@@ -17,16 +17,16 @@ les broches sont sur 4 rangées
 
 [TouchRead](https://github.com/arnaudrco/CROUS-micro-python/blob/main/TouchRead.ino)
 
-T0 	GPIO4
-T1 	GPIO0
-T2 	GPIO2
-T3 	MTDO
-T4 	MTCK
-T5 	MTDI
-T6 	MTMS
-T7 	GPIO27
-T8 	32K_XN
-T9 	32K_XP
+* T0 	GPIO4
+* T1 	GPIO0
+* T2 	GPIO2
+* T3 	MTDO
+* T4 	MTCK
+* T5 	MTDI
+* T6 	MTMS
+* T7 	GPIO27
+* T8 	32K_XN
+* T9 	32K_XP
 
 ## Une web radio simple avec un S2
 
