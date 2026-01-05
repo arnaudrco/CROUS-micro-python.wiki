@@ -10,6 +10,23 @@ les broches sont sur 4 rangées
 
 <img width="397" height="502" alt="image" src="https://github.com/user-attachments/assets/61150557-ee4d-4b4b-ad29-b101eb3d87de" />
 
+## Touches capacitives
+
+<img width="236" height="173" alt="image" src="https://github.com/user-attachments/assets/a2fae0ef-fd10-434f-bc38-77e8c650df9c" />
+
+
+[TouchRead](https://github.com/arnaudrco/CROUS-micro-python/blob/main/TouchRead.ino)
+
+T0 	GPIO4
+T1 	GPIO0
+T2 	GPIO2
+T3 	MTDO
+T4 	MTCK
+T5 	MTDI
+T6 	MTMS
+T7 	GPIO27
+T8 	32K_XN
+T9 	32K_XP
 
 ## Une web radio simple avec un S2
 
