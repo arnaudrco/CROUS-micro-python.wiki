@@ -4,24 +4,16 @@ Platformio a longtemps était très complexe à utiliser ; il me manquait les fi
 
 
 
-[platformio]
-# esp32S2  or  esp32
-default_envs = esp32S2
-#Uncomment only one of the folders to select what example to run:
-#src_dir = tests/1-hello-world
-#src_dir = tests/wifi/1-connect
-src_dir = tests/wifi/server
-#src_dir = tests/wifi/mdns
-#src_dir = tests/protocols/udp
-#src_dir = tests/protocols/udp-decompress-brotli
-#src_dir = tests/protocols/http-client
-#src_dir = tests/sleep-modes/deepsleep
-#src_dir = tests/peripherals/pwm
-#src_dir = tests/peripherals/i2c ; needs *-libs env
-#src_dir = tests/peripherals/i2c-scanner
+    [platformio]
+    # esp32S2  or  esp32
+    default_envs = esp32S2
+    #Uncomment only one of the folders to select what example to run:
+    #src_dir = tests/1-hello-world
+    #src_dir = tests/wifi/1-connect
 
-[env:esp32S2]
-platform = https://github.com/platformio/platform-espressif32.git#feature/idf-v4.0
-board = esp32dev
-framework = arduino
-board_build.mcu = esp32s2
+
+    [env:esp32S2]
+    platform = https://github.com/platformio/platform-espressif32.git#feature/idf-v4.0
+    board = esp32dev
+    framework = arduino
+    board_build.mcu = esp32s2
