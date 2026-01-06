@@ -2,6 +2,8 @@
 
 Il me manque une interface pour créer des boutons sans mécanique ; cela existe sur des esp ; j'ai testé le fonctionnement des touches capacitives
 
+# [esp32-S2-ou-S3](https://github.com/arnaudrco/CROUS-micro-python/wiki/esp32-S2-ou-S3)
+
 # Touches capacitives esp32
 
 <img width="569" height="320" alt="image" src="https://github.com/user-attachments/assets/939b5d45-3270-40c7-b633-763b650f1378" />
