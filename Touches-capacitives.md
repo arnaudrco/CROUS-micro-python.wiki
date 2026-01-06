@@ -12,9 +12,20 @@ C'est magique ; on peut les utiliser pour remplacer les boutons-poussoirs : la f
 
 <img width="147" height="106" alt="image" src="https://github.com/user-attachments/assets/5cbad07a-e4ab-4eb2-b534-2bc4911f4c1f" />
 
-les broches capacitives
+les broches capacitives sont en vert
 
-<img width="776" height="330" alt="image" src="https://github.com/user-attachments/assets/7656d5ac-423f-4ba0-a7db-cb65535ab498" />
+<img width="702" height="335" alt="image" src="https://github.com/user-attachments/assets/49c7db9a-1e6d-451b-b314-be41f03196d3" />
+
+* T0 	GPIO 4
+* T1 	GPIO 0
+* T2 	GPIO 2
+* T3 	GPIO 15
+* T4 	GPIO 13
+* T5 	GPIO 12
+* T6 	GPIO 14
+* T7 	GPIO 27
+* T8 	GPIO 33
+* T9 	GPIO 32
 
 https://github.com/espressif/arduino-esp32/blob/master/libraries/ESP32/examples/Touch/TouchRead/TouchRead.ino
 
