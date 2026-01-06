@@ -4,7 +4,11 @@ Il me manque une interface pour créer des boutons sans mécanique ; cela existe
 
 # [esp32-S2-ou-S3](https://github.com/arnaudrco/CROUS-micro-python/wiki/esp32-S2-ou-S3)
 
+banc de test
+
 # Touches capacitives esp32
+
+En touchant le fil j'allume la LED !
 
 <img width="638" height="651" alt="image" src="https://github.com/user-attachments/assets/d45aa050-503d-47b4-8418-a50eaae7a563" />
 
