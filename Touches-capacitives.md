@@ -6,7 +6,7 @@ Il me manque une interface pour créer des boutons sans mécanique ; cela existe
 
 # Touches capacitives esp32
 
-<img width="569" height="320" alt="image" src="https://github.com/user-attachments/assets/939b5d45-3270-40c7-b633-763b650f1378" />
+<img width="630" height="651" alt="image" src="https://github.com/user-attachments/assets/f250e759-2d5c-4934-a2cd-32c0ed1fa6ca" />
 
 C'est magique ; on peut les utiliser pour remplacer les boutons-poussoirs : la fonction touchread donne directement une valeur très faible (ici 270) lorsque je touche le fil 
 
