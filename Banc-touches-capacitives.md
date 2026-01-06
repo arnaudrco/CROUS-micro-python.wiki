@@ -2,7 +2,7 @@
 
 Il me manque une interface pour créer des boutons sans mécanique ; cela existe sur des esp ; j'ai testé le fonctionnement des touches capacitives
 
-# esp32
+# Touches capacitives esp32
 
 C'est magique ; la fonction touchread donne directement une valeur très faible (ici 270) lorsque je touche le fil 
 
