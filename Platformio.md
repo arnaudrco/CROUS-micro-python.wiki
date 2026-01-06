@@ -9,20 +9,16 @@ https://platformio.org/platformio-ide
 Platformio a longtemps était très complexe à utiliser ; il me manquait les fichiers "ini" d'initialisation ; l'interface s'est bien améliorée 
 
 
-
-    [platformio]
-    # esp32S2  or  esp32
-    default_envs = esp32S2
-    #Uncomment only one of the folders to select what example to run:
-    #src_dir = tests/1-hello-world
-    #src_dir = tests/wifi/1-connect
-
-
     [env:esp32S2]
     platform = https://github.com/platformio/platform-espressif32.git#feature/idf-v4.0
     board = esp32dev
     framework = arduino
     board_build.mcu = esp32s2
+
+    [env:featheresp8266]
+    platform = espressif8266
+    framework = arduino
+    board=huzzah
 
 
 # météo des aéroports
