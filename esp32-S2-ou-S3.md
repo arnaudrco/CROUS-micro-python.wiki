@@ -14,9 +14,6 @@ les broches sont sur 4 rangées
 
 <img width="236" height="173" alt="image" src="https://github.com/user-attachments/assets/a2fae0ef-fd10-434f-bc38-77e8c650df9c" />
 
-
-[TouchRead](https://github.com/arnaudrco/CROUS-micro-python/blob/main/TouchRead.ino)
-
 * T0 	GPIO4
 * T1 	GPIO0
 * T2 	GPIO2
@@ -27,6 +24,14 @@ les broches sont sur 4 rangées
 * T7 	GPIO27
 * T8 	32K_XN
 * T9 	32K_XP
+
+### banc de test
+
+Comment fonctionne les touches "capacitives" ? banc de test avec une boucle pour lire la fonction ; les sorties varient de 150 à zéro 
+
+<img width="629" height="417" alt="image" src="https://github.com/user-attachments/assets/1da2c805-b6cb-4ee1-83f9-9369503650bf" />
+
+Code [TouchRead](https://github.com/arnaudrco/CROUS-micro-python/blob/main/TouchRead.ino)
 
 ## Une web radio simple avec un S2
 
