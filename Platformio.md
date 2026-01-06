@@ -23,3 +23,46 @@ Platformio a longtemps était très complexe à utiliser ; il me manquait les fi
     board = esp32dev
     framework = arduino
     board_build.mcu = esp32s2
+
+
+# météo des aéroports
+
+
+<img width="562" height="541" alt="image" src="https://github.com/user-attachments/assets/b222a8f7-1533-4adc-8121-747ffd8c58fc" />
+
+pas simple d'utilisation ; prenez l'exemple et suivez le tuto https://github.com/OttoMeister/ESP32-1732S019/blob/main/ESP32-1732S019_Display1.ino
+
+Montage d'un écran S3-1732s019 avec platformio en 3 étapes : indiquez le dossier (1) ou se trouve les fichiers (2) puis utiliser (3) pour compiler et télécharger
+
+    git clone https://github.com/OttoMeister/ESP32-1732S019
+    cd ESP32-1732S019/
+    platformio run 
+    platformio run --upload-port  /dev/ttyUSB0 -t upload
+    platformio run --monitor-port /dev/ttyUSB0 -t monitor
+
+Pour avoir la météo locale, mettre à jour le code de l'aeroport le plus proche ( LFPO pour Orly par exemple )
+ 
+    const char* metar = "https://aviationweather.gov/api/data/metar?ids=LFPO&format=json";// LFPO = Orly (France)
+
+code [ICI](https://github.com/arnaudrco/exemples/blob/main/ESP32-1732S019-main/ESP32-1732S019_Display1.ino)
+
+### fichier de configuration
+
+c'est déroutant pour les utilisateurs arduino  ; il faut créer un fichier d'initialisation ; plus besoin de préciser le type de carte et les options de compilation après cela
+
+platformio.ini contient des données d'environnement 
+
+platform = espressif32
+board = esp32-s3-devkitc-1
+framework = arduino
+board_upload.flash_size = 16MB
+board_build.partitions = default_16MB.csv
+lib_deps = 
+    bodmer/TFT_eSPI@^2.5.34
+    arduino-libraries/NTPClient@^3.2.1
+    amcewen/HTTPClient@^2.2.0
+    bblanchon/ArduinoJson@^7.0.3
+
+
+<img width="341" height="518" alt="image" src="https://github.com/user-attachments/assets/038215fe-668e-436c-b546-2f9db45ea329" />
+
