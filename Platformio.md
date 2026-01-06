@@ -66,3 +66,6 @@ lib_deps =
 
 <img width="341" height="518" alt="image" src="https://github.com/user-attachments/assets/038215fe-668e-436c-b546-2f9db45ea329" />
 
+### [Afficheur-meteo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo)
+ 
+(  projets météo )
