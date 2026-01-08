@@ -2,6 +2,11 @@
 
 Tester la mémoire, le fonctionnement audio en mode I2S ? Pas facile de comprendre pourquoi certaines options sont indispensables ; j'ai pris un exemple avec un banc de test webradio 
 
+# banc de test S3
+
+<img width="664" height="443" alt="image" src="https://github.com/user-attachments/assets/0c505a12-81a9-4b54-ada6-be70976d224f" />
+
+
 # banc de test S2
 
 <img width="199" height="256" alt="image" src="https://github.com/user-attachments/assets/1cdddcba-6079-423c-b01d-e637845d1061" />
