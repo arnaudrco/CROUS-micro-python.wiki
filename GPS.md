@@ -39,5 +39,10 @@ void loop()
   }
 }
 
-
 https://www.raspberryme.com/module-gps-esp32-neo-m8n-enregistreur-et-affichage-sur-google-earth/
+
+## interface micropython
+
+<img width="242" height="302" alt="image" src="https://github.com/user-attachments/assets/8a202a33-db73-4303-8feb-7d890190a952" />
+
+https://randomnerdtutorials.com/raspberry-pi-pico-neo-m8n-gps-micropython/
