@@ -2,11 +2,9 @@
 
 Tester la mémoire, le fonctionnement audio en mode I2S ? Pas facile de comprendre pourquoi certaines options sont indispensables ; j'ai pris un exemple avec un banc de test webradio 
 
-# banc de test S3 zéro
+# S3 super mini
 
-Plusieurs modèles existent ; le S3 zéro et mini n'ont pas les mêmes broches !
-
-<img width="664" height="443" alt="image" src="https://github.com/user-attachments/assets/0c505a12-81a9-4b54-ada6-be70976d224f" />
+<img width="346" height="331" alt="image" src="https://github.com/user-attachments/assets/abeaf646-8c03-415e-91bd-ae226a25884f" />
 
 # banc de test S2
 
