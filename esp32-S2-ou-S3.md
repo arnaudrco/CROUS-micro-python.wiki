@@ -8,11 +8,6 @@ Plusieurs modèles existent ; le S3 zéro et mini n'ont pas les mêmes broches !
 
 <img width="664" height="443" alt="image" src="https://github.com/user-attachments/assets/0c505a12-81a9-4b54-ada6-be70976d224f" />
 
-Les broches
-
-<img width="800" height="800" alt="image" src="https://github.com/user-attachments/assets/3eb215af-c1da-40f1-a818-4642d85d6fda" />
-
-
 # banc de test S2
 
 <img width="199" height="256" alt="image" src="https://github.com/user-attachments/assets/1cdddcba-6079-423c-b01d-e637845d1061" />
