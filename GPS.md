@@ -60,4 +60,5 @@ while True:
             print(line.strip())
     sleep(0.5)
 
+<img width="731" height="430" alt="image" src="https://github.com/user-attachments/assets/4901193c-c576-4d39-9c36-bc81b65360f4" />
 
