@@ -47,13 +47,9 @@ https://www.raspberryme.com/module-gps-esp32-neo-m8n-enregistreur-et-affichage-s
 
 https://randomnerdtutorials.com/raspberry-pi-pico-neo-m8n-gps-micropython/
 
-# Rui Santos & Sara Santos - Random Nerd Tutorials
-# Complete project details at https://RandomNerdTutorials.com/raspberry-pi-pico-neo-m8n-gps-micropython/
-
 import machine
 from time import sleep
 
-# Define the UART pins and create a UART object
 gps_serial = machine.UART(1, baudrate=9600, tx=4, rx=5)
 
 while True:
