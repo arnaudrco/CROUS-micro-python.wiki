@@ -89,6 +89,15 @@ void loop() {
 * T8 	32K_XN
 * T9 	32K_XP
 
+# microPython 
+
+La fonction TouchPad() allume la LED 
+
+<img width="421" height="341" alt="image" src="https://github.com/user-attachments/assets/d4f7655b-a7b9-4c80-89dc-bfb54e5a3ce5" />
+
+
+https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32S3/touch.py
+
 ### banc de test
 
 Comment fonctionne les touches "capacitives" ? banc de test avec une boucle pour lire la fonction ; les sorties varient de 150 à zéro 
