@@ -6,6 +6,9 @@ Tester la mémoire, le fonctionnement audio en mode I2S ? Pas facile de comprend
 
 <img width="346" height="331" alt="image" src="https://github.com/user-attachments/assets/abeaf646-8c03-415e-91bd-ae226a25884f" />
 
+la version mini n'a pas de mémoire "sdram" ; prendre la version "zéro" pour certaines applications comme la webradion du "zéro" ; les [touches-capacitives](https://github.com/arnaudrco/CROUS-micro-python/wiki/Touches-capacitives#touches-capacitives-esp32) fonctionnent parfaitement 
+
+
 # banc de test S2
 
 <img width="199" height="256" alt="image" src="https://github.com/user-attachments/assets/1cdddcba-6079-423c-b01d-e637845d1061" />
