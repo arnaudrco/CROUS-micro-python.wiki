@@ -1,6 +1,8 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-# Flipper
+# [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper#antenne-gps)
+
+un clone de Flipper peut être utilisé : Bruce est le plus pratique
 
 <img width="733" height="713" alt="image" src="https://github.com/user-attachments/assets/b5f536f5-9a98-4ec4-9d7e-ab073f4cd17c" />
 
