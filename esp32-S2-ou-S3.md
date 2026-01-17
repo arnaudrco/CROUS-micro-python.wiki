@@ -61,4 +61,4 @@ Lire de nombreux essais en [Python](https://github.com/arnaudrco/CROUS-micro-pyt
 
 # [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 
-# [Touches-capacitives](https://github.com/arnaudrco/CROUS-micro-python/wiki/Touches-capacitives)
+# [Touches sensitives](https://github.com/arnaudrco/CROUS-micro-python/wiki/Touches-capacitives)
