@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudUrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-Il me manque une interface pour créer des boutons sans mécanique ; cela existe sur des esp ; j'ai testé le fonctionnement des touches capacitives
+Comment réaliser des touches sensitives ? Il me manque une interface pour créer des boutons sans mécanique ; cela existe sur des esp ; j'ai testé le fonctionnement des touches capacitives
 
 # [esp32-S2-ou-S3](https://github.com/arnaudrco/CROUS-micro-python/wiki/esp32-S2-ou-S3)
 
