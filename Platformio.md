@@ -42,7 +42,6 @@ modèle avec écran
 
 <img width="276" height="360" alt="image" src="https://github.com/user-attachments/assets/73a6a1dc-5b11-45f2-b932-72a7675c2003" />
 
-
 # météo des aéroports
 
 
@@ -58,7 +57,7 @@ Montage d'un écran S3-1732s019 avec platformio en 3 étapes : indiquez le dossi
     platformio run --upload-port  /dev/ttyUSB0 -t upload
     platformio run --monitor-port /dev/ttyUSB0 -t monitor
 
-Pour avoir la météo locale, mettre à jour le code de l'aeroport le plus proche ( LFPO pour Orly par exemple )
+Pour avoir la météo locale, mettre à jour le code de l’aéroport le plus proche ( LFPO pour Orly par exemple )
  
     const char* metar = "https://aviationweather.gov/api/data/metar?ids=LFPO&format=json";// LFPO = Orly (France)
 
@@ -86,3 +85,6 @@ lib_deps =
 
 # [Afficheur-meteo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo)
  
+<img width="593" height="634" alt="image" src="https://github.com/user-attachments/assets/53a6e009-3db4-4fd6-9d4a-72a057490e6e" />
+
+[Platformio.ini](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LAUNCHER_CYD-2432S028.ini)
