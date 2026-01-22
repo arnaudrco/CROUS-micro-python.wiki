@@ -23,6 +23,7 @@ Pour un esp8266
     framework = arduino
     board=huzzah
 
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/platformio.ini)
 
 # météo des aéroports
 
