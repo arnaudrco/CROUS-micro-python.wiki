@@ -40,6 +40,7 @@ Pour un esp32
 
 modèle avec écran
 
+<img width="276" height="360" alt="image" src="https://github.com/user-attachments/assets/73a6a1dc-5b11-45f2-b932-72a7675c2003" />
 
 
 # météo des aéroports
