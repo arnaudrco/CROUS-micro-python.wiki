@@ -25,6 +25,23 @@ Pour un esp8266
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/platformio.ini)
 
+Pour un esp32 
+
+    [env:esp32dev]
+    platform = espressif32 
+    board = esp32dev
+    framework = arduino
+    lib_deps =
+         adafruit/Adafruit GFX Library@^1.11.5
+        adafruit/Adafruit ST7735 and ST7789 Library@^1.10.0
+        adafruit/Adafruit LittlevGL Glue Library@^2.1.4
+        adafruit/SdFat - Adafruit Fork@^2.2.1
+        lvgl/lvgl@^8.3.7
+
+modèle avec écran
+
+
+
 # météo des aéroports
 
 
