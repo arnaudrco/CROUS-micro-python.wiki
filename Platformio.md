@@ -83,8 +83,15 @@ lib_deps =
 
 <img width="341" height="518" alt="image" src="https://github.com/user-attachments/assets/038215fe-668e-436c-b546-2f9db45ea329" />
 
+
+
 # [Afficheur-meteo](https://github.com/arnaudrco/exemples/wiki/Afficheur-meteo)
  
 <img width="593" height="634" alt="image" src="https://github.com/user-attachments/assets/53a6e009-3db4-4fd6-9d4a-72a057490e6e" />
 
 [Platformio.ini](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LAUNCHER_CYD-2432S028.ini)
+
+### Fichiers d'initialisation tout pret
+
+pas facile de créer chaque fois son fichier ; pensez à renommer les fichiers en platformio.ini ; collection de fichiers d'initialisation [ICI](https://github.com/arnaudrco/exemples/tree/main/PlatformIO)
+
