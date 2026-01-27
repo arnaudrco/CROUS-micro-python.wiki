@@ -4,7 +4,7 @@
 
 # [radio](https://github.com/arnaudrco/exemples/wiki/Webradio#prototype-avec-un-s3-super-mini) 
 
-monter une radio économique en recyclant une enceinte, avec un-s3-super-mini et un module "jack" ou "HP" 
+Pas facile à programmer ? utilisez PlatformIO pour monter une radio économique  avec un-s3-super-mini et un module "jack" ou "HP" et en recyclant une enceinte
 
 # reprendre les projets arduino 
 
