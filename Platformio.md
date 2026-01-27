@@ -13,7 +13,7 @@ j'installe les bibliothèques dans platformio.ini
 
 <img width="184" height="64" alt="image" src="https://github.com/user-attachments/assets/06c6ce98-bd79-445a-80c9-2ac62b68141c" />
 
-l'IDE esp chinois est très lourd et le nouvel IDE arduino 2.0 qui est commercial maintenant, ne prend pas bien les cartes esp32 nouvelles version S3 et C3 ; finalement, une fois compris la création des fichiers d'initialisation "platformio.ini" le compilateur est 10 fois plus rapide, la gestion des bibliothèques plus simples : en les déclarant sur "lib_deps" tout simplement, et je n'ai plus à rentrer individuellement chaque fois tous les paramètres additionnels : type de carte, mémoire sdram, "huge app" ..
+l'IDE esp chinois est très lourd et le nouvel IDE arduino "2.0" qui est commercial maintenant, ne prend pas bien les cartes esp32 nouvelles version S3 et C3 ; finalement, une fois compris la création des fichiers d'initialisation "platformio.ini" le compilateur est 10 fois plus rapide, la gestion des bibliothèques plus simples : en les déclarant sur "lib_deps" tout simplement, et je n'ai plus à rentrer individuellement chaque fois tous les paramètres additionnels : type de carte, mémoire sdram, "huge app" . J'ai mis en fin de page des exemples de fichiers "ini" bien pratiques
 
 # installation  
 
