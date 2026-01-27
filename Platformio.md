@@ -9,7 +9,7 @@ Pas facile de changer pour les habitués du monde arduino ; Platformio compile p
     [platformio]
     src_dir = ( ce que vous voulez )
 
-j'installe les bibiothèques dans platformio.ini
+j'installe les bibliothèques dans platformio.ini
 
 <img width="184" height="64" alt="image" src="https://github.com/user-attachments/assets/06c6ce98-bd79-445a-80c9-2ac62b68141c" />
 
