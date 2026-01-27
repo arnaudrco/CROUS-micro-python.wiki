@@ -4,10 +4,15 @@
 
 # reprendre les projets arduino 
 
-Pas facile de changer pour les habitués du monde arduino ; Platformio compile par défaut /src et les fichiers "ino" sont reconnus ; je peux les compiler directement dans le répertoire d'origine en ajoutant
+Pas facile de changer pour les habitués du monde arduino ; Platformio compile par défaut /src et les fichiers "ino" sont reconnus ; je peux les compiler directement dans le répertoire d'origine en ajoutant ou en placant le fichier dans un répertoire /src
 
     [platformio]
     src_dir = .
+
+j'installe les bibiothèques dans platformio
+
+<img width="184" height="64" alt="image" src="https://github.com/user-attachments/assets/06c6ce98-bd79-445a-80c9-2ac62b68141c" />
+
 
 # installation  
 
