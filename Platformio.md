@@ -2,6 +2,10 @@
 
 ![image](https://user-images.githubusercontent.com/90700891/210764132-2e332095-5003-462e-837e-8cc9216c13ac.png)
 
+# [radio](https://github.com/arnaudrco/exemples/wiki/Webradio#prototype-avec-un-s3-super-mini) 
+
+monter une radio économique en recyclant une enceinte, avec un-s3-super-mini et un module "jack" ou "HP" 
+
 # reprendre les projets arduino 
 
 Pas facile de changer pour les habitués du monde arduino ; Platformio compile par défaut /src et les fichiers "ino" sont reconnus ; je peux les compiler directement dans le répertoire d'origine en ajoutant ou en placant le fichier dans un répertoire /src
