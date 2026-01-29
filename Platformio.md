@@ -25,7 +25,16 @@ https://platformio.org/platformio-ide
 
 Platformio a longtemps était très complexe à utiliser ; il me manquait les fichiers "ini" d'initialisation ; l'interface s'est bien améliorée 
 
-Pour un esp32S2
+## arduino nano 3
+
+    [env:wavgatnano]
+    platform = atmelavr
+    board = wavgatnano
+    framework = arduino
+    platform-package = framework-arduino-avr-lgt8f
+    upload_protocol = arduino
+
+## Pour un esp32S2
 
     [env:esp32S2]
     platform = https://github.com/platformio/platform-espressif32.git#feature/idf-v4.0
@@ -33,7 +42,7 @@ Pour un esp32S2
     framework = arduino
     board_build.mcu = esp32s2
 
-Pour un esp8266
+## Pour un esp8266
 
     [env:featheresp8266]
     platform = espressif8266
