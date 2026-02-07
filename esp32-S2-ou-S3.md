@@ -67,9 +67,7 @@ Lire de nombreux essais en [Python](https://github.com/arnaudrco/CROUS-micro-pyt
 
 # Applications vocales
 
-## mot clé
-
-reconnaissance de mot
+## reconnaissance de mot clé
 
 <img width="622" height="470" alt="image" src="https://github.com/user-attachments/assets/6448488a-24cb-4362-9c13-b086f2c378e5" />
 
