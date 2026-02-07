@@ -64,3 +64,33 @@ Lire de nombreux essais en [Python](https://github.com/arnaudrco/CROUS-micro-pyt
 # [Webradio](https://github.com/arnaudrco/exemples/wiki/Webradio)
 
 # [Touches sensitives](https://github.com/arnaudrco/CROUS-micro-python/wiki/Touches-capacitives)
+
+# Applications vocales
+
+## mot clé
+
+reconnaissance de mot
+
+<img width="622" height="470" alt="image" src="https://github.com/user-attachments/assets/6448488a-24cb-4362-9c13-b086f2c378e5" />
+
+www.hackster.io/amy/keyword-spotting-on-esp32-s3-with-inmp441-and-max7219-c3de33
+
+## assistant vocal 
+
+<img width="673" height="476" alt="image" src="https://github.com/user-attachments/assets/c6feecb0-79c0-428a-9b47-82a62fc2176d" />
+
+https://github.com/derdacavga/Esp32-Ai-Voice-Assistant
+
+## interface web
+
+web socket 
+
+<img width="639" height="360" alt="image" src="https://github.com/user-attachments/assets/b8a4ee11-3d7e-47bf-ae30-20916eee9701" />
+
+https://github.com/0015/ThatProject/tree/master/ESP32_MICROPHONE/Broadcasting_Your_Voice/wsAudioServer
+
+## LORA 
+
+<img width="729" height="391" alt="image" src="https://github.com/user-attachments/assets/f6c368de-b9b0-475a-b5ec-5dff3a3bb0e7" />
+
+https://github.com/0015/ThatProject/tree/master/ESP32-LoRa/Chat_APP_SX1262
