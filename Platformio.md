@@ -2,6 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/90700891/210764132-2e332095-5003-462e-837e-8cc9216c13ac.png)
 
+Nous avons une multitudes de "plateformes" éléctroniques avec des controleurs perfectionnés , des commandes de boutons, des écrans tactiles ; amusez vous à reprendre des projets : un simple écran tactile avec un controleur, une station météo, une radio 
 
 # [radio](https://github.com/arnaudrco/exemples/wiki/Webradio#prototype-avec-un-s3-super-mini) 
 
@@ -118,12 +119,15 @@ lib_deps =
 
 [Platformio.ini](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LAUNCHER_CYD-2432S028.ini)
 
+# Comprendre
 
-# bibliothèque d'écrans tactiles 
+##  bibliothèque d'écrans tactiles 
 
 <img width="711" height="335" alt="image" src="https://github.com/user-attachments/assets/993a9342-5fc0-488e-a2b2-574563d3be20" />
 
 https://github.com/rzeldent/platformio-espressif32-sunton/tree/main
+
+Lorsque le tuto ne fonctionne pas, je suis perdu ; une des étapes bloque ; amuusez vous à faire un projet plus simple ou réalisez le par partie pour comprendre le fonctionnement : amusez vous avec les "boards"
 
 https://randomnerdtutorials.com/programming-esp32-cyd-cheap-yellow-display-vs-code/
 
