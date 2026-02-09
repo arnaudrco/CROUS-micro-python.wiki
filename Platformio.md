@@ -2,7 +2,7 @@
 
 ![image](https://user-images.githubusercontent.com/90700891/210764132-2e332095-5003-462e-837e-8cc9216c13ac.png)
 
-Nous avons une multitudes de "plateformes" éléctroniques avec des controleurs perfectionnés , des commandes de boutons, des écrans tactiles ; amusez vous à reprendre des projets : un simple écran tactile avec un controleur, une station météo, une radio 
+Nous avons une multitudes de "plateformes" électroniques avec des controleurs perfectionnés , des commandes de boutons, des écrans tactiles ; amusez vous à reprendre des projets : un simple écran tactile avec un controleur, une station météo, une radio 
 
 # [radio](https://github.com/arnaudrco/exemples/wiki/Webradio#prototype-avec-un-s3-super-mini) 
 
