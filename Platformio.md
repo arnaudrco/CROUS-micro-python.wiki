@@ -131,6 +131,14 @@ Lorsque le tuto ne fonctionne pas, je suis perdu ; une des étapes bloque ; amuu
 
 https://randomnerdtutorials.com/programming-esp32-cyd-cheap-yellow-display-vs-code/
 
+### "boards"
+
+les constructeurs ont des listes de description de carte dans un drôle de format composé d'une structure d'accolades "JSON" ; le fichier est à installer dans le répertoire  "/boards"
+
+<img width="523" height="313" alt="image" src="https://github.com/user-attachments/assets/7f5170eb-d481-42ed-8ab3-3c0f30e2aaac" />
+
+https://github.com/rzeldent/platformio-espressif32-sunton
+
 ## Fichiers d'initialisation tout pret
 
 pas facile de créer chaque fois son fichier ; pensez à renommer les fichiers en platformio.ini ; collection de fichiers d'initialisation [ICI](https://github.com/arnaudrco/exemples/tree/main/PlatformIO)
