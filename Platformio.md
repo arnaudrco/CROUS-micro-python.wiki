@@ -140,7 +140,7 @@ le fichier est à installer dans le répertoire  "/boards"
 
 <img width="523" height="313" alt="image" src="https://github.com/user-attachments/assets/7f5170eb-d481-42ed-8ab3-3c0f30e2aaac" />
 
-https://github.com/rzeldent/platformio-espressif32-sunton
+Liste de fichiers d'un fabricant https://github.com/rzeldent/platformio-espressif32-sunton
 
 ## Fichiers d'initialisation tout pret
 
