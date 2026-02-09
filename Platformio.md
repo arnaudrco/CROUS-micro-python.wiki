@@ -131,6 +131,9 @@ Lorsque le tuto ne fonctionne pas, je suis perdu ; une des étapes bloque ; amuu
 
 https://randomnerdtutorials.com/programming-esp32-cyd-cheap-yellow-display-vs-code/
 
+test écran [esp32r024](https://github.com/arnaudrco/CROUS-micro-python/blob/main/esp32r024/esp32r024.ino)
+
+
 ### "boards"
 
 les constructeurs ont des listes de description de carte dans un drôle de format composé d'une structure d'accolades "JSON" 
