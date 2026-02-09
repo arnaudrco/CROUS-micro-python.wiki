@@ -133,7 +133,10 @@ https://randomnerdtutorials.com/programming-esp32-cyd-cheap-yellow-display-vs-co
 
 ### "boards"
 
-les constructeurs ont des listes de description de carte dans un drôle de format composé d'une structure d'accolades "JSON" ; le fichier est à installer dans le répertoire  "/boards"
+les constructeurs ont des listes de description de carte dans un drôle de format composé d'une structure d'accolades "JSON" 
+<img width="344" height="150" alt="image" src="https://github.com/user-attachments/assets/c6decb65-e387-411a-9098-8d785a391225" />
+
+le fichier est à installer dans le répertoire  "/boards"
 
 <img width="523" height="313" alt="image" src="https://github.com/user-attachments/assets/7f5170eb-d481-42ed-8ab3-3c0f30e2aaac" />
 
