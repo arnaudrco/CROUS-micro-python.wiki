@@ -60,6 +60,8 @@ Il est possible de réaliser le montage sans fil en utilisant les deux broches 5
 
 https://github.com/arnaudrco/CROUS-micro-python/blob/main/oled.py
 
+https://github.com/arnaudrco/CROUS-micro-python/blob/main/ssd1306.py
+
 == S3 ==
 
 brochage : cette fois, aucun fil n’est nécessaire pour la version zéro !
