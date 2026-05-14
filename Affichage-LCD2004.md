@@ -6,7 +6,7 @@ https://github.com/Danielerikrust/LCD-20x4-Feed
 
 <img width="586" height="487" alt="image" src="https://github.com/user-attachments/assets/f694b447-aa06-4dd4-a807-f8a7e7400531" />
 
-Avec un esp32 C3 
+Avec un esp32 C3 , j'ajoute LCD_Display.py dans lib
 
 <img width="385" height="623" alt="image" src="https://github.com/user-attachments/assets/10fa7140-3a28-4922-99f9-da4fdcea7e5a" />
 
@@ -20,3 +20,5 @@ Avec un esp32 C3
     lcd.putstr("Demo Drone ANUMBY")
     lcd.move_to(0, 1)
     lcd.putstr("ESP32-C3 OK!")
+
+<img width="976" height="412" alt="image" src="https://github.com/user-attachments/assets/3c95f3f2-806d-4c2c-a18b-88a152ead60d" />
