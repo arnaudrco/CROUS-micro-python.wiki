@@ -10,6 +10,8 @@ Avec un esp32 C3 , j'ajoute LCD_Display.py dans lib
 
 <img width="385" height="623" alt="image" src="https://github.com/user-attachments/assets/10fa7140-3a28-4922-99f9-da4fdcea7e5a" />
 
+CODE
+
     import time
     from machine import I2C, Pin
     from LCD_Display import LcdApi, I2CLcd
