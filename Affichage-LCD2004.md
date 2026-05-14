@@ -10,3 +10,13 @@ Avec un esp32 C3
 
 <img width="385" height="623" alt="image" src="https://github.com/user-attachments/assets/10fa7140-3a28-4922-99f9-da4fdcea7e5a" />
 
+    import time
+    from machine import I2C, Pin
+    from LCD_Display import LcdApi, I2CLcd
+
+    i2c = I2C(0, sda=Pin(8), scl=Pin(9), freq=400000) 
+    lcd = I2CLcd(i2c, 0x27, 4, 20)
+
+    lcd.putstr("Demo Drone ANUMBY")
+    lcd.move_to(0, 1)
+    lcd.putstr("ESP32-C3 OK!")
