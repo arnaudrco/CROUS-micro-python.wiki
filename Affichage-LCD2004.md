@@ -25,6 +25,8 @@ Très pratique avec une focntion "feed" pour remplir l'écran https://github.com
 
 Pour ajouter la biblothèque, clic dans lib ( "appareil micropython") , puis clic sur le fichier ("cet ordinateur") puis télécharger vers /lib 
 
+<img width="737" height="303" alt="image" src="https://github.com/user-attachments/assets/6658c68e-74ed-4be3-99ac-8a2044c81b64" />
+
 
     import time
     from machine import I2C, Pin
