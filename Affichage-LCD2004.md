@@ -25,6 +25,9 @@ Très pratique avec une focntion "feed" pour remplir l'écran https://github.com
 
 Pour ajouter la biblothèque, se placer dans lib, puis un clic droit sur le fichier et télécharger vers /lib 
 
+<img width="976" height="412" alt="image" src="https://github.com/user-attachments/assets/3c95f3f2-806d-4c2c-a18b-88a152ead60d" />
+
+
     import time
     from machine import I2C, Pin
     from LCD_Display import LcdApi, I2CLcd
@@ -35,9 +38,6 @@ Pour ajouter la biblothèque, se placer dans lib, puis un clic droit sur le fich
     lcd.putstr("Demo Drone ANUMBY")
     lcd.move_to(0, 1)
     lcd.putstr("ESP32-C3 OK!")
-
-<img width="976" height="412" alt="image" src="https://github.com/user-attachments/assets/3c95f3f2-806d-4c2c-a18b-88a152ead60d" />
-
 
 
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
