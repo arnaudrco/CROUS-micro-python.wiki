@@ -6,11 +6,15 @@ Comment lire facilement des données d'un capteur ? les afficheurs LCD1602 (16x2
 
 <img width="795" height="660" alt="image" src="https://github.com/user-attachments/assets/9d5475c5-5955-4ef4-98cc-3454874cf867" />
 
+cablage
+
+<img width="288" height="193" alt="image" src="https://github.com/user-attachments/assets/1ee99f67-fed0-4f24-bd26-b141c24d033c" />
+
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-blink)
 
-# afficher en python sur écran lcd 2004 
+# librairie écran lcd 2004 
 
-https://github.com/Danielerikrust/LCD-20x4-Feed
+Très pratique avec une focntion "feed" pour remplir l'écran https://github.com/Danielerikrust/LCD-20x4-Feed
 
 <img width="586" height="487" alt="image" src="https://github.com/user-attachments/assets/f694b447-aa06-4dd4-a807-f8a7e7400531" />
 
