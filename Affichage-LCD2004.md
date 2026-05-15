@@ -23,9 +23,7 @@ Très pratique avec une focntion "feed" pour remplir l'écran https://github.com
 
 <img width="586" height="487" alt="image" src="https://github.com/user-attachments/assets/f694b447-aa06-4dd4-a807-f8a7e7400531" />
 
-Pour ajouter la biblothèque, se placer dans lib, puis un clic droit sur le fichier et télécharger vers /lib 
-
-<img width="976" height="412" alt="image" src="https://github.com/user-attachments/assets/3c95f3f2-806d-4c2c-a18b-88a152ead60d" />
+Pour ajouter la biblothèque, clic dans lib ( "appareil micropython") , puis clic sur le fichier ("cet ordinateur") puis télécharger vers /lib 
 
 
     import time
