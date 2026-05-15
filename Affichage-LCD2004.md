@@ -23,7 +23,7 @@ Très pratique avec une focntion "feed" pour remplir l'écran https://github.com
 
 <img width="586" height="487" alt="image" src="https://github.com/user-attachments/assets/f694b447-aa06-4dd4-a807-f8a7e7400531" />
 
-CODE
+Pour ajouter la biblothèque, se placer dans lib, puis un clic droit sur le fichier et télécharger vers /lib 
 
     import time
     from machine import I2C, Pin
