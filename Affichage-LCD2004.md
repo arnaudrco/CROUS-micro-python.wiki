@@ -1,6 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-afficher en python sur écran lcd 2004 
+# afficher en python sur écran lcd 2004
+
+Comment lire facilement des données d'un capteur ? les afficheurs LCD1602 (16x2) ou LCD2004(20x4) ont respectivement 16 et 20 caractères sur 2 et 4 lignes ; très pratique pour lire les données d'un joystick ou de la centrale inertielle d'un drone !
+
+<img width="795" height="660" alt="image" src="https://github.com/user-attachments/assets/9d5475c5-5955-4ef4-98cc-3454874cf867" />
+
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-blink)
+
+# afficher en python sur écran lcd 2004 
 
 https://github.com/Danielerikrust/LCD-20x4-Feed
 
