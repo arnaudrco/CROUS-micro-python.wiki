@@ -12,15 +12,16 @@ cablage
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/C3-blink)
 
+
+Avec un esp32 C3 , j'ajoute LCD_Display.py dans lib
+
+<img width="623" height="385" alt="lcd" src="https://github.com/user-attachments/assets/444d9cf2-078e-4ab7-a44d-a8430ea18d21" />
+
 # librairie écran lcd 2004 
 
 Très pratique avec une focntion "feed" pour remplir l'écran https://github.com/Danielerikrust/LCD-20x4-Feed
 
 <img width="586" height="487" alt="image" src="https://github.com/user-attachments/assets/f694b447-aa06-4dd4-a807-f8a7e7400531" />
-
-Avec un esp32 C3 , j'ajoute LCD_Display.py dans lib
-
-<img width="385" height="623" alt="image" src="https://github.com/user-attachments/assets/10fa7140-3a28-4922-99f9-da4fdcea7e5a" />
 
 CODE
 
