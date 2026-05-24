@@ -11,9 +11,9 @@ Les objets informatiques sont de plus en plus complexes, avec des logiciels au m
 Finalement la documentation n'est pas compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . Mode3 donne SF 9
 
 1. Connect the two DX-LR02-900T22D modules to the serial port and power supply.
-2, send +++, let the module into the AT command mode.
-3, use AT+MODE0 to set both modules in transparent transmission mode.
-4, use AT+LEVEL to configure two LR02-900T22D modules for the same rate level, for example: set
+2. send +++, let the module into the AT command mode.
+3. use AT+MODE0 to set both modules in transparent transmission mode.
+4. use AT+LEVEL to configure two LR02-900T22D modules for the same rate level, for example: set
 the level to 1, send instructions
 AT+LEVEL1.
 (Only when the RF parameters of the two modules are the same can the data be transmitted. If
@@ -21,7 +21,7 @@ the parameters are configured by yourself, you can use AT+HELP to compare whethe
 basic RF parameters of the two modules are the same.)
 5. Power off and restart the module or use AT+RESET to restart, and the instructions will take
 effect after restarting.
-6, a module to send data, another module can receive data.
+6. a module to send data, another module can receive data.
 (Note: lora is a half-duplex protocol, so only one module can be sent at a time)
 
 # SIDEBAND
