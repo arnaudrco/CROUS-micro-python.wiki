@@ -8,14 +8,14 @@ Les objets informatiques sont de plus en plus complexes, avec des logiciels au m
 
 <img width="461" height="256" alt="image" src="https://github.com/user-attachments/assets/0ec56abf-8f0e-4b7c-8b40-235041db9406" />
 
-Fréquence
+Fréquence exprimée sous forme hexadécimale de 00 à A0 par pas de 0,5 MHz
 
    AT+CHANNELxx 
 
-canal 0 = 850 MHz
+canal 00 = 850 MHz
 canal 24 = 868 MHz
 
-Finalement la documentation n'est pas compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . Mode3 donne SF 9
+Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . Mode3 donne SF 9
 
 ## AT+MODE0 transparent
 ## AT+MODE1 point à point
