@@ -27,3 +27,12 @@ effect after restarting.
 # SIDEBAND
 
 <img width="344" height="371" alt="image" src="https://github.com/user-attachments/assets/0a22ba6a-a7d6-49f0-b39a-fea5d9cc5012" />
+
+mode d'emploi pour connecter SIDEBAND et RETICULUM entre PC et smartphone
+
+<img width="564" height="258" alt="image" src="https://github.com/user-attachments/assets/0e2db159-7a5e-435e-b6b5-fbd9bcf048b9" />
+
+* [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
+* [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+* [pico](https://github.com/anumby-source/raspberry-pico/wiki)
+* [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki)
