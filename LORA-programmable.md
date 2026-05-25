@@ -103,8 +103,10 @@ dans ce mode tous les modules du même canal reçoivent le message quelque soit 
 La transmission entre 2 modules A et B va dépendre du matériel et des conditions exterieures
 * puissance émetteur A
 * sensibilité du récepteur B 
-
 * propagation entre A et B
+
+<img width="717" height="440" alt="image" src="https://github.com/user-attachments/assets/271c69d3-708b-4b60-9f3a-8a476f39e38e" />
+
 * niveau de bruit ambiant 
 
 Des modules comme le LR03 ont une puissance de 30 dbm
