@@ -103,7 +103,7 @@ La puissance du signal de 2 modules A vers B, le RSSI est la somme ( en dbm)
 * propagation AB, 
 * sensibilité du récepteur B 
 
-Pour avoir une transmission le niveau de bruit (en rouge) doit être inférieur au niveau RSSI (en bleu)
+Pour avoir une transmission correcte la sensibilité du récepteur (niveau RSSI en bleu) doit être inférieur au niveau de bruit (en rouge)
 
 <img width="717" height="440" alt="image" src="https://github.com/user-attachments/assets/2b9cfb53-c090-4aa2-9804-ee5976c54331" />
 
