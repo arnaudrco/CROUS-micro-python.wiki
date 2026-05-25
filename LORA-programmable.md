@@ -18,8 +18,7 @@ canal 24 = 868 MHz
 Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . Mode3 donne SF 9
 
 ## AT+MODE0 transparent
-## AT+MODE1 point à point
-## AT+MODE2 broadcast
+
 
 1. Connect the two DX-LR02-900T22D modules to the serial port and power supply.
 2. send +++, let the module into the AT command mode.
@@ -36,6 +35,16 @@ effect after restarting.
 (Note: lora is a half-duplex protocol, so only one module can be sent at a time)
 
 <img width="626" height="621" alt="image" src="https://github.com/user-attachments/assets/89c1cd9b-90e1-4a8f-ba72-3be8af0ee6b1" />
+
+
+## AT+MODE1 point à point
+
+<img width="423" height="222" alt="image" src="https://github.com/user-attachments/assets/baffb85f-b41d-44d2-8d93-d5c37a707edc" />
+
+## AT+MODE2 broadcast
+
+<img width="429" height="213" alt="image" src="https://github.com/user-attachments/assets/3a6c6c60-a2e2-48bf-bc9e-c5f44b9d0793" />
+
 
 
 # SIDEBAND
