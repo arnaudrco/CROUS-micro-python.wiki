@@ -98,10 +98,12 @@ dans ce mode tous les modules du même canal reçoivent le message quelque soit 
 
 ## Puissance du signal (RSSI)
 
-La puissance du signal de 2 modules A vers B, le RSSI est la somme ( en dbm) 
-* puissance emetteur A. 
-* propagation AB, 
+La transmission entre 2 modules A et B va dépendre du matériel
+* puissance émetteur A
 * sensibilité du récepteur B 
+
+* propagation AB
+* niveau de bruit ambiant 
 
 <img width="717" height="440" alt="image" src="https://github.com/user-attachments/assets/2b9cfb53-c090-4aa2-9804-ee5976c54331" />
 
