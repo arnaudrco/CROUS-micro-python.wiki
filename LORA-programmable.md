@@ -340,7 +340,12 @@ Ajouter dans .reticulum/config
          `   propagation_node = db2a126920752429bfc27b05ecf13f77`  
          `   try_propagation_on fail = yes`
 
-# Ref
+# References
+
+pour la propagation de LORA excellent document
+
+<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
+
 
 https://lora.readthedocs.io/en/latest/
 
