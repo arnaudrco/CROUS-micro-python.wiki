@@ -74,6 +74,7 @@ le niveau de bruit du canal est accessible par
    AT+ERSSI
 
 le module répond -128 
+
 <img width="167" height="39" alt="image" src="https://github.com/user-attachments/assets/1170641c-97e8-455f-b970-4afed883d421" />
 
 
