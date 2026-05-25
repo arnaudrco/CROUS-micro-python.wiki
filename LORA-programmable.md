@@ -55,9 +55,15 @@ dans ce mode un seul module du même canal reçoit le message
 
 dans ce mode tous les modules du même canal reçoivent le message quelque soit leur adresse
 
-## bilan RSSI
+## Puissance du signal (RSSI)
 
-Entre 2 modules A et B, le RSSI est la somme de la propagation AB la sensibilité du récepteur B et la puissance A. Des modules comme le LR03 ont une puissance de 30 dbm
+La puissance du signal de 2 modules A vers B, le RSSI est la somme ( en dbm) 
+* puissance emetteur A. 
+* propagation AB, 
+* sensibilité du récepteur B 
+
+
+Des modules comme le LR03 ont une puissance de 30 dbm
 
     AT+DRSSI1
 +DRSSI=1
