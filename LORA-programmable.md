@@ -84,9 +84,6 @@ effect after restarting.
 6. a module to send data, another module can receive data.
 (Note: lora is a half-duplex protocol, so only one module can be sent at a time)
 
-<img width="626" height="621" alt="image" src="https://github.com/user-attachments/assets/89c1cd9b-90e1-4a8f-ba72-3be8af0ee6b1" />
-
-
 ## AT+MODE1 point à point
 
 dans ce mode un seul module du même canal reçoit le message 
