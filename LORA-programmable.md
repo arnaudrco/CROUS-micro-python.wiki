@@ -11,6 +11,50 @@ Les objets informatiques sont de plus en plus complexes, avec des logiciels au m
 
 <img width="461" height="256" alt="image" src="https://github.com/user-attachments/assets/0ec56abf-8f0e-4b7c-8b40-235041db9406" />
 
+
+Ouvrez une interface série à 9600 bauds comme celle d'arduino ; régler 9600 et "CR NL"
+
+<img width="728" height="245" alt="image" src="https://github.com/user-attachments/assets/ae85bebf-dbf8-4d02-b974-d777a18d0e45" />
+
+pour entrer en mode communication "AT" , taper "+++"
+
+<img width="338" height="342" alt="image" src="https://github.com/user-attachments/assets/a885531f-0115-4d3e-8237-a79cfdddef3a" />
+
+Vous recevez ce qu'envoie la balise 
+
+<img width="262" height="92" alt="image" src="https://github.com/user-attachments/assets/38f024ef-ebe0-4bc4-a5ed-329e446086d4" />
+
+avec une interface série, quelques commande "AT"
+
+<img width="557" height="507" alt="image" src="https://github.com/user-attachments/assets/2dc8d234-c935-4dc4-9fe8-c0b99f35ac01" />
+
+Pour modifier , ajouter "=8" ou "8" 
+
+    AT+SF 8
+
+Pour un module en 868 MHz 
+
+    AT+SF=8
+    AT+CR=1     # Coding Rate 4/5
+    AT+IPR=9600 # Baudrate UART
+    AT+W=21,868 # Fréq 868.0 MHz
+    AT+SAVE     # Sauve en EEPROM
+    AT+RESET    # Redémarre
+
+Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les paramètres pour augmenter la distance de transmission au détriment de la rapidité : en lançant sur un LR02
+
+    AT+HELP
+
+<img width="259" height="297" alt="image" src="https://github.com/user-attachments/assets/8eafc094-3d89-4466-a015-67e64b093549" />
+
+Réponse pour un LR22
+
+<img width="252" height="279" alt="image" src="https://github.com/user-attachments/assets/167316a7-bb84-40d2-8412-7534353916b3" />
+
+Les modules n'ont pas les même paramètres. Bon courage : il existe un peu de documentation pour DX-SMART par exemple
+
+https://github.com/DX-SMART/LoRaModule/blob/main/DX-LR01%2602-900Mhz%20Development%20%26%20User%20Information.rar
+
 Fréquence exprimée sous forme hexadécimale de 00 à A0 par pas de 0,5 MHz
 
    AT+CHANNELxx 
