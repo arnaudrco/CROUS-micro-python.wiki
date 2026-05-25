@@ -98,11 +98,11 @@ dans ce mode tous les modules du même canal reçoivent le message quelque soit 
 
 ## Puissance du signal (RSSI)
 
-La transmission entre 2 modules A et B va dépendre du matériel
+La transmission entre 2 modules A et B va dépendre du matériel et des conditions exterieures
 * puissance émetteur A
 * sensibilité du récepteur B 
 
-* propagation AB
+* propagation entre A et B
 * niveau de bruit ambiant 
 
 <img width="717" height="440" alt="image" src="https://github.com/user-attachments/assets/2b9cfb53-c090-4aa2-9804-ee5976c54331" />
