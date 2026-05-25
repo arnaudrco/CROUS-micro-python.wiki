@@ -3,10 +3,6 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
-
-<img width="1107" height="512" alt="image" src="https://github.com/user-attachments/assets/e8d682ae-4d02-4428-82e9-7fb39becb1a8" />
-
-
 # Montée en compétence
 
 Les objets informatiques sont de plus en plus complexes, avec des logiciels au mieux non controlable au pire malveillant  ; comment faire face aux géants du web ? L'association se prépare à relever des nouveaux défis pour avoir des prises connectés reprogrammées ou avec une association de Bures des connexions LORA sans internet 
@@ -102,14 +98,14 @@ dans ce mode tous les modules du même canal reçoivent le message quelque soit 
 
 ## Puissance du signal (RSSI)
 
+<img width="1107" height="512" alt="image" src="https://github.com/user-attachments/assets/e8d682ae-4d02-4428-82e9-7fb39becb1a8" />
+
 La transmission entre 2 modules A et B va dépendre du matériel et des conditions exterieures
 * puissance émetteur A
 * sensibilité du récepteur B 
 
 * propagation entre A et B
 * niveau de bruit ambiant 
-
-<img width="717" height="440" alt="image" src="https://github.com/user-attachments/assets/2b9cfb53-c090-4aa2-9804-ee5976c54331" />
 
 Des modules comme le LR03 ont une puissance de 30 dbm
 
