@@ -19,7 +19,6 @@ Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET
 
 ## AT+MODE0 transparent
 
-
 1. Connect the two DX-LR02-900T22D modules to the serial port and power supply.
 2. send +++, let the module into the AT command mode.
 3. use AT+MODE0 to set both modules in transparent transmission mode.
@@ -39,13 +38,15 @@ effect after restarting.
 
 ## AT+MODE1 point à point
 
+dans ce mode un seul module du même canal reçoit le message 
+
 <img width="423" height="222" alt="image" src="https://github.com/user-attachments/assets/baffb85f-b41d-44d2-8d93-d5c37a707edc" />
 
 ## AT+MODE2 broadcast
 
 <img width="429" height="213" alt="image" src="https://github.com/user-attachments/assets/3a6c6c60-a2e2-48bf-bc9e-c5f44b9d0793" />
 
-
+dans ce mode tous les modules du même canal reçoivent le message quelque soit leur adresse
 
 # SIDEBAND
 
