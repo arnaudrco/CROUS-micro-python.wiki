@@ -118,6 +118,11 @@ le module répond -128
 
 <img width="167" height="39" alt="image" src="https://github.com/user-attachments/assets/1170641c-97e8-455f-b970-4afed883d421" />
 
+Les changements entre les versions du logiciel "AT" sont importants. Pour LR02 et LR03 
+
+<img width="423" height="169" alt="image" src="https://github.com/user-attachments/assets/1b4ae406-862c-4fcc-a5e4-00fed9b9ddd9" />
+
+Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers type STM8 ou N76E003. Résultat : firmware AT plus limité, parfois pas de AT+RSSI?.Si AT+RSSI? répond ERROR, 2 options :Flasher un firmware REYAX RYLR998 compatible. Il tourne sur LR02.Passer en SPI avec RNode_Firmware sur RP2040. Là tu bypass l’AT et t’as RSSI/SNR garantis.
 
 # SIDEBAND
 
