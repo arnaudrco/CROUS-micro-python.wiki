@@ -19,6 +19,8 @@ Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET
 
 ## AT+MODE0 transparent
 
+le mode transparent est le mode par défaut pour communiquer avec tous les modules du même canal
+
 1. Connect the two DX-LR02-900T22D modules to the serial port and power supply.
 2. send +++, let the module into the AT command mode.
 3. use AT+MODE0 to set both modules in transparent transmission mode.
