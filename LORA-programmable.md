@@ -69,6 +69,14 @@ Des modules comme le LR03 ont une puissance de 30 dbm
     AT+DRSSI1
 +DRSSI=1
 
+le niveau de bruit du canal est accessible par
+
+   AT+ERSSI
+
+le module répond -128 
+<img width="167" height="39" alt="image" src="https://github.com/user-attachments/assets/1170641c-97e8-455f-b970-4afed883d421" />
+
+
 # SIDEBAND
 
 <img width="344" height="371" alt="image" src="https://github.com/user-attachments/assets/0a22ba6a-a7d6-49f0-b39a-fea5d9cc5012" />
