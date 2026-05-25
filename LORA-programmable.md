@@ -98,6 +98,8 @@ dans ce mode tous les modules du même canal reçoivent le message quelque soit 
 
 ## Puissance du signal (RSSI)
 
+Receive Signal Strength Indication (RSSI)
+
 <img width="1107" height="512" alt="image" src="https://github.com/user-attachments/assets/e8d682ae-4d02-4428-82e9-7fb39becb1a8" />
 
 La transmission entre 2 modules A et B va dépendre du matériel et des conditions exterieures
@@ -338,6 +340,9 @@ Ajouter dans .reticulum/config
          `   propagation_node = db2a126920752429bfc27b05ecf13f77`  
          `   try_propagation_on fail = yes`
 
+# Ref
+
+https://lora.readthedocs.io/en/latest/
 
 
 
