@@ -18,7 +18,7 @@ Fréquence exprimée sous forme hexadécimale de 00 à A0 par pas de 0,5 MHz
 canal 00 = 850 MHz
 canal 24 = 868 MHz
 
-Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . Level3 donne SF 9
+Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . LEVEL3 donne SF 9
 
 ## AT+MODE0 transparent
 
@@ -54,6 +54,13 @@ dans ce mode un seul module du même canal reçoit le message
 <img width="429" height="213" alt="image" src="https://github.com/user-attachments/assets/3a6c6c60-a2e2-48bf-bc9e-c5f44b9d0793" />
 
 dans ce mode tous les modules du même canal reçoivent le message quelque soit leur adresse
+
+## bilan RSSI
+
+Entre 2 modules A et B, le RSSI est la somme de la propagation AB la sensibilité du récepteur B et la puissance A. Des modules comme le LR03 ont une puissance de 30 dbm
+
+    AT+DRSSI1
++DRSSI=1
 
 # SIDEBAND
 
