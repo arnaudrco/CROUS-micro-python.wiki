@@ -103,7 +103,9 @@ La puissance du signal de 2 modules A vers B, le RSSI est la somme ( en dbm)
 * propagation AB, 
 * sensibilité du récepteur B 
 
-<img width="1618" height="491" alt="image" src="https://github.com/user-attachments/assets/1448a6e6-2064-4e63-b678-b9c33a718eee" />
+Pour avoir une transmission le niveau de bruit (en rouge) doit être inférieur au niveau RSSI (en bleu)
+
+<img width="441" height="440" alt="image" src="https://github.com/user-attachments/assets/bea427e2-854d-43e0-947f-681a271e0e85" />
 
 Des modules comme le LR03 ont une puissance de 30 dbm
 
