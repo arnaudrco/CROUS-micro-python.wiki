@@ -18,7 +18,7 @@ Fréquence exprimée sous forme hexadécimale de 00 à A0 par pas de 0,5 MHz
 canal 00 = 850 MHz
 canal 24 = 868 MHz
 
-Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . Mode3 donne SF 9
+Finalement la documentation n'est pas si compliquée . Avec la commande AT+RESET le module sauvegarde la configuration . Level3 donne SF 9
 
 ## AT+MODE0 transparent
 
