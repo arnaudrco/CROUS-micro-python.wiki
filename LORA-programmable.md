@@ -248,7 +248,7 @@ Ajouter dans .reticulum/config
          `   propagation_node = db2a126920752429bfc27b05ecf13f77`  
          `   try_propagation_on fail = yes`
 
-### NomadNet
+
 
 
 * [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
