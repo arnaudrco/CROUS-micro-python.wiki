@@ -132,9 +132,9 @@ Les changements entre les versions du logiciel "AT" sont importants. Pour LR02 e
 Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers type STM8 ou N76E003. Résultat : firmware AT plus limité, parfois pas de AT+RSSI?.Si AT+RSSI? répond ERROR, 2 options :Flasher un firmware REYAX RYLR998 compatible. Il tourne sur LR02.Passer en SPI avec RNode_Firmware sur RP2040. Là tu bypass l’AT et t’as RSSI/SNR garantis.
 
 
-# qualité de transmission (RSSI)
+# qualité de transmission (RSSI) pour LLCC68
 
-La programmation des modules LORA E220 donnent plein d'informations 
+Les puces LLCC68 sont programmées par les broches M0 et M1. La programmation des modules LORA E220 donnent plein d'informations 
 
 1. Entrer en mode config
 1. Mets M0=HIGH, M1=HIGH
