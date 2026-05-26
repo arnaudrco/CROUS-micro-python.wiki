@@ -9,6 +9,11 @@ Les objets informatiques sont de plus en plus complexes, avec des logiciels au m
 
 # LORA sans programmer
 
+n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [balise](https://github.com/arnaudrco/exemples/wiki/LORA#comprendre-lora-avec-une-simple-balise) ; en cas d'erreur il existe une commande de retour aux paramètres "usine"
+
+    AT+FACTORY
+
+
 <img width="461" height="256" alt="image" src="https://github.com/user-attachments/assets/0ec56abf-8f0e-4b7c-8b40-235041db9406" />
 
 
