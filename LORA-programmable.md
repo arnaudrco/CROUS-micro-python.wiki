@@ -17,7 +17,7 @@ Ouvrez une interface série à 9600 bauds comme celle d'arduino ; régler 9600 e
 
 <img width="728" height="245" alt="image" src="https://github.com/user-attachments/assets/ae85bebf-dbf8-4d02-b974-d777a18d0e45" />
 
-pour entrer en mode communication "AT" , taper "+++"
+pour entrer en mode communication "AT" , taper "+++" , pour en sortir, refaire "+++"
 
 <img width="338" height="342" alt="image" src="https://github.com/user-attachments/assets/a885531f-0115-4d3e-8237-a79cfdddef3a" />
 
