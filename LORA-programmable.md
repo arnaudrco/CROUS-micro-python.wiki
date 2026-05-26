@@ -3,10 +3,6 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
-# Montée en compétence
-
-Les objets informatiques sont de plus en plus complexes, avec des logiciels au mieux non controlable au pire malveillant  ; comment faire face aux géants du web ? L'association se prépare à relever des nouveaux défis pour avoir des prises connectés reprogrammées ou avec une association de Bures des connexions LORA sans internet 
-
 # LORA sans programmer
 
 n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [balise](https://github.com/arnaudrco/exemples/wiki/LORA#comprendre-lora-avec-une-simple-balise) ; en cas d'erreur il existe une commande de retour aux paramètres "usine"
@@ -354,6 +350,10 @@ pour la propagation de LORA excellent document
 
 https://lora.readthedocs.io/en/latest/
 
+
+# Montée en compétence
+
+Les objets informatiques sont de plus en plus complexes, avec un système au mieux non controlable au pire malveillant  ; comment faire face aux géants du web ? L'association se prépare à relever des nouveaux défis pour avoir des prises connectés reprogrammées ou avec une association de Bures des connexions LORA sans internet 
 
 
 * [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
