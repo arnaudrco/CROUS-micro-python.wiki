@@ -5,7 +5,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # LORA sans programmer
 
-n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [balise](https://github.com/arnaudrco/exemples/wiki/LORA#comprendre-lora-avec-une-simple-balise) ; en cas d'erreur il existe une commande de retour aux paramètres "usine"
+n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [balise](https://github.com/arnaudrco/exemples/wiki/LORA#comprendre-lora-avec-une-simple-balise) qui va automatiquement lire et envoyer un nombre toutes les 3 secondes ; en cas d'erreur il existe une commande de retour aux paramètres "usine"
 
     AT+FACTORY
 
