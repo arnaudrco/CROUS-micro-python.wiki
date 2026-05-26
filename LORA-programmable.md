@@ -131,11 +131,13 @@ Les changements entre les versions du logiciel "AT" sont importants. Pour LR02 e
 
 Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers type STM8 ou N76E003. Résultat : firmware AT plus limité, parfois pas de AT+RSSI?.Si AT+RSSI? répond ERROR, 2 options :Flasher un firmware REYAX RYLR998 compatible. Il tourne sur LR02.Passer en SPI avec RNode_Firmware sur RP2040. Là tu bypass l’AT et t’as RSSI/SNR garantis.
 
-# SIDEBAND
+# SIDEBAND / nomadnet
+
+https://github.com/markqvist/nomadnet une version en ligne SIDEBAND 
 
 <img width="344" height="371" alt="image" src="https://github.com/user-attachments/assets/0a22ba6a-a7d6-49f0-b39a-fea5d9cc5012" />
 
-mode d'emploi pour connecter SIDEBAND / RETICULUM entre PC et smartphone
+mode d'emploi pour connecter SIDEBAND entre PC et smartphone
 
 <img width="564" height="258" alt="image" src="https://github.com/user-attachments/assets/0e2db159-7a5e-435e-b6b5-fbd9bcf048b9" />
 
