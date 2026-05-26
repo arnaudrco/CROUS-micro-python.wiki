@@ -214,6 +214,8 @@ Pour envoyer à une adresse fixe : M0=0 M1=1, et tu préfixes chaque paquet UART
 
 # modules LORA
 
+C'est la jungle. La version de logiciel "AT" change les noms des commandes même pour un même constructeur chinois. J'ai commence par les LLCC68 de EBYTE simples d'utilisation ; DX SMART a des modèles puissants (LR03) ou plus économiques (LR32) 
+
 <img width="282" height="286" alt="image" src="https://github.com/user-attachments/assets/478938ea-7ac2-4340-b12f-bc8042c8dea9" />
 
 LR03
