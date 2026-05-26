@@ -131,6 +131,104 @@ Les changements entre les versions du logiciel "AT" sont importants. Pour LR02 e
 
 Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers type STM8 ou N76E003. Résultat : firmware AT plus limité, parfois pas de AT+RSSI?.Si AT+RSSI? répond ERROR, 2 options :Flasher un firmware REYAX RYLR998 compatible. Il tourne sur LR02.Passer en SPI avec RNode_Firmware sur RP2040. Là tu bypass l’AT et t’as RSSI/SNR garantis.
 
+# BALISE
+
+
+# [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) "433"
+
+avec un petit affichage ; montage sur LORA-02 (LX1262) très économique en 433 MHz
+
+<img width="382" height="401" alt="image" src="https://github.com/user-attachments/assets/57ee3a91-1042-48a0-9ac6-6d9c5f48e12d" />
+
+version soudée ; pour 433 Mhz les modules sont moins faciles pour accéder au mode spi ; très compact ensuite
+
+https://github.com/user-attachments/assets/68290c73-0ada-4fe9-8b02-d03fa0723fb4
+
+[CODE](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
+
+avec un affichage en dB de la transmission (-46 dB ici ) : 
+
+<img width="1093" height="602" alt="image" src="https://github.com/user-attachments/assets/24184d48-af61-4a7d-a519-2c7024a38f55" />
+
+## objet connecté avec LORA
+
+les modules SX127x comme le SX1278 en 433 MHz n'ont pas de broche "busy" ni de gestion d'interruption 
+
+<img width="222" height="177" alt="image" src="https://github.com/user-attachments/assets/26cc1905-3431-46e3-b475-8771ab2598ba" />
+
+Très pratique pour réaliser un système d’irrigation IoT basé sur ESP8266 et Lora : le capteur envoie ses données via LORA
+
+https://www.moussasoft.com/comment-module-sx1278-avec-arduino-et-esp8266/
+
+
+<img width="453" height="263" alt="image" src="https://github.com/user-attachments/assets/70e5b3dd-1beb-4d0b-bdb9-ac016601f66a" />
+
+
+# LORA 868 MHz
+
+Pas facile d'utiliser les anciens modules sx1262 qui ont une broche "DUTY" et une gestion d'interruption ; la consommation est un peu réduite ; j'ai créé un montage qui affiche le RSSI 
+
+<img width="909" height="655" alt="image" src="https://github.com/user-attachments/assets/2ecc8fe7-0e8e-41c1-b1d3-06a71bc5ffcd" />
+
+2 montages affichent un RSSI excellent (-5) : les antennes sont côte à côte !
+
+[CODE](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/1262-spi.ino)
+
+## portée
+
+| Fréquence | 433 MHz | 868 MHz |
+| --- | --- | --- |
+| Longueur d'onde | ~69 cm | ~35 cm |
+| Atténuation en espace libre | -6 dB (meilleure) | 0 dB (référence) |
+| Portée typique (SF9, 14 dBm) | 1-2 km urbain, 5-10 km ligne de vue | 0.5-1 km urbain, 2-5 km ligne de vue |
+| Pénétration obstacles | Meilleure (λ plus grande) | Moyenne |
+| Antenne | Plus grande (λ/4 ~17 cm) | Plus petite (λ/4 ~8.6 cm) |
+| Réglementation EU | 10 mW (10 dBm) max, sans licence | 25 mW (14 dBm) max, sans licence |
+| Bruit RF | Plus de bruit industriel | Généralement plus propre |
+
+Pourquoi 433 MHz a souvent plus de portée ?
+1. Moins d'atténuation : Les ondes 433 MHz traversent mieux les obstacles (murs, végétation)
+2. Meilleure diffraction : Les λ plus grandes "contournent" les obstacles
+3. Antenne : Une antenne 433 MHz est 2x plus grande, donc souvent plus efficace si bien conçue
+
+Quand choisir 868 MHz ?
+1. Taille : Besoin d'une antenne très compacte (<5 cm)
+2. Débit | SF : Même SF, le 868 MHz est un peu plus rapide (BW équivalent)
+3. Réseau dense : Plus de canaux disponibles en 868 MHz (EU)
+4. Consommation : Un peu moins de courant en TX (dB perdus en ligne)
+
+Exemple concret
+- 433 MHz : Idéal pour des capteurs extérieurs, champs, compteurs, alarme anti-intrusion
+- 868 MHz : Plutôt pour des objets connectés urbains, smart home, trackers, avec antenne PCB
+
+Facteurs qui influencent plus que la fréquence
+1. SF (Spreading Factor) : SF12 = 10x plus de portée que SF7
+2. Antenne : Une antenne mal adaptée = -10 dB direct
+3. Hauteur : 10 m de haut = +10 dB vs 1 m
+4. Obstacles : Béton armé = -20 dB, forêt dense = -30 dB
+
+## version mixte 433/868
+
+    // Interface 1 : E220-433
+    #define E220_TX_PIN   17
+    #define E220_RX_PIN   18  
+    #define E220_M0_PIN   4
+    #define E220_M1_PIN   5
+    #define E220_AUX_PIN  6
+
+    // Interface 2 : LLCC68-868
+    #define LLCC68_SCK_PIN    12
+    #define LLCC68_MISO_PIN   13
+    #define LLCC68_MOSI_PIN   11
+    #define LLCC68_NSS_PIN    10
+    #define LLCC68_RST_PIN    14
+    #define LLCC68_BUSY_PIN   9
+    #define LLCC68_DIO1_PIN   8
+
+plus de fils ; les avantages sont considérables
+
+<img width="531" height="272" alt="image" src="https://github.com/user-attachments/assets/320dbc4a-e00e-4f03-88bb-6035ee2ad49d" />
+
 # SIDEBAND / nomadnet
 
 https://github.com/markqvist/nomadnet une version en ligne SIDEBAND 
