@@ -131,10 +131,9 @@ Les changements entre les versions du logiciel "AT" sont importants. Pour LR02 e
 
 Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers type STM8 ou N76E003. Résultat : firmware AT plus limité, parfois pas de AT+RSSI?.Si AT+RSSI? répond ERROR, 2 options :Flasher un firmware REYAX RYLR998 compatible. Il tourne sur LR02.Passer en SPI avec RNode_Firmware sur RP2040. Là tu bypass l’AT et t’as RSSI/SNR garantis.
 
-# BALISE
 
 
-# [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) "433"
+# Balise [LORA](https://github.com/arnaudrco/exemples/wiki/LORA) "433"
 
 avec un petit affichage ; montage sur LORA-02 (LX1262) très économique en 433 MHz
 
@@ -228,6 +227,74 @@ Facteurs qui influencent plus que la fréquence
 plus de fils ; les avantages sont considérables
 
 <img width="531" height="272" alt="image" src="https://github.com/user-attachments/assets/320dbc4a-e00e-4f03-88bb-6035ee2ad49d" />
+
+
+
+Pour créer un nœud physique
+
+<img width="286" height="290" alt="image" src="https://github.com/user-attachments/assets/c2498751-2bbb-4ba2-8465-639f5844aaef" />
+
+sur un esp32 
+
+<img width="386" height="301" alt="image" src="https://github.com/user-attachments/assets/43a8ef6c-9dfb-4b9f-88c4-e1b4ef879040" />
+
+à monter soi même ; cela parait simple sur le papier ; les 2 modules 
+
+<img width="573" height="400" alt="image" src="https://github.com/user-attachments/assets/79205989-62b4-4adf-b3fb-5a7c822a5548" />
+
+le montage demande de la soudure ; le boitier est compact 
+
+<img width="572" height="520" alt="image" src="https://github.com/user-attachments/assets/eabfd9fb-d47b-4e10-8548-87bbee5bab74" />
+
+après soudure ; long mais économique 
+
+<img width="413" height="391" alt="image" src="https://github.com/user-attachments/assets/02440b7c-928f-4e81-be0d-b4d40c9a21ea" />
+
+
+programmation avec ESPConnect
+
+    https://thelastoutpostworkshop.github.io/ESPConnect/
+
+ ESP32-C3 <------------> DX-LR30 (SX1262)
+
+-------------------------------------------
+
+GPIO10 ---------------> SCK (Horloge SPI)
+
+GPIO6 <---------------- MISO (SPI)
+
+GPIO7 ----------------> MOSI (SPI)
+
+GPIO5 ----------------> NSS / CS (Sélection de l'esclave SPI)
+
+GPIO20 <--------------- DIO1 (IRQ)
+
+GPIO4 <---------------- BUSY
+
+GPIO21 ---------------> RESET
+
+GPIO2 ----------------> RXEN
+
+GPIO3 ----------------> TXEN
+
+3V3 -------------------> VCC (n’utilisez que 3.3v)
+
+GND ------------------> GND
+
+-----------------| DIO2 (ne pas connecter)
+
+"Le module Lora SX1262 est couramment utilisé dans les dispositifs meshtastic. Je voulais tester meshtastic et j'ai des cartes de développement ESP32 et ESP C3. Je viens d'acheter le module Lora DX-LR30 qui est livré avec une grande antenne (pas l'antenne parfaite à la fin) mais elle est super pour tester. N'oubliez pas de sélectionner la bande de votre module et l’antenne selon votre région et les règles locales. Pour commencer, ce sera une configuration minimale afin de tester : juste le module Lora et la carte de développement microcontrôleur, pas de boutons, pas d'écran, pas de GPS, pas de capteurs. "
+
+<img width="581" height="687" alt="image" src="https://github.com/user-attachments/assets/69b473f0-dfad-4560-a6fa-d4377419187a" />
+
+
+A lire https://www.reddit.com/r/meshtastic/comments/1rijgsb/ready_to_use_firmware_to_esp32_c3_super_mini/
+
+# durée de transmission
+
+<img width="852" height="446" alt="image" src="https://github.com/user-attachments/assets/2667277d-8bf8-43e8-b978-b1c20a9188d2" />
+
+    https://www.loratools.nl/#/airtime
 
 # SIDEBAND / nomadnet
 
