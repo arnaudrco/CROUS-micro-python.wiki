@@ -244,3 +244,8 @@ pour la propagation de LORA excellent document
 
 https://lora.readthedocs.io/en/latest/
 
+
+* [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
+* [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
+* [pico](https://github.com/anumby-source/raspberry-pico/wiki)
+* [esp](https://github.com/arnaudrco/CROUS-micro-python/wiki)
