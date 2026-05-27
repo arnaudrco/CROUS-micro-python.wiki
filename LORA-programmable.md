@@ -134,6 +134,47 @@ Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers ty
 
 # qualité de transmission (RSSI) pour LLCC68
 
+## AT
+
+Commandes AT pour RSSI sur E220-900T22D :
+
+1. RSSI du dernier paquet reçu :
+
+AT+RSSI?
++OK=-85
+
+Renvoie le RSSI en dBm du dernier paquet.
+
+2. RSSI instantané du canal :
+
+AT+RSSI
++OK=-102
+
+Pas besoin de AT+CTEST=1 sur cet E220.
+
+3. Réception auto avec RSSI :
+En mode réception normale (AT+MODE=1), chaque paquet reçu sort :
+
++RCV=longueur,adresse,data,RSSI,SNR
++RCV=5,0,BONJOUR,-89,7
+
+Ici RSSI = -89 dBm, SNR = 7 dB.
+
+Configuration utile E220 :
+- AT+MODE=1 → mode réception auto
+- AT+ADDRESS=0 → adresse par défaut
+- AT+CRATE=2.4 → débit 2.4 kbps (exemple)
+- AT+CH=0 → canal 0 (868.0 MHz par défaut)
+
+Python pour E220-900T22D :
+
+import serial
+ser = serial.Serial('/dev/ttyUSB0, 9600)
+ser.write(b'AT+RSSI?\r\n')
+print(ser.readline())  # b'+OK=-92\r\n'
+
+## avec les broches M
+
 Les puces LLCC68 sont programmées par les broches M0 et M1. La programmation des modules LORA E220 donnent plein d'informations 
 
 1. Entrer en mode config
