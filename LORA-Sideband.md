@@ -217,32 +217,6 @@ Ajouter dans .reticulum/config
          `   try_propagation_on fail = yes`
 
 
-# LORA sur PC en Python
-
-L'interface arduino n'est pas toujours possible sur un raspberry par exemple ; utilisation d'un PC ou un raspberry avec une puce LORA en liaison série
-
-    import serial
-    ser = serial.Serial('/dev/ttyS0', 9600, timeout=1)
-
-    def send_lora(data):
-        ser.write(data.encode() + b'\n')
-
-    def read_lora():
-       return ser.readline().decode().strip()
-
-## Exemple
-
-    send_lora('HELLO')
-    print(read_lora())
-
-# References
-
-pour la propagation de LORA excellent document
-
-<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
-
-
-https://lora.readthedocs.io/en/latest/
 
 
 * [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
