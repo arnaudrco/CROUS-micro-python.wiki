@@ -134,6 +134,10 @@ Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers ty
 
 # qualité de transmission (RSSI) pour LLCC68
 
+j'ai ajouté un fil de mise à zero M0 et M1 pour les modules EBYTE ; pas besoin pour ceux de DX SMART
+
+<img width="347" height="588" alt="image" src="https://github.com/user-attachments/assets/07769397-a0ce-4656-af95-9e022bbd7961" />
+
 ## AT
 
 Commandes AT pour RSSI sur E220-900T22D :
