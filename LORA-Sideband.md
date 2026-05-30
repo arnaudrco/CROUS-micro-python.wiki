@@ -5,6 +5,15 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # installation avec Raspberry zéro
 
+<img width="461" height="403" alt="image" src="https://github.com/user-attachments/assets/a56964de-9b1f-436c-a3e8-7e176e65e1b8" />
+
+
+interface PC ; En final en ajoutant du Bluetooth vers le heltec et du wifi pour se connecter, ça fonctionne , j’ai mis aussi un répondeur… qui répond : cpu du Rpi à 5% …
+
+
+<img width="836" height="469" alt="image" src="https://github.com/user-attachments/assets/85beb77c-52bc-4698-952e-17cf6081064f" />
+
+
 pour arrêter la teche rnsd
 
     systemctl --user stop rnsd
@@ -12,10 +21,11 @@ pour arrêter la teche rnsd
 
 # installation avec stick HELTEC
 
-
 <img width="471" height="517" alt="image" src="https://github.com/user-attachments/assets/7991b32e-581b-4dad-8545-f2a57fcb0ea3" />
 
+# installation avec esp32s3 
 
+SX126xInterface(cs=8, irq=14, rst=12, busy=13)
 
 # SIDEBAND / nomadnet
 
