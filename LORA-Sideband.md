@@ -3,6 +3,19 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# installation avec Raspberry zéro
+
+pour arrêter la teche rnsd
+
+    systemctl --user stop rnsd
+
+
+# installation avec stick HELTEC
+
+
+<img width="471" height="517" alt="image" src="https://github.com/user-attachments/assets/7991b32e-581b-4dad-8545-f2a57fcb0ea3" />
+
+
 
 # SIDEBAND / nomadnet
 
