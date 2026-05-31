@@ -29,6 +29,10 @@ pour arrêter la teche rnsd
 
 SX126xInterface(cs=8, irq=14, rst=12, busy=13)
 
+# installation avec nrf52
+
+<img width="517" height="410" alt="image" src="https://github.com/user-attachments/assets/8947b261-042d-46d5-aa7f-624f28dec3a4" />
+
 # SIDEBAND / nomadnet
 
 https://github.com/markqvist/nomadnet une version en ligne SIDEBAND 
