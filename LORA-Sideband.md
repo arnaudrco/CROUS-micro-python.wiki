@@ -5,6 +5,8 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # installation avec Raspberry zéro
 
+Les prix des Raspberry ont flambé ; pour monter LORA avec reticulum, j'ai acheté sur kubii des anciens rpi 0 : pratique d'avoir un revendeur en France qui a du stock !
+
 <img width="461" height="403" alt="image" src="https://github.com/user-attachments/assets/a56964de-9b1f-436c-a3e8-7e176e65e1b8" />
 
 
