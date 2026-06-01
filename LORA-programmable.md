@@ -105,6 +105,7 @@ Receive Signal Strength Indication (RSSI)
 <img width="1107" height="512" alt="image" src="https://github.com/user-attachments/assets/e8d682ae-4d02-4428-82e9-7fb39becb1a8" />
 
 La transmission entre 2 modules A et B va dépendre du matériel et des conditions exterieures
+
 * puissance émetteur A
 * sensibilité du récepteur B 
 * propagation entre A et B
@@ -141,11 +142,12 @@ j'ai ajouté un fil de mise à zero M0 et M1 pour les modules EBYTE ; pour les m
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
-une balise affichant la qualité de la transmission (RSSI) ; le niveau ici -5 dBm est tres bon : les antennes sont proches
+une balise affichant la qualité de la transmission (RSSI) ; la balise compte 3 4 ... 8 ; le niveau ici -5 dBm est tres bon : les antennes sont proches
 
 <img width="903" height="655" alt="image" src="https://github.com/user-attachments/assets/1290427f-c84a-46b5-b710-abea32ef6f98" />
 
 la qualité du signal est variable ; de façon expérimentale j'ai noté
+
 * antenne longue est bien meilleure en emission 
 * antenne 4G ou 868 MHz : 4 G un peu meilleure en réception 
 * parasite : un ordinateur ou un téléphone rayonne ( se tenir à 1 m au moins )
