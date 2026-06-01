@@ -3,11 +3,6 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
-une balise affichant la qualité de la transmission (RSSI)
-
-<img width="903" height="655" alt="image" src="https://github.com/user-attachments/assets/1290427f-c84a-46b5-b710-abea32ef6f98" />
-
-
 # LORA sans programmer
 
 n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [balise](https://github.com/arnaudrco/exemples/wiki/LORA#comprendre-lora-avec-une-simple-balise) qui va automatiquement lire et envoyer un nombre toutes les 3 secondes ; en cas d'erreur il existe une commande de retour aux paramètres "usine"
@@ -142,6 +137,12 @@ Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers ty
 j'ai ajouté un fil de mise à zero M0 et M1 pour les modules EBYTE ; pas besoin pour ceux de DX SMART
 
 <img width="347" height="588" alt="image" src="https://github.com/user-attachments/assets/88fb0eff-8f93-4201-beb7-307c220f5518" />
+
+
+une balise affichant la qualité de la transmission (RSSI) ; pour les modules DX SMART (LR22 ici) il n'est pas nécessaire de shunter M0 M1
+
+<img width="903" height="655" alt="image" src="https://github.com/user-attachments/assets/1290427f-c84a-46b5-b710-abea32ef6f98" />
+
 
 ## AT
 
