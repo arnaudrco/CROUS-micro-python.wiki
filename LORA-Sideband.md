@@ -5,7 +5,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # installation avec Raspberry zéro
 
-Installation d'un serveur de messages avec gestion de messagerie ; la consommation est de 400 mA sous 5V ( 2 W )
+Installation d'un serveur de messages avec gestion de messagerie ; la consommation est de 400 mA sous 5V ( 2 W ) : 200 pour raspberry et 200 pour module HELTEC V2
 
 <img width="390" height="363" alt="image" src="https://github.com/user-attachments/assets/3087622c-e334-4637-8423-1c83781cf99f" />
 
