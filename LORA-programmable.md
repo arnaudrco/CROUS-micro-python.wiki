@@ -138,6 +138,7 @@ j'ai ajouté un fil de mise à zero M0 et M1 pour les modules EBYTE ; pas besoin
 
 <img width="347" height="588" alt="image" src="https://github.com/user-attachments/assets/88fb0eff-8f93-4201-beb7-307c220f5518" />
 
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
 une balise affichant la qualité de la transmission (RSSI) ; pour les modules DX SMART (LR22 ici) il n'est pas nécessaire de shunter M0 M1
 
