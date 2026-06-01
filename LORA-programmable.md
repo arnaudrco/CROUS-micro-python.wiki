@@ -135,16 +135,20 @@ Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers ty
 
 # qualité de transmission (RSSI) pour LLCC68
 
-j'ai ajouté un fil de mise à zero M0 et M1 pour les modules EBYTE ; pas besoin pour ceux de DX SMART
+j'ai ajouté un fil de mise à zero M0 et M1 pour les modules EBYTE ; pour les modules DX SMART (LR22 ici) il n'est pas nécessaire de shunter M0 M1
 
 <img width="347" height="588" alt="image" src="https://github.com/user-attachments/assets/88fb0eff-8f93-4201-beb7-307c220f5518" />
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
-une balise affichant la qualité de la transmission (RSSI) ; pour les modules DX SMART (LR22 ici) il n'est pas nécessaire de shunter M0 M1
+une balise affichant la qualité de la transmission (RSSI) ; le niveau ici -5 dBm est tres bon : les antennes sont proches
 
 <img width="903" height="655" alt="image" src="https://github.com/user-attachments/assets/1290427f-c84a-46b5-b710-abea32ef6f98" />
 
+la qualité du signal est variable ; de façon expérimentale j'ai noté
+* antenne longue est bien meilleure en emission 
+* antenne 4G ou 868 MHz : 4 G un peu meilleure en réception 
+* parasite : un ordinateur ou un téléphone rayonne ( se tenir à 1 m au moins )
 
 ## AT
 
