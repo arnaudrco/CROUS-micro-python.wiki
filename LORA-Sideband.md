@@ -4,6 +4,8 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Serveur de messagerie avec Raspberry zéro
 
+<img width="576" height="436" alt="image" src="https://github.com/user-attachments/assets/0d653916-ffb4-409f-a7ed-7bea1ec55fd8" />
+
 Code [autorépondeur](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/autorepondeur.py) avec Serveur de messagerie
 
 Installation d'un serveur de messages avec gestion de messagerie ; la consommation est de 400 mA sous 5V ( 2 W ) : 200 pour raspberry et 200 pour module HELTEC V2
@@ -11,7 +13,12 @@ Installation d'un serveur de messages avec gestion de messagerie ; la consommati
 <img width="390" height="363" alt="image" src="https://github.com/user-attachments/assets/3087622c-e334-4637-8423-1c83781cf99f" />
 
 
-La première version consommait 4 W avec un écran et un rpi 3. Les prix des Raspberry ont flambé ; pour monter LORA avec reticulum, j'ai acheté sur kubii des anciens rpi 0 : pratique d'avoir un revendeur en France qui a du stock ! La nouvelle version est frugale ( 1 W )
+La première version consommait 4 W avec un écran et un rpi 3. 
+
+<img width="608" height="682" alt="reticulum" src="https://github.com/user-attachments/assets/eaf09e9c-cf89-4088-a4cd-b0b65a91a588" />
+
+
+Les prix des Raspberry ont flambé ; pour monter LORA avec reticulum, j'ai acheté sur kubii des anciens rpi 0 : pratique d'avoir un revendeur en France qui a du stock ! La nouvelle version est frugale ( 1 W )
 
 <img width="461" height="403" alt="image" src="https://github.com/user-attachments/assets/a56964de-9b1f-436c-a3e8-7e176e65e1b8" />
 
