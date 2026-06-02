@@ -55,6 +55,30 @@ mode d'emploi pour connecter SIDEBAND entre PC et smartphone
 
 <img width="564" height="258" alt="image" src="https://github.com/user-attachments/assets/0e2db159-7a5e-435e-b6b5-fbd9bcf048b9" />
 
+# Controle à distance 
+
+le serveur est dans un beau boitier sur le toit ; il y a même du courant dans une boite étanche !
+
+<img width="208" height="175" alt="image" src="https://github.com/user-attachments/assets/2cbd3f0b-a46e-4709-a8c0-797cf410a0f4" />
+
+
+## ssh
+
+Comment accéder à distance ? la commande ssh pour l'utilisateur "ar" 
+
+    ssh ar@reticulum-ar.local
+
+## lingering
+
+Le lingering est utile pour faire démarrer automatiquement des services utilisateurs (systemctl --user) au démarrage de la machine, même sans ouverture de session graphique ou SSH.
+
+Il faut autoriser le lingering 
+ 
+    loginctl show-user ar | grep Linger -> doit voir no 
+    sudo loginctl enable-linger ar
+
+et tu reboote le rpi3 
+
 # RNODE avec Pi
 
 <img width="671" height="343" alt="image" src="https://github.com/user-attachments/assets/15c3ffdb-c474-44ac-8585-63920160617a" />
