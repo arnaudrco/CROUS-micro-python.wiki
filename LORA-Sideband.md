@@ -64,7 +64,7 @@ le serveur est dans un beau boitier sur le toit ; il y a même du courant dans u
 
 ## ssh
 
-Comment accéder à distance ? la commande ssh pour l'utilisateur "ar" 
+Comment accéder à distance ? Avec la commande ssh pour l'utilisateur "ar" 
 
     ssh ar@reticulum-ar.local
 
