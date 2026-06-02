@@ -15,8 +15,7 @@ Installation d'un serveur de messages avec gestion de messagerie ; la consommati
 
 La première version consommait 4 W avec un écran et un rpi 3. 
 
-<img width="608" height="682" alt="reticulum" src="https://github.com/user-attachments/assets/eaf09e9c-cf89-4088-a4cd-b0b65a91a588" />
-
+<img width="666" height="548" alt="image" src="https://github.com/user-attachments/assets/29af2959-7d9f-4ffd-9bb9-f73145d6f704" />
 
 Les prix des Raspberry ont flambé ; pour monter LORA avec reticulum, j'ai acheté sur kubii des anciens rpi 0 : pratique d'avoir un revendeur en France qui a du stock ! La nouvelle version est frugale ( 1 W )
 
