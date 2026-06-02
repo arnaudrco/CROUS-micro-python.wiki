@@ -4,7 +4,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 <img width="243" height="254" alt="image" src="https://github.com/user-attachments/assets/3a8deef4-a5b0-42ef-9ddf-d2565ec1eaab" />
 
-# LORA sans programmer
+# LORA commande "AT"
 
 n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [balise](https://github.com/arnaudrco/exemples/wiki/LORA#comprendre-lora-avec-une-simple-balise) qui va automatiquement lire et envoyer un nombre toutes les 3 secondes ; en cas d'erreur il existe une commande de retour aux paramètres "usine"
 
@@ -132,6 +132,13 @@ Les changements entre les versions du logiciel "AT" sont importants. Pour LR02 e
 <img width="423" height="169" alt="image" src="https://github.com/user-attachments/assets/1b4ae406-862c-4fcc-a5e4-00fed9b9ddd9" />
 
 Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers type STM8 ou N76E003. Résultat : firmware AT plus limité, parfois pas de AT+RSSI?.Si AT+RSSI? répond ERROR, 2 options :Flasher un firmware REYAX RYLR998 compatible. Il tourne sur LR02.Passer en SPI avec RNode_Firmware sur RP2040. Là tu bypass l’AT et t’as RSSI/SNR garantis.
+
+# commandes AT pour LLCC68
+
+documentation [EBYTE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/E22-900T22D_UserManual_EN_v1.3.pdf)
+
+<img width="378" height="613" alt="image" src="https://github.com/user-attachments/assets/b52c156f-f7bb-410d-b798-01a5285d5565" />
+
 
 
 # qualité de transmission (RSSI) pour LLCC68
