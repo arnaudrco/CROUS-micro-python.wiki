@@ -2,6 +2,12 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# commandes AT pour LLCC68
+
+documentation [EBYTE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/E22-900T22D_UserManual_EN_v1.3.pdf)
+
+<img width="378" height="613" alt="image" src="https://github.com/user-attachments/assets/b52c156f-f7bb-410d-b798-01a5285d5565" />
+
 
 
 # qualité de transmission (RSSI) pour LLCC68
