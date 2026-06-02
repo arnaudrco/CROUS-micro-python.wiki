@@ -32,6 +32,7 @@ pour arrêter la teche rnsd
 
     systemctl --user stop rnsd
 
+voici le fichier [config pour le PC](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/config(1))
 
 # installation avec stick HELTEC
 
