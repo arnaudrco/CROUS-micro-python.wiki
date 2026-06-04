@@ -288,6 +288,17 @@ Ajouter dans .reticulum/config
 
 Sur le PC prendre  type = TCPClientInterface (pas server)
 
+# Comprendre le fonctionnement
+
+## processus à distance
+
+Comment savoir se qui tourne sur le raspberry à distance ; top est une commande bien pratique 
+
+    top
+
+<img width="755" height="462" alt="image" src="https://github.com/user-attachments/assets/b99f9be2-9fee-4786-82a3-85d15b9207f1" />
+
+
 * [Flipper](https://github.com/arnaudrco/exemples/wiki/Banc-de-test-Flipper)
 * [Montages](https://github.com/anumby-source/jouets/wiki/Montages)
 * [pico](https://github.com/anumby-source/raspberry-pico/wiki)
