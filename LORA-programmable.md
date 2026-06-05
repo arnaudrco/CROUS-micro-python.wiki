@@ -4,6 +4,12 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 <img width="243" height="254" alt="image" src="https://github.com/user-attachments/assets/3a8deef4-a5b0-42ef-9ddf-d2565ec1eaab" />
 
+balise réalisée avec un c3
+
+<img width="554" height="617" alt="image" src="https://github.com/user-attachments/assets/6e9af0b1-67e1-49f0-a98f-c7b2e6fbf39c" />
+
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/12864-c3-balise.ino)
+
 # LORA commande "AT"
 
 n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [balise](https://github.com/arnaudrco/exemples/wiki/LORA#comprendre-lora-avec-une-simple-balise) qui va automatiquement lire et envoyer un nombre toutes les 3 secondes ; en cas d'erreur il existe une commande de retour aux paramètres "usine"
