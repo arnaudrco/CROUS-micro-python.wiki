@@ -10,6 +10,7 @@ en C fonction "feed"
 
 Ce n'est pas encore la fonction "feed" ; 1 ligne reste en mode inversé et 7 lignes sont affichées
 
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
 * [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
