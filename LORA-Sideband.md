@@ -38,6 +38,15 @@ pour arrêter la teche rnsd
 
 voici le fichier [config pour le PC](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/config(1))
 
+## bluetooth
+
+comment éviter de trop consommer ? le bluetooth relie le rpi au module HELTEC LORA
+
+    bluetoothctl
+
+<img width="497" height="89" alt="image" src="https://github.com/user-attachments/assets/b5a00a03-2193-4faa-b70d-c4b79afdcea7" />
+
+
 # installation avec stick HELTEC
 
 <img width="471" height="517" alt="image" src="https://github.com/user-attachments/assets/7991b32e-581b-4dad-8545-f2a57fcb0ea3" />
