@@ -12,6 +12,12 @@ Ce n'est pas encore la fonction "feed" ; 1 ligne reste en mode inversé et 7 lig
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
+# Balise 12864
+
+<img width="607" height="590" alt="image" src="https://github.com/user-attachments/assets/b31d8982-db14-47f6-b099-8f4bca3ee4db" />
+
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md) 12864-c3-hello-print.ino
+
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
 * [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
 * [Code robot SJ2022 avec télécommande IR](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md)
