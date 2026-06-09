@@ -2,6 +2,10 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+<img width="400" height="415" alt="image" src="https://github.com/user-attachments/assets/2a0125a2-dd0f-40ac-99a9-e4fa95537eb4" />
+
+Balise Python avec module LORA LR30
+
 <img width="243" height="254" alt="image" src="https://github.com/user-attachments/assets/3a8deef4-a5b0-42ef-9ddf-d2565ec1eaab" />
 
 balise réalisée avec un c3
