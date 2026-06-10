@@ -4,7 +4,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 Sideband est une nouvelle technologie complexe ; l'usage est facile : faisons comme dans la BD les Bidochon "usent le forfait" : amusons nous avec des vieux telephones
 
-<img width="239" height="322" alt="image" src="https://github.com/user-attachments/assets/0c076ac8-6622-496d-9dd0-fbef4577d6b8" />
+<img width="350" height="456" alt="image" src="https://github.com/user-attachments/assets/b7fac426-5f74-4e2d-bd58-9c235acb70f7" />
 
 https://www.bdphile.fr/album/bd/999-les-bidochon-17-les-bidochon-usent-le-forfait
 
