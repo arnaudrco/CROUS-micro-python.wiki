@@ -6,6 +6,14 @@ Pour installer l'application sideband , entrez
 
     pip install sbapp
 
+# Boitier 
+
+Les modules "tout fait" peuvent aussi être réalisés avec une imprimante 3D
+
+<img width="179" height="218" alt="image" src="https://github.com/user-attachments/assets/84048e25-4e25-4d45-8000-1851b6c510a8" />
+
+https://www.thingiverse.com/thing:3783207
+
 # Serveur de messagerie avec Raspberry zéro
 
 <img width="576" height="436" alt="image" src="https://github.com/user-attachments/assets/0d653916-ffb4-409f-a7ed-7bea1ec55fd8" />
