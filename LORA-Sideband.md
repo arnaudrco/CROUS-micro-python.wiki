@@ -2,6 +2,12 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+Sideband est une nouvelle technologie complexe ; l'usage est facile : faisons comme dans la BD les Bidochon "usent le forfait" : amusons nous avec des vieux telephones
+
+<img width="239" height="322" alt="image" src="https://github.com/user-attachments/assets/0c076ac8-6622-496d-9dd0-fbef4577d6b8" />
+
+https://www.bdphile.fr/album/bd/999-les-bidochon-17-les-bidochon-usent-le-forfait
+
 Pour installer l'application sideband , entrez
 
     pip install sbapp
