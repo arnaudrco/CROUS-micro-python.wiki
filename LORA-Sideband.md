@@ -8,7 +8,7 @@ Pour installer l'application sideband , entrez
 
 # Boitier 
 
-Les modules "tout fait" peuvent aussi être réalisés avec une imprimante 3D
+Les modules "tout fait" peuvent aussi être réalisés avec une imprimante 3D ; j'ai imprimé le clone du HELTEC V2 ; il était sur thingiverse
 
 <img width="179" height="218" alt="image" src="https://github.com/user-attachments/assets/84048e25-4e25-4d45-8000-1851b6c510a8" />
 
