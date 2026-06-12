@@ -1,22 +1,13 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
 
-# Processeur faible consommation
+# Processeur sur Arduino
 
 
-# LORA avec nrf52840 
-
-<img width="603" height="541" alt="image" src="https://github.com/user-attachments/assets/eb3cd7fb-c828-4f93-9209-3abad572d45d" />
-
-
-Le circuit ne répond pas ; pour accéder au port USB nrf52840 mettre à zero la broche RESET rapidement
+Pas facile à utiliser le circuit ne répond pas lorsqu'il est branché sur USB ; pour accéder au port USB nrf52840 mettre à zero la broche RESET rapidement
 
 <img width="474" height="357" alt="image" src="https://github.com/user-attachments/assets/e0389a3a-c406-4a2b-8927-4bfd9ac970b2" />
 
-
-https://adrelien.com/diy-meshtastic-how-to-build-your-own-meshtastic-device-with-faketec-pcb-nrf52840/
-
-<img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/83340059-a3a9-45a6-bb19-a2289ddd35cd" />
 
 Pour l'utiliser sur Arduino
 
@@ -29,6 +20,15 @@ https://nicekeyboards.com/docs/nice-nano/getting-started/
 [CODE](https://github.com/arnaudrco/exemples/tree/main/NRF52) 
 
 <img width="472" height="308" alt="image" src="https://github.com/user-attachments/assets/8b69cc38-6866-4a79-adc5-a326b08bb1e6" />
+
+
+# LORA avec nrf52840 
+
+<img width="603" height="541" alt="image" src="https://github.com/user-attachments/assets/eb3cd7fb-c828-4f93-9209-3abad572d45d" />
+
+https://adrelien.com/diy-meshtastic-how-to-build-your-own-meshtastic-device-with-faketec-pcb-nrf52840/
+
+<img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/83340059-a3a9-45a6-bb19-a2289ddd35cd" />
 
 la documentation commerciale est mauvaise 
 
