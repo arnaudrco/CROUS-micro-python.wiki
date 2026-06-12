@@ -3,6 +3,7 @@
 
 # Processeur sur Arduino
 
+<img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/83340059-a3a9-45a6-bb19-a2289ddd35cd" />
 
 Pas facile à utiliser le circuit ne répond pas lorsqu'il est branché sur USB ; pour accéder au port USB nrf52840 mettre à zero la broche RESET rapidement
 
@@ -36,8 +37,6 @@ https://nicekeyboards.com/docs/nice-nano/getting-started/
 <img width="603" height="541" alt="image" src="https://github.com/user-attachments/assets/eb3cd7fb-c828-4f93-9209-3abad572d45d" />
 
 https://adrelien.com/diy-meshtastic-how-to-build-your-own-meshtastic-device-with-faketec-pcb-nrf52840/
-
-<img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/83340059-a3a9-45a6-bb19-a2289ddd35cd" />
 
 la documentation commerciale est mauvaise 
 
