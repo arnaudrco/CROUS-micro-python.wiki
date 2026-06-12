@@ -8,6 +8,15 @@ Pas facile à utiliser le circuit ne répond pas lorsqu'il est branché sur USB 
 
 <img width="474" height="357" alt="image" src="https://github.com/user-attachments/assets/e0389a3a-c406-4a2b-8927-4bfd9ac970b2" />
 
+Comme pour rasberry pico, un dossier est créé automatiquement
+
+<img width="550" height="212" alt="image" src="https://github.com/user-attachments/assets/c1d74e22-aa70-4ff0-84c3-b1af1032ed81" />
+
+    UF2 Bootloader 0.6.4 lib/nrfx (v2.0.0) lib/tinyusb (0.12.0-145-g9775e7691) lib/uf2 (remotes/origin/configupdate-9-gadbb8c7)
+    Model: nice!nano
+    Board-ID: nRF52840-nicenano
+    Date: May 17 2022
+    SoftDevice: S140 6.1.1
 
 Pour l'utiliser sur Arduino
 
