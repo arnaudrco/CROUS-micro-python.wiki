@@ -9,6 +9,10 @@ Pas facile à utiliser le circuit ne répond pas lorsqu'il est branché sur USB 
 
 <img width="474" height="357" alt="image" src="https://github.com/user-attachments/assets/e0389a3a-c406-4a2b-8927-4bfd9ac970b2" />
 
+Il gère le chargement d'une batterie
+
+<img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/83340059-a3a9-45a6-bb19-a2289ddd35cd" />
+
 Comme pour rasberry pico, un dossier est créé automatiquement
 
 <img width="550" height="212" alt="image" src="https://github.com/user-attachments/assets/c1d74e22-aa70-4ff0-84c3-b1af1032ed81" />
