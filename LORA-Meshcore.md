@@ -1,0 +1,28 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
+
+monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
+
+# Meshcore en île de France
+
+Message de Thibault
+
+<img width="721" height="477" alt="image" src="https://github.com/user-attachments/assets/a441edf3-7b97-4536-a740-8bc79884faf8" />
+
+
+Meshtastic a une approche sans infrastructure : les messages sont relayés par les appareils utilisés pour communiquer, donc portés par les utilisateurs. C'est complètement peer-to-peer. L'approche est pratique et viable quand les gens se rassemblent pour des évènements par exemple, mais elle a prouvé ses limites dans le contexte d'une agglomération ou d'un pays. Raisons techniques assez évidentes... Donc Meshcore prend le relais en introduisant un maillage de répéteurs, pour résoudre plusieurs problèmes. Tout en ayant un mode "dégradé" pour l'utiliser quand même en absence de couverture.
+
+Note : tout matériel identifié comme compatible "Meshtastic" est dans 99% des cas reprogrammable pour Meshcore. C'est juste que Meshcore est encore jeune, déployé depuis à peine un an.
+
+Donc sur Meshcore il faut :
+* Un appareil dit "companion" qui est utilisé pour communiquer sur le réseau. Il contient la radio LoRa. Certains sont tout intégrés avec écran et clavier, c'est marrant, mais en réalité la plupart des gens en portent des miniatures sur eux (juste un bouton). Et alors le smartphone est utilisé comme interface. Les deux communiquent en Bluetooth LowEnergy. Exemple d'un tout petit que j'utilise et qui reste dans ma poche : https://www.seeedstudio.com/SenseCAP-Card-Tracker-T1000-E-for-Meshtastic-p-5913.html Passer à plus gros a surtout pour intérêt d'y mettre de meilleures antennes ou d'en changer selon les besoins. Pour plus gros je pourrai faire des suggestions aussi, ou commenter vos choix si vous voulez.
+* Et si vous voulez aussi contribuer au maillage du réseau, il faut un répéteur. Ici on a une explosion multi dimensionnelle des possibilités donc je ne peux pas répondre de manière universelle. En plus l'environnement radio autour de vous (antennes de téléphonie mobile) peut nécessiter des éléments supplémentaires comme des filtres si vous voulez améliorer les performances de votre répéteur. Mais si je ne dois montrer qu'un seul produit, bon pour démarrer, ce serait : https://www.seeedstudio.com/SenseCAP-Solar-Node-P1-Pro-for-Meshtastic-LoRa-p-6412.html Mais avant tout installation il faut étudier la carte des répéteurs de la région parisienne pour comprendre la situation, les besoins, et si un matériel va suffire.
+
+Et bien sûr on n'est pas obligé d'acheter ces produits finis dans un cas où d'autre, il existe des briques de base nues à assembler. Comme l'écosystème Arduino disons. Et la communauté a pour ça aussi beaucoup recours à l'impression 3D, fabrique ses propres antennes, etc.
+Le logiciel Meshcore est d'ailleurs opensource et pas sous la gouvernance d'une entreprise.
+
+La France est en retard :) quand on regarde chez nos amis Allemand c'est impressionnant la couverture qu'ils ont sur le pays. Nous on a des îlots sur chaque agglomération juste, et quasi pas de liens entre elles.
+
+Carte officielle des répéteurs et autres nœuds qui identifient leur position : https://map.meshcore.io
+
+Carte sur un outil géré par la communauté parisienne : https://map.meshcore.paris
+Plus pratique, avec des outils pour calculer les lignes de vue entre relais et sites potentiels.
