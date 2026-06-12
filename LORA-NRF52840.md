@@ -60,3 +60,11 @@ Prendre la carte "Adafruit Feather nRF52840 Express"
 https://nicekeyboards.com/docs/nice-nano/getting-started/
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/NRF52) 
+
+# références
+
+## impression 3D
+
+https://github.com/mrekin/MeshtasticCustomBoards/tree/main/Gerbers
+
+https://github.com/BlueDrink9/supermini-nrf52840-kicad
