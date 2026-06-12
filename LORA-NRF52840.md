@@ -9,9 +9,9 @@ Pas facile à utiliser le circuit ne répond pas lorsqu'il est branché sur USB 
 
 <img width="474" height="357" alt="image" src="https://github.com/user-attachments/assets/e0389a3a-c406-4a2b-8927-4bfd9ac970b2" />
 
-Il gère le chargement d'une batterie
+Il gère le chargement d'une batterie bat +/-
 
-<img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/83340059-a3a9-45a6-bb19-a2289ddd35cd" />
+<img width="472" height="308" alt="image" src="https://github.com/user-attachments/assets/8b69cc38-6866-4a79-adc5-a326b08bb1e6" />
 
 Comme pour rasberry pico, un dossier est créé automatiquement
 
@@ -32,8 +32,6 @@ Prendre la carte "Adafruit Feather nRF52840 Express"
 https://nicekeyboards.com/docs/nice-nano/getting-started/
 
 [CODE](https://github.com/arnaudrco/exemples/tree/main/NRF52) 
-
-<img width="472" height="308" alt="image" src="https://github.com/user-attachments/assets/8b69cc38-6866-4a79-adc5-a326b08bb1e6" />
 
 
 # LORA avec nrf52840 
