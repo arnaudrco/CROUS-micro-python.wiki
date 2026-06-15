@@ -81,10 +81,10 @@ Plus pratique, avec des outils pour calculer les lignes de vue entre relais et s
 
 https://www.la-resilience.fr/2026/05/fabriquer-un-repeteur-territorial-meshcore/
 
-[Règles de base : fréquences, nommage, canaux, régions](https://gaulix.fr/docs-parametrage/regles-de-nommage-meshcore/)…
-        [Flash / Paramétrage rapide répéteur / room server](https://gaulix.fr/docs-parametrage/parametrage-repeteur-meshcore/)
-        [Mettre à jour un répéteur (sans fil / OTA)](https://gaulix.fr/docs-parametrage/mettre-a-jour-un-repeteur-meshcore-sans-fil-ota-esp32-nrf52840/)
-        [L’intégralité des paramètres de l’application officielle expliqués](https://gaulix.fr/docs-parametrage/parametrage-avance-meshcore-parametres-application/)
-        [Installation et paramètres de l’application open-source Meshcore-Open](https://gaulix.fr/docs-parametrage/application-open-source-meshcore-open/)
-        [Administration à distance d’un répéteur](https://gaulix.fr/docs-parametrage/parametrage-avance-administration-a-distance-repeteur-meshcore/)
-        [Création d’une carte de couverture](https://gaulix.fr/docs-parametrage/creer-une-carte-de-couverture-meshcore-wardriving/)
+* [Règles de base : fréquences, nommage, canaux, régions](https://gaulix.fr/docs-parametrage/regles-de-nommage-meshcore/)…
+*         [Flash / Paramétrage rapide répéteur / room server](https://gaulix.fr/docs-parametrage/parametrage-repeteur-meshcore/)
+*         [Mettre à jour un répéteur (sans fil / OTA)](https://gaulix.fr/docs-parametrage/mettre-a-jour-un-repeteur-meshcore-sans-fil-ota-esp32-nrf52840/)
+*         [L’intégralité des paramètres de l’application officielle expliqués](https://gaulix.fr/docs-parametrage/parametrage-avance-meshcore-parametres-application/)
+*         [Installation et paramètres de l’application open-source Meshcore-Open](https://gaulix.fr/docs-parametrage/application-open-source-meshcore-open/)
+*         [Administration à distance d’un répéteur](https://gaulix.fr/docs-parametrage/parametrage-avance-administration-a-distance-repeteur-meshcore/)
+*         [Création d’une carte de couverture](https://gaulix.fr/docs-parametrage/creer-une-carte-de-couverture-meshcore-wardriving/)
