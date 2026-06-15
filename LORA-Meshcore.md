@@ -2,6 +2,17 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# Construction de modules
+
+* Rechercher et installer des répéteurs aux points hauts 
+* Imprimer des boîtiers 3d
+* réaliser de circuits imprimés (PCB) pour nrf meshcore
+* Circuit frugal NRF, RPI0 ST7568 ...
+
+
+<img width="213" height="340" alt="image" src="https://github.com/user-attachments/assets/efc6ada5-9456-464d-adeb-ddd567b03b11" />
+
+
 # Meshcore en île de France
 
 Message de Thibault
