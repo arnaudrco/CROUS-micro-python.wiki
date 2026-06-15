@@ -12,6 +12,43 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 <img width="213" height="340" alt="image" src="https://github.com/user-attachments/assets/efc6ada5-9456-464d-adeb-ddd567b03b11" />
 
+# répéteur MeshCore
+
+Pour utiliser un T114 comme répéteur MeshCore, voici le setup :
+
+1. Matériel T114  
+Le T114 = Heltec V3 avec SX1262. Parfait pour MeshCore. Flash le firmware répéteur.
+
+2. Flash du firmware répéteur MeshCore
+bash
+git clone https://github.com/meshcore-dev/MeshCore
+cd MeshCore/firmware
+Utilise PlatformIO ou l'outil web http://flash.meshcore.dev  
+Choisis heltec_v3 + rôle Repeater
+
+3. Config importante pour répéteur  
+Une fois flashé, connecte-toi en USB-série à 115200 bauds :
+set role repeater
+set lora.region EU433
+set lora.sf 10
+set lora.bw 250
+set lora.cr 5
+set name REP-T114-01
+save
+reboot
+4. Positionnement
+- Mets-le en hauteur, antenne dégagée
+- Alim permanente USB ou panneau solaire + batterie
+- Portée LoRa : 2 à 10km selon dégagement
+
+5. Vérif qu'il répète  
+Dans l'app MeshCore, menu Nodes. Tu dois voir ton répéteur. Envoie un msg d'un bout à l'autre du réseau : le compteur hops doit s'incrémenter quand il passe par le T114.
+
+Points clés T114 en répéteur :
+1. Conso : ∼60mA en RX continu. Prévoir 5W solaire mini si autonome
+2. Antenne : Change l'antenne stock. Une 3-5dBi 433MHz change tout
+3. Boîtier : IP65 si dehors. Le T114 chauffe peu
+4. SF/BW : Tous les nœuds doivent avoir les mêmes réglages LoRa
 
 # Meshcore en île de France
 
