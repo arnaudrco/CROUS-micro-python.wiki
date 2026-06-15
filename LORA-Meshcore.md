@@ -74,3 +74,9 @@ Carte officielle des répéteurs et autres nœuds qui identifient leur position 
 
 Carte sur un outil géré par la communauté parisienne : https://map.meshcore.paris
 Plus pratique, avec des outils pour calculer les lignes de vue entre relais et sites potentiels.
+
+# références
+
+<img width="470" height="389" alt="image" src="https://github.com/user-attachments/assets/b088c4ad-c46f-47f8-b7ca-acdf6f6e6495" />
+
+https://www.la-resilience.fr/2026/05/fabriquer-un-repeteur-territorial-meshcore/
