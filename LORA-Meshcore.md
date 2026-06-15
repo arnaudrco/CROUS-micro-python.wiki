@@ -7,7 +7,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 * Rechercher et installer des répéteurs aux points hauts 
 * Imprimer des boîtiers 3d
 * réaliser de circuits imprimés (PCB) pour nrf meshcore
-* Circuit frugal NRF, RPI0 ST7568 ...
+* Réduire la consommation avec des composants frugaux NRF, RPI0 ST7568 ...
 
 
 <img width="213" height="340" alt="image" src="https://github.com/user-attachments/assets/efc6ada5-9456-464d-adeb-ddd567b03b11" />
