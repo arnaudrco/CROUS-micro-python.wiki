@@ -16,54 +16,7 @@ SCK	P0.23	I2S SCLK
 L/R	GND	Canal gauche. Mets à VDD pour droit
 2. Code Arduino avec Bluefruit nRF52
 Installe le core Adafruit nRF52 dans l’IDE Arduino.
-#include <bluefruit.h>
-#include <PDM.h>
 
-BLEDis bledis;
-BLEUart bleuart;
-
-void setup() {
-  Serial.begin(115200);
-
-  Bluefruit.begin();
-  Bluefruit.setName("Micro-nRF52");
-
-  bledis.setManufacturer("DIY");
-  bledis.setModel("INMP441");
-  bledis.begin();
-
-  bleuart.begin();
-
-  Bluefruit.Advertising.addFlags(BLE_GAP_ADV_FLAGS_LE_ONLY_GENERAL_DISC_MODE);
-  Bluefruit.Advertising.addTxPower();
-  Bluefruit.Advertising.addService(bleuart);
-  Bluefruit.ScanResponse.addName();
-  Bluefruit.Advertising.restartOnDisconnect(true);
-  Bluefruit.Advertising.setInterval(32, 244);
-  Bluefruit.Advertising.setFastTimeout(30);
-  Bluefruit.Advertising.start(0);
-
-  PDM.onReceive(onPDMdata);
-  PDM.setBufferSize(512);
-  // P0.23 = CLK, P0.25 = DOUT, P0.24 = WS
-  PDM.setPins(23, 25, 24);
-  if (!PDM.begin(1, 16000)) {
-    Serial.println("PDM fail");
-    while (1);
-  }
-}
-
-void onPDMdata() {
-  int bytesAvailable = PDM.available();
-  char sampleBuffer[512];
-  [PDM.read](http://pdm.read/)(sampleBuffer, bytesAvailable);
-  if (Bluefruit.connected()) {
-    bleuart.write(sampleBuffer, bytesAvailable);
-  }
-}
-
-void loop() {
-}
 3. Points clés
 
     I2S vs PDM : L’INMP441 sort en I2S. Le nRF52840 gère I2S mais la lib PDM est plus simple. Ça marche car PDM = I2S 1-bit. Qualité OK pour voix
