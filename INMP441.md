@@ -36,3 +36,38 @@ Installe le core Adafruit nRF52 dans l’IDE Arduino.
 App nRF Connect ou appli custom qui lit le service Nordic UART. Tu récupères du PCM 16kHz 16-bit brut.
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/NRF52840/nrf-inmp.ino)
+
+## broches
+
+
+// left side (top to bottom)
+#define D0 (0ul) // P0.06 (TX)
+#define D1 (1ul) // P0.08 (RX)
+#define D2 (2ul) // P0.17 (SCK)
+#define D3 (3ul) // P0.20 (MISO)
+#define D4 (4ul) // P0.22 (MOSI)
+#define D5 (5ul) // P0.24 (CS)
+#define D6 (6ul) // P1.00 (SDA)
+#define D7 (7ul) // P0.11 (SCL)
+#define D8 (8ul) // P1.04
+#define D9 (9ul) // P1.06
+
+// right side (bottom to top)
+#define D10 (10ul) // P0.09 (NFC1)
+#define D11 (11ul) // P0.10 (NFC2)
+#define D12 (12ul) // P1.11
+#define D13 (13ul) // P1.13 (SDA1)
+#define D14 (14ul) // P1.15 (SCL1)
+#define D15 (15ul) // P0.02/AIN0 (A0)
+#define D16 (16ul) // P0.29/AIN6 (A1)
+#define D17 (17ul) // P0.31/AIN7 (A2)
+
+// extra center pins (left to right)
+#define D18 (18ul) // P1.01 (SCK1)
+#define D19 (19ul) // P1.02 (MISO1)
+#define D20 (20ul) // P1.07 (MOSI1)
+
+
+https://github.com/FastLED/FastLED/issues/2422
+
+
