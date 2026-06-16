@@ -8,8 +8,7 @@ micro Bluetooth avec une ProMicro nRF52840 + INMP441. C’est le combo classique
 
 1. Câblage nRF52840 ProMicro <-> INMP441 I2S
 
-<img width="404" height="316" alt="image" src="https://github.com/user-attachments/assets/4a15bc17-2562-4f70-9c86-c1a67ad80f14" />
-
+<img width="767" height="729" alt="image" src="https://github.com/user-attachments/assets/dd53284c-bb1d-4a0c-ab70-509071b39231" />
 
 *INMP441*	*nRF52840 ProMicro*	*Note*
 * VDD	3V3	3.3V uniquement
