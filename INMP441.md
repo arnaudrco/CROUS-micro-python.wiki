@@ -63,6 +63,7 @@ App nRF Connect ou appli custom qui lit le service Nordic UART. Tu récupères d
     #define D17 (17ul) // P0.31/AIN7 (A2)
 
 // extra center pins (left to right)
+
     #define D18 (18ul) // P1.01 (SCK1)
     #define D19 (19ul) // P1.02 (MISO1)
     #define D20 (20ul) // P1.07 (MOSI1)
