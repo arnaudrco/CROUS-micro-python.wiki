@@ -6,6 +6,10 @@ nous allons utiliser un processeur faible consommation ; il est souvent utilisé
 
 <img width="855" height="642" alt="image" src="https://github.com/user-attachments/assets/0f132787-f54c-4809-b90b-5cd3cdb1e328" /> 
 
+Puce LORA
+
+<img width="220" height="191" alt="image" src="https://github.com/user-attachments/assets/48986746-5a95-4374-80bd-ce4727806012" />
+
 
 # Processeur sur Arduino
 
