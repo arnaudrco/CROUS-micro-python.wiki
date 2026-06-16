@@ -34,3 +34,5 @@ Installe le core Adafruit nRF52 dans l’IDE Arduino.
 
 4. Côté réception
 App nRF Connect ou appli custom qui lit le service Nordic UART. Tu récupères du PCM 16kHz 16-bit brut.
+
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/NRF52840/nrf-inmp.ino)
