@@ -7,13 +7,15 @@
 micro Bluetooth avec une ProMicro nRF52840 + INMP441. C’est le combo classique pour un micro BLE audio.
 
 1. Câblage nRF52840 ProMicro <-> INMP441 I2S
+
 *INMP441*	*nRF52840 ProMicro*	*Note*
-VDD	3V3	3.3V uniquement
-GND	GND	Masse
-SD	P0.25	I2S DIN
-WS	P0.24	I2S LRCLK
-SCK	P0.23	I2S SCLK
-L/R	GND	Canal gauche. Mets à VDD pour droit
+* VDD	3V3	3.3V uniquement
+* GND	GND	Masse
+* SD	P0.25	I2S DIN
+* WS	P0.24	I2S LRCLK
+* SCK	P0.23	I2S SCLK
+* L/R	GND	Canal gauche. Mets à VDD pour droit
+
 2. Code Arduino avec Bluefruit nRF52
 Installe le core Adafruit nRF52 dans l’IDE Arduino.
 
