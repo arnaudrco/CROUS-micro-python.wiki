@@ -39,6 +39,7 @@ App nRF Connect ou appli custom qui lit le service Nordic UART. Tu récupères d
 
 ## broches
 
+Pas facile d'utiliser la numérotation ; traduction en plaçant les définitions dans le code
 
 // left side (top to bottom)
 
@@ -68,6 +69,16 @@ App nRF Connect ou appli custom qui lit le service Nordic UART. Tu récupères d
     #define D19 (19ul) // P1.02 (MISO1)
     #define D20 (20ul) // P1.07 (MOSI1)
 
+
+// LEDs
+
+    #define PIN_LED (22) // USR LED is P0.15
+    #define LED_PWR (PINS_COUNT) // no LED_PWR
+    #define PIN_NEOPIXEL (PINS_COUNT) // no neopixel
+    #define NEOPIXEL_NUM 0
+    #define LED_BLUE PIN_LED // required by bluefruit library
+    #define LED_BUILTIN PIN_LED
+    #define LED_STATE_ON 1 // State when LED is on
 
 https://github.com/FastLED/FastLED/issues/2422
 
