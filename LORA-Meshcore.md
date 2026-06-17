@@ -4,6 +4,8 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Module C3
 
+Sur une seule puce  C3 et LORA : HT-CT62 ESP32C3 SX1262 
+
 <img width="472" height="500" alt="image" src="https://github.com/user-attachments/assets/d29af9fd-046c-43d5-b5b5-69a15b05ec36" />
 
 
