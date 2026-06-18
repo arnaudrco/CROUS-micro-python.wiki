@@ -12,8 +12,9 @@ Sur une seule puce  C3 et LORA : HT-CT62 ESP32C3 SX1262
 
 <img width="472" height="500" alt="image" src="https://github.com/user-attachments/assets/d29af9fd-046c-43d5-b5b5-69a15b05ec36" />
 
-
 https://github.com/joyel24/CheapMesh
+
+pour le logiciel https://github.com/f4goh/CheapMesh/tree/main/firmware
 
 # Construction de modules
 
