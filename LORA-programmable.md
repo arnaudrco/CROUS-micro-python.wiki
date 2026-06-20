@@ -59,7 +59,7 @@ Et voila ! SF (Spreading Factor) passe à 8 ; amusez vous a jouer sur les param�
 
 <img width="259" height="297" alt="image" src="https://github.com/user-attachments/assets/8eafc094-3d89-4466-a015-67e64b093549" />
 
-Réponse pour un LR22
+Réponse pour un LR02 réglé sur 868 MHz
 
 <img width="252" height="279" alt="image" src="https://github.com/user-attachments/assets/167316a7-bb84-40d2-8412-7534353916b3" />
 
