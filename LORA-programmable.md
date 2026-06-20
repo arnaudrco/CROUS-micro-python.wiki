@@ -4,7 +4,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 <img width="400" height="415" alt="image" src="https://github.com/user-attachments/assets/2a0125a2-dd0f-40ac-99a9-e4fa95537eb4" />
 
-Balise Python avec module LORA LR30
+Balise Python avec module LORA : puce LR03 ou équivalente [CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/LORA)
 
 <img width="243" height="254" alt="image" src="https://github.com/user-attachments/assets/3a8deef4-a5b0-42ef-9ddf-d2565ec1eaab" />
 
