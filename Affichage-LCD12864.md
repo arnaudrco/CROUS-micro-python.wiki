@@ -8,6 +8,12 @@ source https://github.com/gildeb/ST7567-LCD-Display
 
 ![ST7567 LCD Display](https://github.com/gildeb/ST7567-LCD-Display/blob/main/image.png)
 
+* SCL/SCK GPIO4   
+* SDA/MOSI GPIO6
+* RS/DC   GPIO5
+* RST GPIO7
+* CS  GPIO10
+
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/LORA)
 
 # afficher sur écran lcd 128x64
