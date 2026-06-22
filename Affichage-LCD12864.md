@@ -4,7 +4,7 @@
 
 <img width="394" height="567" alt="image" src="https://github.com/user-attachments/assets/7e2c844a-3bae-4376-81d4-c32ce8a9756f" />
 
-https://github.com/gildeb/ST7567-LCD-Display/blob/main/image.png
+![ST7567 LCD Display](https://github.com/gildeb/ST7567-LCD-Display/blob/main/image.png)
 
 # afficher sur écran lcd 128x64
 
