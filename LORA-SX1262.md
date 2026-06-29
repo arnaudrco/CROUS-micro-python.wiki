@@ -8,4 +8,18 @@ SX1262 est très utilisé pour construire des répondeurs LORA
 
 <img width="476" height="394" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
 
+Test avec la bibliothèque RadioLib :
+  - pins (SPI slave select, DIO1, DIO2, BUSY pin)
+  - carrier frequency
+  - bandwidth
+  - spreading factor
+  - coding rate
+  - sync word
+  - output power during transmission
+  - CRC
+  - preamble length
+  - TCXO voltage
+  - DIO2 RF switch control
+
+
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
