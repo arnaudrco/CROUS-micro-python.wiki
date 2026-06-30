@@ -22,4 +22,6 @@ Test avec la bibliothèque RadioLib :
   - DIO2 RF switch control
 
 
+La puissance n'est pas toujours compatible avec la puce ; coding rate de 2 ne passe pas toujours ; cela m'a évité d'avoir une erreur "mismatch" en lançant une application ! 
+
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
