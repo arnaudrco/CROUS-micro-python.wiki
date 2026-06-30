@@ -16,6 +16,14 @@ https://github.com/joyel24/CheapMesh
 
 pour le logiciel https://github.com/f4goh/CheapMesh/tree/main/firmware
 
+# Logiciel Meshcore
+
+Une multitude de constructeurs 
+
+<img width="919" height="507" alt="image" src="https://github.com/user-attachments/assets/a4a77926-50ac-414a-80b9-645ab2b1a473" />
+
+https://meshcore.co.uk/flasher.html
+
 # Construction de modules
 
 * Rechercher et installer des répéteurs aux points hauts 
