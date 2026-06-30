@@ -4,11 +4,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # commandes AT pour LLCC68
 
-documentation [EBYTE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/E22-900T22D_UserManual_EN_v1.3.pdf)
+Banc de test pour puce ; j'utilise la documentation [EBYTE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/E22-900T22D_UserManual_EN_v1.3.pdf)
 
 <img width="378" height="613" alt="image" src="https://github.com/user-attachments/assets/b52c156f-f7bb-410d-b798-01a5285d5565" />
-
-
 
 # qualité de transmission (RSSI) pour LLCC68
 
