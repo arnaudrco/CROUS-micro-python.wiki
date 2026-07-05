@@ -16,3 +16,13 @@ Dans les préférences ajouter
 
 https://github.com/stm32duino/Arduino_Core_STM32
 
+1. Installer STM32CubeProgrammer
+Télécharge ici : https://www.st.com/en/development-tools/stm32cubeprog.htmlPrends la version Windows / Linux / Mac selon ton PC. C’est gratuit.Pendant l’install coche : USB driver + CLI2. Ajouter au PATH
+Après install, STM32CubeProgrammer met le CLI ici :OSChemin par défautWindowsC:\Program Files\STMicroelectronics\STM32Cube\STM32CubeProgrammer\binLinux/usr/local/STMicroelectronics/STM32Cube/STM32CubeProgrammer/binMac/Applications/STMicroelectronics/STM32Cube/STM32CubeProgrammer/STM32CubeProgrammer.app/Contents/MacOs/binAjoute ce dossier au PATH puis relance ton terminal/VSCode.Test rapide :javascriptSTM32_Programmer_CLI -vSi tu vois la version = c’est bon3. Si tu es sous PlatformIO
+Dans platformio.ini ajoute ça pour forcer l’upload via STLink/DAP :ini[env:dxsmart_lr30]
+platform = ststm32
+board = genericSTM32F103C8
+framework = arduino
+upload_protocol = stlink
+debug_tool = stlinkPuis flash avec le bouton → ou pio run -t uploadSi tu n’as pas de STLink, passe en DFU :Mets BOOT0 à 1 et resetupload_protocol = dfu4. Alternative sans STM32CubeProgrammer
+Tu peux aussi utiliser st-flash ou dfu-util mais PlatformIO cherche par défaut le CLI de ST.Commande directe si tu as le .bin :javascriptSTM32_Programmer_CLI -c port=swd -w firmware.bin 0x08000000 -v -rstEn résumé : installe STM32CubeProgrammer → ajoute .../bin au PATH → relance VSCode.Tu compiles avec PlatformIO, Arduino IDE, ou Keil ? Je te donne la manip exacte pour ton setup.
