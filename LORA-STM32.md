@@ -19,8 +19,12 @@ https://github.com/stm32duino/Arduino_Core_STM32
 
 <img width="454" height="150" alt="image" src="https://github.com/user-attachments/assets/854b3978-c04a-4b24-8bdd-b6b1039742d8" />
 
+Ce n'est pas simple ; il faut installer le "cube"
 
-Ce n'est pas simple ; j'ai demandé à IA qui répond 
+<img width="426" height="180" alt="image" src="https://github.com/user-attachments/assets/1ff73cea-9efc-4720-a362-f70f87ef85c5" />
+
+
+j'ai demandé à IA qui répond 
 
 1. Installer STM32CubeProgrammer
 
