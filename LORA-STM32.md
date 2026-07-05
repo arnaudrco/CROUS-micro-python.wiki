@@ -17,7 +17,13 @@ Dans les préférences ajouter
 https://github.com/stm32duino/Arduino_Core_STM32
 
 1. Installer STM32CubeProgrammer
-Télécharge ici : https://www.st.com/en/development-tools/stm32cubeprog.htmlPrends la version Windows / Linux / Mac selon ton PC. C’est gratuit.Pendant l’install coche : USB driver + CLI2. Ajouter au PATH
+
+    https://www.st.com/en/development-tools/stm32cubeprog.html
+
+Prends la version Windows / Linux / Mac selon ton PC. C’est gratuit.
+
+Pendant l’install coche : USB driver + CLI2. Ajouter au PATH
+
 Après install, STM32CubeProgrammer met le CLI ici :OSChemin par défautWindowsC:\Program Files\STMicroelectronics\STM32Cube\STM32CubeProgrammer\binLinux/usr/local/STMicroelectronics/STM32Cube/STM32CubeProgrammer/binMac/Applications/STMicroelectronics/STM32Cube/STM32CubeProgrammer/STM32CubeProgrammer.app/Contents/MacOs/binAjoute ce dossier au PATH puis relance ton terminal/VSCode.Test rapide :javascriptSTM32_Programmer_CLI -vSi tu vois la version = c’est bon3. Si tu es sous PlatformIO
 Dans platformio.ini ajoute ça pour forcer l’upload via STLink/DAP :ini[env:dxsmart_lr30]
 platform = ststm32
