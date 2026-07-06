@@ -6,6 +6,10 @@ impression 3D d'un boitier
 
 <img width="392" height="339" alt="image" src="https://github.com/user-attachments/assets/33bc4d1a-68e0-4de0-982e-1382afc9db55" />
 
+fichier d'impression [STL](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/Heltec%20V2%20boitier/Bottom_Test01%2B.stl)
+
+<img width="218" height="103" alt="image" src="https://github.com/user-attachments/assets/e86172b9-1ef9-4c46-b778-873255026650" />
+
 # Module C3
 
 Sur une seule puce  C3 et LORA : HT-CT62 ESP32C3 SX1262 
