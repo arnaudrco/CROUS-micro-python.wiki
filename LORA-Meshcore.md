@@ -8,7 +8,7 @@ impression 3D d'un boitier
 
 fichier d'impression [STL](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/Heltec%20V2%20boitier/Bottom_Test01%2B.stl)
 
-<img width="218" height="103" alt="image" src="https://github.com/user-attachments/assets/e86172b9-1ef9-4c46-b778-873255026650" />
+<img width="349" height="242" alt="image" src="https://github.com/user-attachments/assets/bcc7eaa9-4c30-4962-a617-854a70d7fce6" />
 
 # Module C3
 
