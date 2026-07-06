@@ -23,6 +23,7 @@ Ce n'est pas simple ; il faut installer le "cube"
 
 <img width="426" height="180" alt="image" src="https://github.com/user-attachments/assets/1ff73cea-9efc-4720-a362-f70f87ef85c5" />
 
+    sudo ./SetupSTM32CubeProgrammer-2.23.0.linux
 
 j'ai demandé à IA qui répond 
 
