@@ -102,3 +102,18 @@ Keep all the default PCB settings (you can change the PCB color if desired)
 https://github.com/mrekin/MeshtasticCustomBoards/tree/main/Gerbers
 
 https://github.com/BlueDrink9/supermini-nrf52840-kicad
+
+# Liens 
+
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [LORA avec programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [LORA faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
+
+Comprendre les composants
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+[NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+[SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+[LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
