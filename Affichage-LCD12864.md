@@ -34,6 +34,23 @@ Ce n'est pas encore la fonction "feed" ; 1 ligne reste en mode inversé et 7 lig
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md) 12864-c3-hello-print.ino
 
+
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
+
+Comprendre les composants
+* [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
+* [LLCC68](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-LLCC68)
+
+
+
 * [références robots](https://github.com/arnaudrco/visio/wiki/R%C3%A9f%C3%A9rences#robots)
 * [Code robot SJ2022](https://github.com/anumby-source/RobotServiceJeunesse2022/blob/main/code/auto-test-multicouleur/READ-ME.md)
 * [Code robot SJ2022 avec télécommande IR](https://github.com/gildeb/Voitures/blob/main/Robot%20Jerome/README.md)
