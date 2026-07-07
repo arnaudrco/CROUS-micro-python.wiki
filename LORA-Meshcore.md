@@ -114,3 +114,19 @@ https://www.la-resilience.fr/2026/05/fabriquer-un-repeteur-territorial-meshcore/
 * [Installation et paramètres de l’application open-source Meshcore-Open](https://gaulix.fr/docs-parametrage/application-open-source-meshcore-open/)
 * [Administration à distance d’un répéteur](https://gaulix.fr/docs-parametrage/parametrage-avance-administration-a-distance-repeteur-meshcore/)
 * [Création d’une carte de couverture](https://gaulix.fr/docs-parametrage/creer-une-carte-de-couverture-meshcore-wardriving/)
+
+LORA
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
+
+Comprendre les composants
+* [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
+* [LLCC68](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-LLCC68)
+
