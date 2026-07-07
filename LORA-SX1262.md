@@ -25,3 +25,17 @@ Test avec la bibliothèque RadioLib :
 La puissance n'est pas toujours compatible avec la puce ; coding rate de 2 ne passe pas toujours ; cela m'a évité d'avoir une erreur "mismatch" en lançant une application ! 
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
+
+# liens
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [LORA avec programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [LORA faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
+
+Comprendre les composants
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+[NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+[SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+[LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
