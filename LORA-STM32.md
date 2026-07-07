@@ -49,3 +49,17 @@ debug_tool = stlinkPuis flash avec le bouton → ou pio run -t uploadSi tu n’a
 Tu peux aussi utiliser st-flash ou dfu-util mais PlatformIO cherche par défaut le CLI de ST.Commande directe si tu as le .bin :javascriptSTM32_Programmer_CLI -c port=swd -w firmware.bin 0x08000000 -v -rstEn résumé : installe STM32CubeProgrammer → ajoute .../bin au PATH → relance VSCode.
 
 <img width="1020" height="697" alt="image" src="https://github.com/user-attachments/assets/ffefedb6-1cf1-4ae9-b6b8-53699af612fa" />
+
+# liens
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [LORA avec programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [LORA faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
+
+Comprendre les composants
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+[NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+[SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+[LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
