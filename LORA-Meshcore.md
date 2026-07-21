@@ -32,6 +32,7 @@ application LIAM
 
 <img width="239" height="289" alt="image" src="https://github.com/user-attachments/assets/bdef9c55-1997-40a2-95b8-aec308695790" />
 
+https://github.com/meshcore-dev/meshcore
 
 # Construction de modules
 
