@@ -8,6 +8,9 @@ installation du logiciel
 
 <img width="749" height="495" alt="image" src="https://github.com/user-attachments/assets/2f8ce860-680e-432f-8217-76a683198ac6" />
 
+envoi et réception de message EU narrow en 869,525 MHz
+
+<img width="497" height="589" alt="image" src="https://github.com/user-attachments/assets/5a7feb10-47ea-472b-ae09-c1c7e766da80" />
 
 Construisez vous même votre répéteur LORA Meshcore ou Meshstatic avec l'impression 3D d'un boitier et un circuit PCB. Moins de 10 € !
 
