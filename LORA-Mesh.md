@@ -1,0 +1,10 @@
+8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
+
+
+# Reseau BT
+
+<img width="720" height="1440" alt="WhatsApp Image 2026-07-25 at 18 44 06" src="https://github.com/user-attachments/assets/aa4c2283-5458-446c-9334-fd9c4b21d548" />
+
+
+
+<img width="647" height="459" alt="image" src="https://github.com/user-attachments/assets/fcd92d70-a5f7-4454-9285-f535c2042421" />
