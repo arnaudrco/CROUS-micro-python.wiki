@@ -3,7 +3,14 @@
 
 # Reseau BT
 
+Reseau sans carte SIM
+
 <img width="720" height="1440" alt="WhatsApp Image 2026-07-25 at 18 44 06" src="https://github.com/user-attachments/assets/aa4c2283-5458-446c-9334-fd9c4b21d548" />
+
+
+# Réseau PC
+
+Utilitaires pour BitChat 
 
 
 
