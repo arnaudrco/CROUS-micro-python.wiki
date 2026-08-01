@@ -1,6 +1,6 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/) 
 
-Comment créer un reseau sans carte SIM ni internet ? Bitchat a permis aux manifestants indiens de contourner la coupure internet du 20 juillet en relayant les messages par Bluetooth
+Partage de messages via Bluetooth sans internet : comment créer un reseau sans carte SIM ni internet ? Bitchat a permis aux manifestants indiens de contourner la coupure internet du 20 juillet en relayant les messages par Bluetooth
 
 <img width="804" height="462" alt="image" src="https://github.com/user-attachments/assets/bbec6cdb-8d4c-4f67-833f-0d15181fe012" />
 
@@ -13,7 +13,7 @@ Reseau sans carte SIM ; il m'a suffit de charger l'application sur 2 téléphone
 <img width="720" height="1440" alt="WhatsApp Image 2026-07-25 at 18 44 06" src="https://github.com/user-attachments/assets/aa4c2283-5458-446c-9334-fd9c4b21d548" />
 # Passerelles LORA et BT
 
-( à faire )
+( à tester )
 
 # Réseau PC
 
