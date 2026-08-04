@@ -43,3 +43,166 @@ la prise en main de LORA m'a semblé plus simple. Mes conseils
 <img width="800" height="455" alt="image" src="https://github.com/user-attachments/assets/0740ef2f-4396-43b1-b3bc-96ecba2c8a26" />
 
 https://hackaday.com/2018/10/19/which-wireless-is-right-wireless/
+
+# References
+
+pour la propagation de LORA excellent document
+
+<img width="1200" height="459" alt="image" src="https://github.com/user-attachments/assets/65540767-1185-4a74-87da-3ee4329fbde4" />
+
+
+https://lora.readthedocs.io/en/latest/
+
+<img width="743" height="510" alt="image" src="https://github.com/user-attachments/assets/f1180e82-3994-4e0d-9cb8-57dba62aed66" />
+
+https://github.com/xreef/EByte_LoRa_E220_micropython_library
+
+
+
+
+
+
+# Une invention française
+
+<img width="300" height="82" alt="image" src="https://github.com/user-attachments/assets/02a5c465-bb0c-4d24-a4b0-7821d0bd515c" />
+
+LoRa (Long Range) : En 2009, deux ingénieurs français développent à Grenoble le transport des données sur une très longue distance en consommant un minimum d’énergie avec une technique de modulation à étalement de spectre ordinairement utilisée pour les sonars maritimes. 
+
+
+
+# carte du réseau
+
+<img width="237" height="209" alt="image" src="https://github.com/user-attachments/assets/360b4d99-c5ff-4f6c-84bb-b0d398561dde" />
+
+https://wiki.mesh-idf.fr/fr/Carte/Carte
+
+Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshtastic. C'est plutôt pas mal car en achetant un simple modem à 20 € qui se branche sur le téléphone ou un device complet pour 30 € (cardputer adv) à 70 € (lilygo t deck), on peut échanger des messages individuellement ou en groupe, sans avoir aucun abonnement ni opérateur ! On recrute donc comme un opérateur mais gratuit et libre
+
+<img width="219" height="253" alt="image" src="https://github.com/user-attachments/assets/a8195f31-5a7e-4f27-976b-5cce7ec15125" />
+
+# [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
+
+
+# Comprendre LORA
+
+<img width="748" height="334" alt="image" src="https://github.com/user-attachments/assets/f3abdbf5-e731-48d7-ad29-4f3ef1ddc2ff" />
+
+
+comment envoyer un message ? j'utilise l'adresse pour choisir mon destinataire  
+
+montage avec un esp32
+
+<img width="271" height="226" alt="image" src="https://github.com/user-attachments/assets/eba06a5e-e710-4829-8f9e-b3dfbc799734" />
+
+
+E220-900T22D
+
+    E220 TXD → ESP32 RX2 (GPIO16)
+
+    E220 RXD → ESP32 TX2 (GPIO17)
+
+    E220 AUX → GPIavecO25 (ou autre GPIO libre)
+
+    E220 M0 → GPIO26
+
+    E220 M1 → GPIO27
+
+    E220 VCC → 3,3 V (ou 5 V si ton module l’accepte)
+
+    E220 GND → GND
+
+on peut même utiliser un ancien ESP8266
+
+<img width="616" height="298" alt="image" src="https://github.com/user-attachments/assets/9f4d29bb-81fe-49c7-9e0f-318bc0d3b770" />
+
+https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/
+
+## réseau LORA
+
+* End Points: Des cartes électroniques avec des modules LoRa et un/des capteurs
+implémentés. Ces cartes sont localisées à distance. cette distance peut varier de 20km
+en zone rurale à 1km en zone urbaine
+* LoRa Gateway : Les passerelles ou antennes reçoivent les données du module radio
+LoRa puis les transfèrent sur un système de raccordement. Cette partie du réseau LoRa
+peut être Ethernet ou tout autre type de télécommunication avec ou sans fils
+* Server : Le serveur du réseau LoRa gère le flux de données arrivant des antennes
+(Gateway). Le serveur agit pour éliminer les paquets dupliqués et adapte le débit des
+données.
+* PC distant : Un ordinateur peut contrôler les actions des modules radios ou rassembler
+leurs données, le réseau LoRa étant quasi-transparent
+
+<img width="1371" height="365" alt="image" src="https://github.com/user-attachments/assets/561436ec-aa75-4023-bc3f-e5ac646e2ea7" />
+
+# références
+
+## antennes
+
+Comment choisir une bonne antenne ? La longueur d'onde l est donné par la vitesse de propagation c et temps t ( 1/f ) soit  250 mm pour 868 MHz
+
+    l = c x t
+
+<img width="552" height="491" alt="image" src="https://github.com/user-attachments/assets/45231419-165d-49d9-8023-40e8808f909f" />
+
+Antenne Moxon
+
+<img width="710" height="454" alt="image" src="https://github.com/user-attachments/assets/b1c57e83-e046-49c5-b19d-7cefd59111c3" />
+
+L'antenne a un diagramme de rayonnement en forme de coeur comme les microphones dits cardioides ne prenant que le son devant 
+
+<img width="467" height="533" alt="image" src="https://github.com/user-attachments/assets/45930131-1ee9-48b2-9480-faea396b5501" />
+
+
+https://wiki.mesh-idf.fr/fr/Antennes/Antennes
+
+* Privilégier les antennes accordées : Les antennes large bande (dites “wideband”) sont rarement optimales. On privilégiera au contraire une antenne précisément accordée à la fréquence utilisée (868 MHz en Europe).
+* Tenir compte de l’environnement radio : En zone urbaine, les bruits électromagnétiques et la pollution radio liés au GSM (notamment autour de 900 MHz) peuvent réduire fortement les performances. Bien choisir son emplacement et éviter les zones saturées est primordial.
+* Utiliser des filtres adaptés (saw & cavités) : Un [filtre SAW](https://www.passion-radio.fr/ism/868-saw-830.html) est vraiment utile en milieu urbain, il agit comme une barrière sélective qui ne laisse passer que la fréquence utile, un peu comme un tamis très fin qui retient tout ce qui est hors bande. Un résonateur ou un filtre cavité pour séparer proprement les signaux TX/RX et réduire l’impact des perturbations parasites est pertinent dans certains rôles d’infrastructure tel que relais répéteur.
+* Soigner les câbles et connectiques : Les pertes dues à des câbles bas de gamme ou trop longs peuvent anéantir tout gain théorique de l’antenne. Toujours choisir des câbles de qualité, blindés, et limiter au maximum la longueur. Quand c’est possible, il vaut mieux rapprocher le nœud Meshtastic de l’antenne plutôt que l’inverse.
+* Trouver le bon compromis de gain :
+* Pour le maillage de proximité, on préférera une antenne à faible gain omnidirectionnelle, qui couvre uniformément dans toutes les directions.
+* Pour l’interconnexion longue distance, une antenne à plus fort gain, de type directive (Yagi ou panneau), sera plus adaptée afin de concentrer l’énergie dans une direction précise.
+
+https://www.la-resilience.fr/2025/09/meshtastic-usages-avances-3-4/
+
+## outils Rtl-sdr
+
+
+
+<img width="756" height="349" alt="image" src="https://github.com/user-attachments/assets/1989e289-755f-400b-8075-e5c496af3c5f" />
+
+à lire sur https://osmocom.org/projects/rtl-sdr/wiki/Rtl-sdr
+
+# tests
+
+https://valentin-saugnier.fr/article/bidouille/scanner-wifi-aprs-lora-ttgo-esp32/
+
+<img width="933" height="735" alt="image" src="https://github.com/user-attachments/assets/9a56ab11-172a-4e80-a439-1a4559a0ca58" />
+
+
+# références
+
+https://lora.readthedocs.io/en/latest/
+
+##  LORA et LibreMesh
+
+<img width="294" height="171" alt="image" src="https://github.com/user-attachments/assets/ec5bc24b-05e6-44af-bf02-88f33be9a9bf" />
+
+reportage sur Arte https://youtube.com/watch?v=UTWrq_nS56A 
+
+<img width="807" height="405" alt="image" src="https://github.com/user-attachments/assets/e25ddfd1-6a58-4ad6-a2c5-17133b152627" />
+
+
+LORA
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
+
+Comprendre les composants
+* [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
+* [LLCC68](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-LLCC68)
