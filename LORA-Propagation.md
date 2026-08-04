@@ -83,40 +83,6 @@ Message de Fred : des appareils qui utilisent Lora pour créer un réseau meshta
 # [Capteurs](https://github.com/arnaudrco/exemples/wiki/Capteurs)
 
 
-# Comprendre LORA
-
-<img width="748" height="334" alt="image" src="https://github.com/user-attachments/assets/f3abdbf5-e731-48d7-ad29-4f3ef1ddc2ff" />
-
-
-comment envoyer un message ? j'utilise l'adresse pour choisir mon destinataire  
-
-montage avec un esp32
-
-<img width="271" height="226" alt="image" src="https://github.com/user-attachments/assets/eba06a5e-e710-4829-8f9e-b3dfbc799734" />
-
-
-E220-900T22D
-
-    E220 TXD → ESP32 RX2 (GPIO16)
-
-    E220 RXD → ESP32 TX2 (GPIO17)
-
-    E220 AUX → GPIavecO25 (ou autre GPIO libre)
-
-    E220 M0 → GPIO26
-
-    E220 M1 → GPIO27
-
-    E220 VCC → 3,3 V (ou 5 V si ton module l’accepte)
-
-    E220 GND → GND
-
-on peut même utiliser un ancien ESP8266
-
-<img width="616" height="298" alt="image" src="https://github.com/user-attachments/assets/9f4d29bb-81fe-49c7-9e0f-318bc0d3b770" />
-
-https://mischianti.org/ebyte-lora-e220-llcc68-device-for-arduino-esp32-or-esp8266-specs-and-basic-use-1/
-
 ## réseau LORA
 
 * End Points: Des cartes électroniques avec des modules LoRa et un/des capteurs
@@ -200,6 +166,7 @@ LORA
 
 Comprendre les composants
 * [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [propagation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Propagation)
 * [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
 * [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
 * [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
