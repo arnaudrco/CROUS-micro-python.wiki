@@ -2,6 +2,10 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+Un répéteur autonome ajoute un nœud au réseau : j'ai réussi à joindre un contact en Bretagne grâce à la communauté des répéteurs
+
+<img width="388" height="470" alt="image" src="https://github.com/user-attachments/assets/cbd267ea-8cdf-408e-8ae5-cfb69f60136c" />
+
 Réalisation de répéteurs LORA ; la consommation est de l'ordre de 10 mA ( pour 100 pour des esp32 !)
 
 <img width="814" height="670" alt="image" src="https://github.com/user-attachments/assets/576eb210-5bcd-440a-a744-22889a675d9d" />
