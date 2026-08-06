@@ -8,7 +8,7 @@ installation du logiciel
 
 <img width="749" height="495" alt="image" src="https://github.com/user-attachments/assets/2f8ce860-680e-432f-8217-76a683198ac6" />
 
-envoi et réception de message EU narrow en 869,525 MHz, avec l'application téléphone "meshcore" ou une connexion sur PC 
+envoi et réception de message EU en 869,618 MHz avec BW=62.5 KHz, SF=8, CR=8, avec l'application téléphone "meshcore" ou une connexion sur PC 
 
     https://app.meshcore.nz/
 
