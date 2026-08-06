@@ -20,9 +20,6 @@ montage dans le boitier
 
 <img width="650" height="480" alt="image" src="https://github.com/user-attachments/assets/8d5c22c4-d055-4962-9380-42134b87849b" />
 
-
-Labo: alimentation programmable DP832, un MSO 2302A, un DG4162, un analyseur de spectre DSA815-TG, un superbe 34460 Keysight, etc... Je les ai principalement achetés sur [Polytech Instrumentatiom](https://jeulin.com/polytech_fr/)
-
 https://philippe-demerliac.pages-perso.free.fr/
 
 
