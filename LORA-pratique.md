@@ -16,11 +16,12 @@ capteur donnant le potentiel
 
 <img width="613" height="480" alt="image" src="https://github.com/user-attachments/assets/4314b76f-0073-4c4e-a369-9494e74f4013" />
 
+montage dans le boitier
+
+<img width="480" height="640" alt="image" src="https://github.com/user-attachments/assets/4fe630fb-55b3-404f-8ae5-24a55cca9978" />
+
 
 Labo: alimentation programmable DP832, un MSO 2302A, un DG4162, un analyseur de spectre DSA815-TG, un superbe 34460 Keysight, etc... Je les ai principalement achetés sur [Polytech Instrumentatiom](https://jeulin.com/polytech_fr/)
-
-<img width="700" height="700" alt="image" src="https://github.com/user-attachments/assets/aedc5d7e-8cd8-41d6-9ba4-4ac2fa3bcc00" />
-
 
 https://philippe-demerliac.pages-perso.free.fr/
 
