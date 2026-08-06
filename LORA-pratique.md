@@ -4,7 +4,7 @@ Applications pratiques de LORA
 
 # Surveillance de clôture avec LORA
 
-LORA 
+Philippe Demerliac utilise LORA pour récolter les informations des clôtures  
 
 <img width="717" height="273" alt="image" src="https://github.com/user-attachments/assets/04e89d5e-bbfb-45da-9858-cc176c90fc5b" />
 
@@ -15,3 +15,19 @@ page internet
 Labo: alimentation programmable DP832, un MSO 2302A, un DG4162, un analyseur de spectre DSA815-TG, un superbe 34460 Keysight, etc... Je les ai principalement achetés sur [Polytech Instrumentatiom](https://jeulin.com/polytech_fr/)
 
 https://philippe-demerliac.pages-perso.free.fr/
+
+
+LORA
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
+
+Comprendre les composants
+* [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
+* [LLCC68](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-LLCC68)
