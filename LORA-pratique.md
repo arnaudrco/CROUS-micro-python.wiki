@@ -4,8 +4,21 @@ Applications pratiques de LORA
 
 # réseau LORA urbain
 
-<img width="1600" height="900" alt="image" src="https://github.com/user-attachments/assets/7c977d50-da85-4f3f-914a-2c73133bc968" />
+<img width="339" height="252" alt="image" src="https://github.com/user-attachments/assets/8302f9f3-af08-48eb-991c-0b0a2cb0dfd8" />
 
+ les îlots de chaleur urbains
+
+L’ICU est la différence entre la température dans la ville et celle  relevée en périphérie rurale « froide ». 
+
+   " La surchauffe urbaine est liée avant tout aux surfaces et aux volumes bâtis et artificialisés qui restituent la nuit la chaleur emmagasinée pendant la journée. C’est la raison pour laquelle l’ICU est essentiellement un phénomène nocturne : il disparaît le jour et se reforme en début de nuit pour atteindre une intensité maximale en milieu ou en fin de nuit. .
+
+    Par ailleurs, la moindre présence de végétation en ville fait que l’énergie disponible sert effectivement à chauffer les basses couches de l’atmosphère (transfert de chaleur sensible) tandis qu’en zone rurale l’énergie disponible est davantage utilisée pour la transpiration des végétaux (transfert de chaleur latente) ; ce phénomène explique aussi pourquoi les parcs et jardins urbains sont un peu moins chauds que les quartiers urbanisés situés autour et apparaissent comme de petit îlots de fraîcheur .
+
+    Enfin, de manière secondaire contrairement à une idée reçue, la production plus importante d’énergie par les véhicules, chauffages et industries fournit une quantité supplémentaire de chaleur en ville.
+
+    L’intensité de l’ICU dépend de la taille de la ville, de sa densité, des matériaux qui la composent, de sa végétalisation. Elle dépend aussi des conditions météorologiques : l’ICU est plus intense lors des situations dites « radiatives » c’est à dire avec peu de nuages et du vent faible. L’ICU n’est donc pas seulement « nocturne », il est aussi plus fréquent  et intense l’été, saison pendant laquelle les situations radiatives  prédominent généralement "
+
+Source https://www.urba-clim.com/fr/home
 
 
 # Objet connecté avec LORA
