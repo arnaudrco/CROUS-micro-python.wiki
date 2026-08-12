@@ -6,8 +6,7 @@ Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arna
 
 Comment réaliser un port série distant ? HC 12 remplace une liaison filaire 
 
-<img width="354" height="318" alt="image" src="https://github.com/user-attachments/assets/4f57f772-df69-4f13-9ce4-37548d6d3476" />
-
+<img width="248" height="167" alt="image" src="https://github.com/user-attachments/assets/71b5a004-1755-4829-8102-fe07fac53544" />
 
 Le HC-12 433 MHz est un module émetteur-récepteur radio longue portée (jusqu'à 1 000 m en champ libre). Il émule un port série UART transparent, permettant de relier facilement un microcontrôleur comme un Arduino ou un Raspberry Pi sans configuration complexe
 
