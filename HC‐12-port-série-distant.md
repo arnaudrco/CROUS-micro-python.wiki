@@ -4,7 +4,7 @@ Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arna
 
 <img width="581" height="394" alt="image" src="https://github.com/user-attachments/assets/8d24e882-de7f-4fbd-a941-a45fd2315052" />
 
-Comment réaliser un port série distant ? HC 12 remplace une liaison filaire 
+Comment réaliser un port série distant ? HC 12 remplace une liaison filaire
 
 <img width="248" height="167" alt="image" src="https://github.com/user-attachments/assets/71b5a004-1755-4829-8102-fe07fac53544" />
 
