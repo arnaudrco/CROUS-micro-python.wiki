@@ -30,6 +30,7 @@ Dimensions
 
 https://datacapturecontrol.com/articles/data-communication/wireless/rf/hc12/hc12-module
 
+<img width="779" height="246" alt="image" src="https://github.com/user-attachments/assets/0b48d603-23e1-40c1-a6ad-32769ae99111" />
 
 
 https://statics3.seeedstudio.com/assets/file/bazaar/product/HC-12_english_datasheets.pdf
