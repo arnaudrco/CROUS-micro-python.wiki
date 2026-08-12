@@ -2,11 +2,9 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+<img width="581" height="394" alt="image" src="https://github.com/user-attachments/assets/8d24e882-de7f-4fbd-a941-a45fd2315052" />
 
-<img width="338" height="308" alt="image" src="https://github.com/user-attachments/assets/def4c31a-fec8-4732-b4b9-b17f570a220d" />
-
-
-Comment réaliser un port série distant ?
+Comment réaliser un port série distant ? HC 12 remplace une liaison filaire 
 
 <img width="354" height="318" alt="image" src="https://github.com/user-attachments/assets/4f57f772-df69-4f13-9ce4-37548d6d3476" />
 
@@ -19,12 +17,19 @@ Le HC-12 433 MHz est un module émetteur-récepteur radio longue portée (jusqu'
     UART connection up to 1.8 kilometers in open space, operating across
     100 channels between 433.4 MHz and 473.0 MHz
 
+modes de fonctionnement
+
+<img width="324" height="311" alt="image" src="https://github.com/user-attachments/assets/9cfb63c3-d1c0-484a-91fa-55cf85b39d23" />
+
+
 Dimensions
 
 <img width="408" height="256" alt="image" src="https://github.com/user-attachments/assets/d58bfb90-562c-432e-95a7-78cec1dbdb28" />
 
 
 # Liens 
+
+https://datacapturecontrol.com/articles/data-communication/wireless/rf/hc12/hc12-module
 
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
