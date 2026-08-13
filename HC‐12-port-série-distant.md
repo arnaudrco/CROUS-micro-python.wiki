@@ -2,16 +2,6 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
-# linky hc-12
-
-L'association d'un compteur Linky et d'un module radio HC-12 (433 MHz) permet de déporter sans fil les informations de la TIC (Téléinformation Client) vers un système de suivi (comme un ESP32, un Arduino ou un serveur domotique) situé à distance. 
-Branchement et Principe
-
-    Relier la sortie TIC du compteur Linky (bornes I1 et I2 ou TIC) à l'entrée d'un optocoupleur ou directement sur le port série (RX/TX) via une adaptation de niveau si nécessaire.
-
-    Connecter la broche TX du flux de données Linky vers la broche RX du module émetteur HC-12. 
-    Configurer les modules HC-12 à une vitesse stable (généralement 9600 bauds) pour limiter les erreurs de transmission des trames série. 
-    Utiliser un second module HC-12 relié au récepteur (ex. ESP32) pour récupérer les trames et les injecter dans un ecran ou un logiciel de domotique. 
 
 <img width="581" height="394" alt="image" src="https://github.com/user-attachments/assets/8d24e882-de7f-4fbd-a941-a45fd2315052" />
 
@@ -35,6 +25,23 @@ modes de fonctionnement
 Dimensions
 
 <img width="408" height="256" alt="image" src="https://github.com/user-attachments/assets/d58bfb90-562c-432e-95a7-78cec1dbdb28" />
+
+
+# Affichage linky avec hc-12
+
+<img width="513" height="1024" alt="image" src="https://github.com/user-attachments/assets/3043a53a-e9f0-4d5b-9bce-8560843b04dd" />
+
+
+L'association d'un compteur Linky et d'un module radio HC-12 (433 MHz) permet de déporter sans fil les informations de la TIC (Téléinformation Client) vers un système de suivi (comme un ESP32, un Arduino ou un serveur domotique) situé à distance. 
+Branchement et Principe
+
+    Relier la sortie TIC du compteur Linky (bornes I1 et I2 ou TIC) à l'entrée d'un optocoupleur ou directement sur le port série (RX/TX) via une adaptation de niveau si nécessaire.
+
+    Connecter la broche TX du flux de données Linky vers la broche RX du module émetteur HC-12. 
+    Configurer les modules HC-12 à une vitesse stable (généralement 9600 bauds) pour limiter les erreurs de transmission des trames série. 
+    Utiliser un second module HC-12 relié au récepteur (ex. ESP32) pour récupérer les trames et les injecter dans un ecran ou un logiciel de domotique. 
+
+https://f1atb.fr/fr/domotique/esp32/affichage-linky-en-temps-reel/
 
 
 # Liens 
