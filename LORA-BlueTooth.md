@@ -23,8 +23,7 @@ C'est plus compliqué. Il existe des utilitaires pour faire dialoguer BitChat
 
      bitchat-tui
 
-
-<img width="647" height="459" alt="image" src="https://github.com/user-attachments/assets/fcd92d70-a5f7-4454-9285-f535c2042421" />
+[BitChat](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-BitChat)
 
 Il reste à creer l'accès à l'adaptateur BT ; Meta propose une solution pour bitChat-tui
 
