@@ -27,7 +27,7 @@ Dimensions
 <img width="408" height="256" alt="image" src="https://github.com/user-attachments/assets/d58bfb90-562c-432e-95a7-78cec1dbdb28" />
 
 
-# Affichage linky avec hc-12
+# Affichage [linky](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp) avec hc-12
 
 <img width="513" height="1024" alt="image" src="https://github.com/user-attachments/assets/3043a53a-e9f0-4d5b-9bce-8560843b04dd" />
 
@@ -45,6 +45,8 @@ https://f1atb.fr/fr/domotique/esp32/affichage-linky-en-temps-reel/
 
 
 # Liens 
+
+https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp
 
 https://datacapturecontrol.com/articles/data-communication/wireless/rf/hc12/hc12-module
 
