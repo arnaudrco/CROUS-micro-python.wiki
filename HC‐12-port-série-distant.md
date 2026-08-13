@@ -47,10 +47,9 @@ Branchement et Principe
 
 https://f1atb.fr/fr/domotique/esp32/affichage-linky-en-temps-reel/
 
+[LINKY](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp)
 
 # Liens 
-
-https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp
 
 https://datacapturecontrol.com/articles/data-communication/wireless/rf/hc12/hc12-module
 
