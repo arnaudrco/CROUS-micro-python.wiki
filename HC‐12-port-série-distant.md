@@ -31,6 +31,10 @@ Dimensions
 
 <img width="513" height="1024" alt="image" src="https://github.com/user-attachments/assets/3043a53a-e9f0-4d5b-9bce-8560843b04dd" />
 
+lecture du signal 50 KHz
+
+<img width="734" height="328" alt="image" src="https://github.com/user-attachments/assets/a4c0d392-37aa-4b2e-b521-c6234cad511b" />
+
 
 L'association d'un compteur Linky et d'un module radio HC-12 (433 MHz) permet de déporter sans fil les informations de la TIC (Téléinformation Client) vers un système de suivi (comme un ESP32, un Arduino ou un serveur domotique) situé à distance. 
 Branchement et Principe
