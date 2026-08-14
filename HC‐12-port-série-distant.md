@@ -40,7 +40,6 @@ L'association d'un compteur Linky et d'un module radio HC-12 (433 MHz) permet de
 Branchement et Principe
 
     Relier la sortie TIC du compteur Linky (bornes I1 et I2 ou TIC) à l'entrée d'un optocoupleur ou directement sur le port série (RX/TX) via une adaptation de niveau si nécessaire.
-
     Connecter la broche TX du flux de données Linky vers la broche RX du module émetteur HC-12. 
     Configurer les modules HC-12 à une vitesse stable (généralement 9600 bauds) pour limiter les erreurs de transmission des trames série. 
     Utiliser un second module HC-12 relié au récepteur (ex. ESP32) pour récupérer les trames et les injecter dans un ecran ou un logiciel de domotique. 
