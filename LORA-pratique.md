@@ -2,6 +2,17 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+# réseau de capteurs
+
+<img width="686" height="500" alt="image" src="https://github.com/user-attachments/assets/c783f0b5-b43d-4e74-b841-058db944effc" />
+
+capteur d'humidité
+
+<img width="704" height="300" alt="image" src="https://github.com/user-attachments/assets/56b7965a-fce2-4d09-bde8-c7cf42c2c10c" />
+
+
+source https://iotprojectsideas.com/multiple-lora-nodes-communication-with-master-lora-node/
+
 # réseau LORA urbain
 
 <img width="339" height="252" alt="image" src="https://github.com/user-attachments/assets/8302f9f3-af08-48eb-991c-0b0a2cb0dfd8" />
