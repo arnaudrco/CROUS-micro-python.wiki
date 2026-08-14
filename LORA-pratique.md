@@ -6,6 +6,10 @@ Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arna
 
 ## capteurs multiples 
 
+   MasterNode = 0xFF;     
+   Node1 = 0xBB;
+   Node2 = 0xCC; 
+
 <img width="467" height="295" alt="image" src="https://github.com/user-attachments/assets/4a9dde1a-ce7c-4a80-943e-edca8db2896d" />
 
 source https://www.electroniclinic.com/multiple-lora-nodes-communication-with-the-master-lora-node/
