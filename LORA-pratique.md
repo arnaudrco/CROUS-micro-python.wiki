@@ -4,6 +4,8 @@ Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arna
 
 # réseau de capteurs
 
+Une multitude de capteur pour un récepteur ? chaque capteur a une adresse, le récepteur utilise l'adresse "FF" qui collecte les données ; c'est simple avec LORA
+
 ## capteurs multiples 
 
     MasterNode = 0xFF;     
