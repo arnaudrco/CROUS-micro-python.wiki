@@ -4,6 +4,11 @@ Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arna
 
 # réseau de capteurs
 
+## capteurs multiples 
+
+<img width="467" height="295" alt="image" src="https://github.com/user-attachments/assets/4a9dde1a-ce7c-4a80-943e-edca8db2896d" />
+
+
 <img width="686" height="500" alt="image" src="https://github.com/user-attachments/assets/c783f0b5-b43d-4e74-b841-058db944effc" />
 
 capteur d'humidité
