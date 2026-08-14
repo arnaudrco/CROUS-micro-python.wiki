@@ -2,6 +2,54 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+# LORA frugal 
+
+<img width="601" height="416" alt="image" src="https://github.com/user-attachments/assets/6f5235e5-98cc-48ed-9544-77c59bf4b7bc" />
+
+/*
+ * Arduino Sketch for 18650 Li-ion Battery powered nRF52840 ProMicro
+ * This code is designed to facilitate sensor communication using 
+ * multiple LoRa modules. The nRF52840 ProMicro is interfaced with 
+ * an HT-RA62 LoRa module to send and receive data.
+ */
+
+#include <SPI.h>
+#include <LoRa.h>
+
+// Pin definitions for nRF52840 ProMicro
+#define NSS_PIN 113
+#define MOSI_PIN 115
+#define MISO_PIN 2
+#define SCK_PIN 111
+#define RST_PIN 600
+#define DIO1_PIN 10
+#define BUSY_PIN 29
+
+void setup() {
+  // Initialize serial communication
+  Serial.begin(9600);
+  while (!Serial);
+
+  // Initialize LoRa module
+  LoRa.setPins(NSS_PIN, RST_PIN, DIO1_PIN);
+  if (!LoRa.begin(915E6)) {
+    Serial.println("Starting LoRa failed!");
+    while (1);
+  }
+  Serial.println("LoRa Initializing OK!");
+}
+
+void loop() {
+  // Send a message every 5 seconds
+  Serial.println("Sending packet...");
+  LoRa.beginPacket();
+  LoRa.print("Hello, LoRa!");
+  LoRa.endPacket();
+  delay(5000);
+}
+
+
+
 # réseau de capteurs
 
 Une multitude de capteur pour un récepteur ? chaque capteur a une adresse, le récepteur utilise l'adresse "FF" qui collecte les données ; c'est simple avec LORA
