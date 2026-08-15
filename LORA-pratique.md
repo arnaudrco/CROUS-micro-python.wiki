@@ -9,7 +9,7 @@ Une multitude de capteur pour un récepteur ? chaque capteur a une adresse, le r
 
 ##  modes de transmission
 
-<img width="599" height="339" alt="image" src="https://github.com/user-attachments/assets/2eac8982-cc21-4fc9-9475-58c9960742da" />
+<img width="599" height="373" alt="image" src="https://github.com/user-attachments/assets/f60b2e93-da87-4427-b494-a0f3d946382b" />
 
 https://mischianti.org/ebyte-lora-e32-micropython-a-deep-dive-into-transmission-types-4/
 
