@@ -2,6 +2,7 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+<img width="599" height="339" alt="image" src="https://github.com/user-attachments/assets/2eac8982-cc21-4fc9-9475-58c9960742da" />
 
 # réseau de capteurs
 
@@ -65,9 +66,9 @@ https://www.moussasoft.com/comment-module-sx1278-avec-arduino-et-esp8266/
 [433 MHz](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable#balise-lora-433)
 
 
-## LORA frugal 
+## module de contrôle LORA frugal 
 
-avec un micro contrôleur faible consommation, voici une communication de capteurs avec de multiples modules LORA ; le PCB est le même que celui de [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+avec un micro contrôleur faible consommation, voici une communication de capteurs avec de multiples modules LORA ; le PCB est le même que celui de [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840) avec un simple LORA pur
 
 <img width="601" height="416" alt="image" src="https://github.com/user-attachments/assets/6f5235e5-98cc-48ed-9544-77c59bf4b7bc" />
 
