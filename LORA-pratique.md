@@ -59,32 +59,15 @@ https://www.moussasoft.com/comment-module-sx1278-avec-arduino-et-esp8266/
 
 # Surveillance de ruches
 
+<img width="550" height="469" alt="image" src="https://github.com/user-attachments/assets/cc764bba-250a-499c-a365-12cbc3847cb1" />
+
+
 [433 MHz](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable#balise-lora-433)
 
-# Surveillance de clôture avec LORA
 
-Philippe Demerliac utilise LORA pour récolter les informations des clôtures  
+## LORA frugal 
 
-<img width="717" height="273" alt="image" src="https://github.com/user-attachments/assets/04e89d5e-bbfb-45da-9858-cc176c90fc5b" />
-
-page internet de la surveillance à distance
-
-<img width="630" height="431" alt="image" src="https://github.com/user-attachments/assets/4f17c51d-7213-40de-ab6f-8936663a6d8e" />
-
-capteur donnant le potentiel 
-
-<img width="613" height="480" alt="image" src="https://github.com/user-attachments/assets/4314b76f-0073-4c4e-a369-9494e74f4013" />
-
-montage dans le boitier
-
-<img width="650" height="480" alt="image" src="https://github.com/user-attachments/assets/8d5c22c4-d055-4962-9380-42134b87849b" />
-
-https://philippe-demerliac.pages-perso.free.fr/
-
-
-# LORA frugal 
-
-avec un micro controleur faible consommation, voici une communication de capteurs avec de multiples modules LORA
+avec un micro contrôleur faible consommation, voici une communication de capteurs avec de multiples modules LORA ; le PCB est le même que celui de [Meshcore](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore)
 
 <img width="601" height="416" alt="image" src="https://github.com/user-attachments/assets/6f5235e5-98cc-48ed-9544-77c59bf4b7bc" />
 
@@ -129,6 +112,28 @@ void loop() {
   LoRa.endPacket();
   delay(5000);
 }
+
+
+
+# Surveillance de clôture avec LORA
+
+Philippe Demerliac utilise LORA pour récolter les informations des clôtures  
+
+<img width="717" height="273" alt="image" src="https://github.com/user-attachments/assets/04e89d5e-bbfb-45da-9858-cc176c90fc5b" />
+
+page internet de la surveillance à distance
+
+<img width="630" height="431" alt="image" src="https://github.com/user-attachments/assets/4f17c51d-7213-40de-ab6f-8936663a6d8e" />
+
+capteur donnant le potentiel 
+
+<img width="613" height="480" alt="image" src="https://github.com/user-attachments/assets/4314b76f-0073-4c4e-a369-9494e74f4013" />
+
+montage dans le boîtier
+
+<img width="650" height="480" alt="image" src="https://github.com/user-attachments/assets/8d5c22c4-d055-4962-9380-42134b87849b" />
+
+https://philippe-demerliac.pages-perso.free.fr/
 
 
 
