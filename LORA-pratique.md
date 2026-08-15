@@ -67,7 +67,7 @@ https://www.moussasoft.com/comment-module-sx1278-avec-arduino-et-esp8266/
 
 ## LORA frugal 
 
-avec un micro contrôleur faible consommation, voici une communication de capteurs avec de multiples modules LORA ; le PCB est le même que celui de [Meshcore](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore)
+avec un micro contrôleur faible consommation, voici une communication de capteurs avec de multiples modules LORA ; le PCB est le même que celui de [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
 
 <img width="601" height="416" alt="image" src="https://github.com/user-attachments/assets/6f5235e5-98cc-48ed-9544-77c59bf4b7bc" />
 
