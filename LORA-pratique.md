@@ -2,17 +2,21 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
-# modes de transmmission
+
+# réseau de capteurs
+
+Une multitude de capteur pour un récepteur ? chaque capteur a une adresse, le récepteur utilise l'adresse "FF" qui collecte les données ; c'est simple avec LORA ; nous utilisons le mode "monitoring" en bas à droite
+
+##  modes de transmission
 
 <img width="599" height="339" alt="image" src="https://github.com/user-attachments/assets/2eac8982-cc21-4fc9-9475-58c9960742da" />
 
 https://mischianti.org/ebyte-lora-e32-micropython-a-deep-dive-into-transmission-types-4/
 
-# réseau de capteurs
-
-Une multitude de capteur pour un récepteur ? chaque capteur a une adresse, le récepteur utilise l'adresse "FF" qui collecte les données ; c'est simple avec LORA
 
 ## capteurs multiples 
+
+mode "monitoring" 
 
     MasterNode = 0xFF;     
     Node1 = 0xBB;
