@@ -89,7 +89,17 @@ https://adrelien.com/meshtastic-diy-how-to-build-your-own-meshtastic-node-nrf528
     Wait for the device to restart (this may take a minute or two)
 
 
-# fabrication PCB
+# Meshcore
+
+## logiciel Meshcore
+
+    https://meshcore.io/flasher
+
+<img width="646" height="455" alt="image" src="https://github.com/user-attachments/assets/d3aa1280-5ab3-42e0-92d1-8b096b9a819f" />
+
+https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/ProMicro_companion_radio_ble-v1.17.1-d929643.uf2
+
+## fabrication PCB
 
 sur le site adrelien
 
