@@ -20,9 +20,7 @@ n'hesitez pas à jouer avec les commandes "AT" ; avec LORA construisez une [bali
 
     AT+FACTORY
 
-
 <img width="461" height="256" alt="image" src="https://github.com/user-attachments/assets/0ec56abf-8f0e-4b7c-8b40-235041db9406" />
-
 
 Ouvrez une interface série à 9600 bauds comme celle d'arduino ; régler 9600 et "CR NL"
 
@@ -143,8 +141,6 @@ Les changements entre les versions du logiciel "AT" sont importants. Pour LR02 e
 
 Le LR02 chauffe moins donc les fabricants mettent souvent des MCU moins chers type STM8 ou N76E003. Résultat : firmware AT plus limité, parfois pas de AT+RSSI?.Si AT+RSSI? répond ERROR, 2 options :Flasher un firmware REYAX RYLR998 compatible. Il tourne sur LR02.Passer en SPI avec RNode_Firmware sur RP2040. Là tu bypass l’AT et t’as RSSI/SNR garantis.
 
-
-
 # modules LORA
 
 C'est la jungle. La version de logiciel "AT" change les noms des commandes même pour un même constructeur chinois. J'ai commence par les LLCC68 de EBYTE simples d'utilisation ; DX SMART a des modèles puissants (LR03) ou plus économiques (LR32) 
@@ -225,23 +221,6 @@ Facteurs qui influencent plus que la fréquence
 3. Hauteur : 10 m de haut = +10 dB vs 1 m
 4. Obstacles : Béton armé = -20 dB, forêt dense = -30 dB
 
-## version mixte 433/868
-
-    // Interface 1 : E220-433
-    #define E220_TX_PIN   17
-    #define E220_RX_PIN   18  
-    #define E220_M0_PIN   4
-    #define E220_M1_PIN   5
-    #define E220_AUX_PIN  6
-
-    // Interface 2 : LLCC68-868
-    #define LLCC68_SCK_PIN    12
-    #define LLCC68_MISO_PIN   13
-    #define LLCC68_MOSI_PIN   11
-    #define LLCC68_NSS_PIN    10
-    #define LLCC68_RST_PIN    14
-    #define LLCC68_BUSY_PIN   9
-    #define LLCC68_DIO1_PIN   8
 
 plus de fils ; les avantages sont considérables
 
