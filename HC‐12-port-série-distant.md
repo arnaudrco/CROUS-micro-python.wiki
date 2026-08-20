@@ -26,6 +26,31 @@ Dimensions
 
 <img width="408" height="256" alt="image" src="https://github.com/user-attachments/assets/d58bfb90-562c-432e-95a7-78cec1dbdb28" />
 
+# Essai mode AT
+
+    AT+RP
+
+<img width="825" height="315" alt="image" src="https://github.com/user-attachments/assets/700835ab-04a4-4d0e-a85e-21d43115529f" />
+
+avec un seul HC-12 : Le HC12 passe en mode AT à 9600 bps quand SET est à la masse.
+
+Si SET est à la masse avant d’alimenter en 5V, on genère un reset à la config de base 9600,F3,C001,100mW.
+
+-  Prendre "Les deux NL et CR"
+-  Entrer AT puis clic sur "Envoyer" (ou "Entrée" au clavier, c’est equivalent).
+
+La réponse du module commence toujours par "OK". Par exemple AT+RX imprime les 4 lignes de paramètres
+
+OK+B9600 //vitesse de la liaison série
+
+OK+RC007 //Canal 7
+
+OK+RP :+20dBm //Puissance ici 100mW
+
+OK+FU3 //Mode de transmission
+
+tuto https://loutrel.org/TutoHC12.html
+
 # lire un potentiomètre avec arduino
 
 <img width="369" height="460" alt="image" src="https://github.com/user-attachments/assets/62e76fbc-f0b9-44f3-bf13-092c94932106" />
