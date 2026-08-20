@@ -28,11 +28,16 @@ Dimensions
 
 # Essai mode AT
 
+Branchez sur un adaptateur UART avec un seul HC-12 : Le HC12 passe en mode AT à 9600 bps quand SET est à la masse.
+
+<img width="915" height="686" alt="image" src="https://github.com/user-attachments/assets/31ac9685-328f-45ec-9d4d-9b2fe13a39c8" />
+
+
     AT+RP
 
 <img width="825" height="315" alt="image" src="https://github.com/user-attachments/assets/700835ab-04a4-4d0e-a85e-21d43115529f" />
 
-avec un seul HC-12 : Le HC12 passe en mode AT à 9600 bps quand SET est à la masse.
+
 
 Si SET est à la masse avant d’alimenter en 5V, on genère un reset à la config de base 9600,F3,C001,100mW.
 
