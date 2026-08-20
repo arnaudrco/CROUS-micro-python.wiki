@@ -68,8 +68,6 @@ https://www.moussasoft.com/comment-module-sx1278-avec-arduino-et-esp8266/
 
 # Surveillance de ruches
 
-<img width="550" height="469" alt="image" src="https://github.com/user-attachments/assets/cc764bba-250a-499c-a365-12cbc3847cb1" />
- 
 Laurent, un bénévole d'Orsay a lancé un projet éducatif pour les élèves de MONDETOUR en 433 MHz autour de ruches : nous avons déjà un jeu de 3 ou 4 répondeurs 
 
 <img width="331" height="265" alt="image" src="https://github.com/user-attachments/assets/5d2ef612-390c-46b8-8dff-585df4e1ccd2" />
