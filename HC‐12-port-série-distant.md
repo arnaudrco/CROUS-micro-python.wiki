@@ -26,6 +26,11 @@ Dimensions
 
 <img width="408" height="256" alt="image" src="https://github.com/user-attachments/assets/d58bfb90-562c-432e-95a7-78cec1dbdb28" />
 
+# lire un potentiomètre avec arduino
+
+<img width="369" height="460" alt="image" src="https://github.com/user-attachments/assets/62e76fbc-f0b9-44f3-bf13-092c94932106" />
+
+source https://www.moussasoft.com/utilisation-de-module-hc-12-si4463-avec-arduino/
 
 # Affichage [linky](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp) avec hc-12
 
