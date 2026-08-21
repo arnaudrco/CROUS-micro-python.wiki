@@ -32,6 +32,7 @@ Branchez sur un adaptateur UART avec un seul HC-12 : Le HC12 passe en mode AT à
 
 <img width="915" height="686" alt="image" src="https://github.com/user-attachments/assets/31ac9685-328f-45ec-9d4d-9b2fe13a39c8" />
 
+je tape "AT" pour recevoir "OK, "AT+RP"
 
     AT+RP
 
