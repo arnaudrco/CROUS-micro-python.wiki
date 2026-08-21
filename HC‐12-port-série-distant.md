@@ -54,6 +54,12 @@ tuto https://loutrel.org/TutoHC12.html
 
 #  Balise avec un arduino
 
+2 modules HC 12 : lorsque arduino envoie des messages ( led bleue ) le 2° HC 12 les recoie ( led orange )
+
+https://github.com/user-attachments/assets/a19b1ffb-7ca0-477c-8f29-e74b8b9d7d49
+
+
+
 HC est branché sur pin 10 et 11 ( jaune et vert )
 
 <img width="238" height="301" alt="image" src="https://github.com/user-attachments/assets/d5caed83-faca-43e5-a6ea-fd45dc76e1cb" />
