@@ -1,6 +1,18 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-Comment transmettre avec LORA les données TIC de Linky ?
+Comment transmettre avec LORA les données TIC de Linky ? Il existe des solutions domotiques ; nous avons essayé de le faire
+
+<img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/c2ba4a44-c17f-45bb-be72-067879eadee6" />
+
+# couplage avec LINKY
+
+<img width="803" height="438" alt="image" src="https://github.com/user-attachments/assets/ae7f622b-188d-4fb9-88f0-afaa4d7f3f78" />
+
+Denky D4
+
+<img width="362" height="551" alt="image" src="https://github.com/user-attachments/assets/eea9a690-fcc4-4ea2-983e-0cccb9ab1711" />
+
+https://hallard.me/pitinfov12/
 
 # Emetteur
 
