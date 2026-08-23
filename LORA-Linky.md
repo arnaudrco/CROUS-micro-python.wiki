@@ -4,11 +4,11 @@ Comment transmettre avec LORA les données TIC de Linky ? Il existe des solutio
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/c2ba4a44-c17f-45bb-be72-067879eadee6" />
 
-# couplage avec LINKY
+# couplage esp32 avec LINKY
 
-<img width="803" height="438" alt="image" src="https://github.com/user-attachments/assets/ae7f622b-188d-4fb9-88f0-afaa4d7f3f78" />
+https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp
 
-Denky D4
+Il existe maintenant des modules tout pret comme le Denky D4
 
 <img width="362" height="551" alt="image" src="https://github.com/user-attachments/assets/eea9a690-fcc4-4ea2-983e-0cccb9ab1711" />
 
