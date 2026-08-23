@@ -2,6 +2,11 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+869.618 MHz • BW = 62.5 kHz • SF = 8 • CR = 8 • Région fr
+
+<img width="715" height="600" alt="image" src="https://github.com/user-attachments/assets/bae13444-5ef9-4371-9c2b-6028f8a4ac48" />
+
+
 installation du logiciel 
 
     https://meshcore.co.uk/configurator/
