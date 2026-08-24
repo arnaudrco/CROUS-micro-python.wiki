@@ -14,7 +14,7 @@ Il existe maintenant des modules tout pret comme le Denky D4
 
 https://hallard.me/pitinfov12/
 
-# Emetteur
+# Emetteur LORA
 
 #include <LoRa.h>
 
@@ -109,7 +109,7 @@ void loop() {
   }
 }
 
-# Récepteur
+# Récepteur LORA
 
 #include <LoRa.h>
 
