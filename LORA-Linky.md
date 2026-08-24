@@ -1,8 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/)
 
-Comment transmettre avec LORA les données TIC de Linky ? Il existe des solutions domotiques Zeegbee ; à nous de jouer !
+Comment transmettre avec LORA les données TIC de Linky ? Il existe des solutions domotiques Zeegbee ou zlinky ; à nous de jouer !
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/c2ba4a44-c17f-45bb-be72-067879eadee6" />
+
+version LORA 2.4 GHz
+
+<img width="651" height="367" alt="image" src="https://github.com/user-attachments/assets/da1b4d3d-d1f7-445f-a69e-29bebe00ab2d" />
+
+https://faire-ca-soi-meme.fr/domotique/2026/05/19/zlinky-lora-24ghz-telereleve-linky-longue-distance/
 
 # couplage esp32 avec LINKY
 
