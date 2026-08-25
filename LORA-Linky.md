@@ -15,16 +15,6 @@ le montage
 
 https://faire-ca-soi-meme.fr/domotique/2026/05/19/zlinky-lora-24ghz-telereleve-linky-longue-distance/
 
-# couplage esp32 avec LINKY
-
-https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp
-
-Il existe maintenant des modules tout pret comme le Denky D4
-
-<img width="362" height="551" alt="image" src="https://github.com/user-attachments/assets/eea9a690-fcc4-4ea2-983e-0cccb9ab1711" />
-
-https://hallard.me/pitinfov12/
-
 # Emetteur LORA
 
 Non testé ; code généré par IA
@@ -200,6 +190,15 @@ void parseTIC(String line) {
   }
 }
 
+# sans LORA 
+
+couplage [esp32](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp) avec LINKY
+
+Il existe maintenant des modules tout prêts comme le Denky D4
+
+<img width="362" height="551" alt="image" src="https://github.com/user-attachments/assets/eea9a690-fcc4-4ea2-983e-0cccb9ab1711" />
+
+ref https://hallard.me/pitinfov12/
 
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
