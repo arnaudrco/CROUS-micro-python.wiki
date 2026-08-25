@@ -4,9 +4,14 @@ Comment transmettre avec LORA les données TIC de Linky ? Il existe des solutio
 
 <img width="300" height="150" alt="image" src="https://github.com/user-attachments/assets/c2ba4a44-c17f-45bb-be72-067879eadee6" />
 
-version LORA 2.4 GHz
+# LORA 2.4 GHz
 
 <img width="651" height="367" alt="image" src="https://github.com/user-attachments/assets/da1b4d3d-d1f7-445f-a69e-29bebe00ab2d" />
+
+le montage
+
+<img width="747" height="493" alt="image" src="https://github.com/user-attachments/assets/923adaff-041e-46b9-af76-4bffb76b34a3" />
+
 
 https://faire-ca-soi-meme.fr/domotique/2026/05/19/zlinky-lora-24ghz-telereleve-linky-longue-distance/
 
