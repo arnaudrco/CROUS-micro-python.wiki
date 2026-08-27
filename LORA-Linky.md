@@ -192,9 +192,6 @@ void parseTIC(String line) {
 
 # sans LORA 
 
-il est préférable d'isoler le signal TIC ; j'utilise un opto coupleur avec une LED
-
-<img width="1144" height="765" alt="image" src="https://github.com/user-attachments/assets/382cb1e9-ef24-4a93-8266-247beeb54c4d" />
 
 
 couplage [esp32](https://github.com/arnaudrco/exemples/wiki/Relever-sa-comsommation-LINKY-avec-un-simple-esp) avec LINKY
