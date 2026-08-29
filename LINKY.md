@@ -29,6 +29,16 @@ Nous avons maintenant l'information de notre consommation. Nous pouvons aller pl
 
 il est préférable d'isoler le signal TIC ; j'utilise un opto coupleur avec une LED
 
+## signal 
+
+<img width="513" height="1024" alt="image" src="https://github.com/user-attachments/assets/3043a53a-e9f0-4d5b-9bce-8560843b04dd" />
+
+lecture du signal 50 KHz
+
+<img width="734" height="328" alt="image" src="https://github.com/user-attachments/assets/a4c0d392-37aa-4b2e-b521-c6234cad511b" />
+
+
+
 ## avec oscilloscope
 
 l'oscilloscope donne des suites de "0" et "1"
