@@ -108,6 +108,43 @@ Download the latest Gerber files (v4) from the [FakeTec PCB repository](https://
 Upload the Gerber ZIP file to JLCPCB
 Keep all the default PCB settings (you can change the PCB color if desired)
 
+# Comprendre 
+
+pas facile à utiliser ; les forum sont compliqués ; j'ai écrit un test pour faire clignoter une simple LED :
+
+* pin 1 0.24
+* pin 2 0.10
+* pin 3 1.15 
+#include <Arduino.h>
+#include <Adafruit_TinyUSB.h> // for Serial
+
+int ledPin = 3;    // LED connected to digital pin 1.15
+
+void setup() {
+  // nothing happens in setup
+    Serial.begin(115200);   // Communication série avec l'ordinateur
+}
+
+void loop() {
+            Serial.println(ledPin);
+  // fade in from min to max in increments of 5 points:
+  for (int fadeValue = 0 ; fadeValue <= 255; fadeValue += 5) {
+    // sets the value (range from 0 to 255):
+    analogWrite(ledPin, fadeValue);
+    // wait for 30 milliseconds to see the dimming effect
+    delay(30);
+  }
+
+  // fade out from max to min in increments of 5 points:
+  for (int fadeValue = 255 ; fadeValue >= 0; fadeValue -= 5) {
+    // sets the value (range from 0 to 255):
+
+    analogWrite(ledPin, fadeValue);
+    // wait for 30 milliseconds to see the dimming effect
+    delay(30);
+  }
+}
+
 
 # références
 
