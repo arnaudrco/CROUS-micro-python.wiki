@@ -29,7 +29,21 @@ Nous avons maintenant l'information de notre consommation. Nous pouvons aller pl
 
 il est préférable d'isoler le signal TIC ; j'utilise un opto coupleur avec une LED
 
+## avec oscilloscope
+
+l'oscilloscope donne des suites de "0" et "1"
+
+<img width="502" height="468" alt="image" src="https://github.com/user-attachments/assets/4bb17fd1-124c-4257-bf72-f49493634f3b" />
+
+a la fin d'une trame, le signal est continu 
+
+<img width="293" height="137" alt="image" src="https://github.com/user-attachments/assets/23eb4509-634f-4c98-8250-c4fc3c962863" />
+
+voici le signal complet
+
 <img width="1144" height="765" alt="image" src="https://github.com/user-attachments/assets/382cb1e9-ef24-4a93-8266-247beeb54c4d" />
+
+
 
 # Liens
 
