@@ -108,13 +108,14 @@ Download the latest Gerber files (v4) from the [FakeTec PCB repository](https://
 Upload the Gerber ZIP file to JLCPCB
 Keep all the default PCB settings (you can change the PCB color if desired)
 
-# Comprendre 
+# Tester NRF52840 
 
-pas facile à utiliser ; les forum sont compliqués ; j'ai écrit un test pour faire clignoter une simple LED :
+pas facile à utiliser ; les forums sont compliqués ; j'ai écrit un test pour faire clignoter une simple LED :
 
 * pin 1 0.24
 * pin 2 0.10
 * pin 3 1.15 
+
 #include <Arduino.h>
 #include <Adafruit_TinyUSB.h> // for Serial
 
