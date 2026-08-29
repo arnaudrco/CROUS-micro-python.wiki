@@ -100,6 +100,8 @@ https://datacapturecontrol.com/articles/data-communication/wireless/rf/hc12/hc12
 
 https://statics3.seeedstudio.com/assets/file/bazaar/product/HC-12_english_datasheets.pdf
 
+* [LINKY](https://github.com/arnaudrco/CROUS-micro-python/wiki/LINKY)
+
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
 * [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
