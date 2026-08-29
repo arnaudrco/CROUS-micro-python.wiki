@@ -2,6 +2,8 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+<img width="767" height="729" alt="supermini_nicenano" src="https://github.com/user-attachments/assets/48d823ef-9c82-4dfe-bd0e-aa4df41eb4e6" />
+
 Pour avoir un montage frugal, NRF52840 est idéal.
 
 <img width="388" height="470" alt="image" src="https://github.com/user-attachments/assets/cbd267ea-8cdf-408e-8ae5-cfb69f60136c" />
