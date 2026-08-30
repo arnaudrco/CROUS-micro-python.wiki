@@ -110,7 +110,9 @@ Keep all the default PCB settings (you can change the PCB color if desired)
 
 # Tester NRF52840 
 
-pas facile à utiliser ; les forums sont compliqués ; j'ai écrit un test pour faire clignoter une simple LED :
+<img width="484" height="410" alt="image" src="https://github.com/user-attachments/assets/1cceb750-d7da-4af1-a1bf-55912345f029" />
+
+pas facile à utiliser ; beaucoup d'essais infructueux notés dans les forums ; j'ai écrit un test pour faire clignoter une simple LED :
 
 * pin 1 0.24
 * pin 2 0.10
