@@ -2,6 +2,11 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+# balise connectée pour pression, humidité et température
+
+[READ-ME](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
+
+<img width="255" height="78" alt="image" src="https://github.com/user-attachments/assets/e92a2d3a-a515-480d-827e-804d12327c24" />
 
 # réseau de capteurs
 
