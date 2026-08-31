@@ -8,6 +8,10 @@ Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arna
 
 <img width="255" height="78" alt="image" src="https://github.com/user-attachments/assets/e92a2d3a-a515-480d-827e-804d12327c24" />
 
+l'ancienne version avec ecran nokia 5110 et la nouvelle LORA
+
+<img width="394" height="428" alt="image" src="https://github.com/user-attachments/assets/51cf2f68-a006-44a9-9a29-6ab38f3f46eb" />
+
 # réseau de capteurs
 
 Une multitude de capteur pour un récepteur ? chaque capteur a une adresse, le récepteur utilise l'adresse "FF" qui collecte les données ; c'est simple avec LORA ; nous utilisons le mode "monitoring" en bas à droite
