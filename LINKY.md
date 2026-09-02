@@ -5,6 +5,11 @@ Commencer une installation complète de [Domotique](https://github.com/arnaudrco
 
 # Capteur LINKY
 
+Qui veut lire sa consommation sans application à télécharger ? Optocoupleur avec une LED qui s'allume avec le signal 
+
+<img width="384" height="422" alt="image" src="https://github.com/user-attachments/assets/8083a576-c307-469b-be2d-d078816d18fe" />
+
+
 Nous avons 2 fils L1 et L2 disponibles sur le bornier LINKY
 
 ![bornier](https://github.com/arnaudrco/exemples/blob/main/connaitre-sa-consommation/bornier.png)
