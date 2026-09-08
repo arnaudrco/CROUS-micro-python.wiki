@@ -2,6 +2,8 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+
+
 Partage de messages via Bluetooth sans internet : comment créer un reseau sans carte SIM ni internet ? Bitchat a permis aux manifestants indiens de contourner la coupure internet du 20 juillet en relayant les messages par Bluetooth
 
 <img width="804" height="462" alt="image" src="https://github.com/user-attachments/assets/bbec6cdb-8d4c-4f67-833f-0d15181fe012" />
@@ -81,6 +83,13 @@ Le TUI est buggé	Lance la version CLI : `python bitchat.py`
 ---
 
 Il faut que les 2 aient bitchat lancé et le BT activé pour se voir.
+
+# Outils 
+
+dans les applications nrf52840, j'utilise nrf connect qui trace le signal
+
+<img width="288" height="315" alt="image" src="https://github.com/user-attachments/assets/6a27a5e9-c080-48e3-abd0-a6cd27525d7f" />
+
 
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA)
