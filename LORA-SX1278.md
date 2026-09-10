@@ -4,6 +4,15 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Tester le composant SX1278
 
+il existe une version économique
+
+<img width="619" height="624" alt="image" src="https://github.com/user-attachments/assets/6ddd0c64-e64f-4de8-94e1-d06ce5260be9" />
+
+test avec 2 modules de fabricants différents
+
+<img width="392" height="443" alt="image" src="https://github.com/user-attachments/assets/9e0b9807-73dd-4634-9d8d-7a6d2e3406e3" />
+
+
 Certains composants sont défectueux ou ils ont des plages de fonctionnement différentes. SX1262 est très courant pour construire des répondeurs LORA. Un banc de test est bien utile !
 
 <img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/4da99b34-1804-41cd-890f-12f02f44bf4d" />
