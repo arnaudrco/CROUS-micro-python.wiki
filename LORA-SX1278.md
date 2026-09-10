@@ -16,3 +16,20 @@ test avec 2 modules de fabricants différents
 Certains composants sont défectueux ou ils ont des plages de fonctionnement différentes. SX1262 est très courant pour construire des répondeurs LORA. Un banc de test est bien utile !
 
 <img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/4da99b34-1804-41cd-890f-12f02f44bf4d" />
+
+
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
+
+# liens
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [LORA avec programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [LORA faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
+
+Comprendre les composants
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
