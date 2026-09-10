@@ -4,7 +4,11 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Tester le composant SX1278
 
-il existe une version économique
+RA02 est une carte commerciale AI Thinker
+
+<img width="301" height="290" alt="image" src="https://github.com/user-attachments/assets/afd96343-7941-474e-92c1-071702384c8b" />
+
+il existe une version économique plus simple
 
 <img width="619" height="624" alt="image" src="https://github.com/user-attachments/assets/6ddd0c64-e64f-4de8-94e1-d06ce5260be9" />
 
