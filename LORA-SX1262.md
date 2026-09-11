@@ -4,9 +4,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Tester le composant SX1262
 
-Différentes versions
+Il est sous différentes versions
 
-<img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/0c5ae641-4ae8-4132-8ec0-201881bac24b" />
+<img width="302" height="302" alt="image" src="https://github.com/user-attachments/assets/9ec5154b-abdf-4ff2-8af1-692fd5fdde91" />
 
 modèle ra62
 
