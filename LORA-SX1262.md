@@ -4,15 +4,15 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Tester le composant SX1262
 
-Il est sous différentes versions
+Il est sous différentes versions sans ou avec protection métallique
 
 <img width="302" height="302" alt="image" src="https://github.com/user-attachments/assets/9ec5154b-abdf-4ff2-8af1-692fd5fdde91" />
 
-modèle ra62
+modèle ra62, puissance d'émission RX 22
 
 <img width="293" height="301" alt="image" src="https://github.com/user-attachments/assets/64753e70-4a5f-4258-9c3f-c427118c52c3" />
 
-modèle xiao
+modèle xiao : le processeur s'empile sur le dessus 
 
 <img width="252" height="219" alt="image" src="https://github.com/user-attachments/assets/4420ab26-c95f-4872-96e8-0193d1429d49" />
 
