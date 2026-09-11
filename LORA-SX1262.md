@@ -12,6 +12,10 @@ modèle ra62
 
 <img width="293" height="301" alt="image" src="https://github.com/user-attachments/assets/64753e70-4a5f-4258-9c3f-c427118c52c3" />
 
+modèle xiao
+
+<img width="252" height="219" alt="image" src="https://github.com/user-attachments/assets/4420ab26-c95f-4872-96e8-0193d1429d49" />
+
 Certains composants sont défectueux ou ils ont des plages de fonctionnement différentes. SX1262 est très courant pour construire des répondeurs LORA. Un banc de test est bien utile !
 
 <img width="476" height="394" alt="image" src="https://github.com/user-attachments/assets/9f05fd3d-b34d-4749-b1fa-491f8090cf9c" />
