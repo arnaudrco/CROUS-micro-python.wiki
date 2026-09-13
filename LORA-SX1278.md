@@ -21,6 +21,7 @@ Certains composants sont défectueux ou ils ont des plages de fonctionnement dif
 
 <img width="447" height="447" alt="image" src="https://github.com/user-attachments/assets/4da99b34-1804-41cd-890f-12f02f44bf4d" />
 
+Source PXL1276-D01 module sans fil est la dernière puce sans fil de technologie de modulation LoRaTM de SEMTECH, le module en plus de la technologie traditionnelle de modulation GFSK, mais utilise également la technologie de spectre étalé LoRa (à distance), avec communication à spectre étalé ultra-longue distance, anti-interférence élevée et minimise la consommation de courant. L'utilisation du mode LoRaTM permet d'atteindre une sensibilité élevée de 148dbm, et avec une puissance de sortie intégrée de + 20 dBm
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
