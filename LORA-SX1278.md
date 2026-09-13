@@ -23,6 +23,13 @@ Certains composants sont défectueux ou ils ont des plages de fonctionnement dif
 
 Source PXL1276-D01 module sans fil est la dernière puce sans fil de technologie de modulation LoRaTM de SEMTECH, le module en plus de la technologie traditionnelle de modulation GFSK, mais utilise également la technologie de spectre étalé LoRa (à distance), avec communication à spectre étalé ultra-longue distance, anti-interférence élevée et minimise la consommation de courant. L'utilisation du mode LoRaTM permet d'atteindre une sensibilité élevée de 148dbm, et avec une puissance de sortie intégrée de + 20 dBm
 
+# avec PCB 
+
+En projet : créer un pcb pour LORA pour mettre ensemble esp , puce 433 et un port I2C pour ajouter un écran et des capteurs
+
+<img width="250" height="183" alt="image" src="https://github.com/user-attachments/assets/c49f16b7-8032-4132-b648-61ebbeb378ad" />
+
+
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
 # liens
@@ -31,8 +38,10 @@ Source PXL1276-D01 module sans fil est la dernière puce sans fil de technologie
 * [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
 * [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
 * [LORA faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
+* [applications](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-pratique)
 
 Comprendre les composants
+
 * [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
 * [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
 * [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
