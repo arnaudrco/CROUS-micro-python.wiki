@@ -12,6 +12,8 @@ Les puces nues sont difficiles à souder ; montage avec fils
 
 <img width="242" height="328" alt="image" src="https://github.com/user-attachments/assets/bfd5c4b0-0efd-46c2-939a-08ef83a9a41a" />
 
+## données constructeur
+
 Le module émetteur-récepteur radio sous-GHz LLCC68 est idéal.
 pour les applications sans fil longue portée.Il est conçu pour une batterie longue durée
 
