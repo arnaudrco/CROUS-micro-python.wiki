@@ -4,6 +4,10 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # puce
 
+brochage 
+
+<img width="181" height="183" alt="image" src="https://github.com/user-attachments/assets/ac14ab24-c14e-4770-931b-975e97405e27" />
+
 Les puces nues sont difficiles à souder ; montage avec fils
 
 <img width="242" height="328" alt="image" src="https://github.com/user-attachments/assets/bfd5c4b0-0efd-46c2-939a-08ef83a9a41a" />
