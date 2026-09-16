@@ -12,6 +12,20 @@ Les puces nues sont difficiles à souder ; montage avec fils
 
 <img width="242" height="328" alt="image" src="https://github.com/user-attachments/assets/bfd5c4b0-0efd-46c2-939a-08ef83a9a41a" />
 
+Le module émetteur-récepteur radio sous-GHz LLCC68 est idéal.
+pour les applications sans fil longue portée.Il est conçu pour une batterie longue durée
+
+durée de vie avec seulement 4,2 mA de consommation de courant de réception active.
+
+Le module LLCC68 peut transmettre jusqu'à +22 dBm avec
+amplificateurs de puissance intégrés très efficaces.
+
+Le module LLCC68 prend en charge LoRa® modulation pour
+Cas d'utilisation LPWAN et modulation (G)FSK pour les cas d'utilisation existants.Il
+est hautement configurable pour répondre à différentes applications
+
+La couverture de 150 MHz à 960 MHz permet la prise en charge.
+de toutes les principales bandes ISM sous-GHz à travers le monde.
 
 # commandes AT pour LLCC68
 
