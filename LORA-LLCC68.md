@@ -2,6 +2,13 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# puce
+
+Les puces nues sont difficiles à souder ; montage avec fils
+
+<img width="242" height="328" alt="image" src="https://github.com/user-attachments/assets/bfd5c4b0-0efd-46c2-939a-08ef83a9a41a" />
+
+
 # commandes AT pour LLCC68
 
 Banc de test pour puce ; j'utilise la documentation [EBYTE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/E22-900T22D_UserManual_EN_v1.3.pdf)
