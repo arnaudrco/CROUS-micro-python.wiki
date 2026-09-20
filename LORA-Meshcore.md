@@ -2,6 +2,11 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# boîtier 3D
+
+<img width="245" height="319" alt="image" src="https://github.com/user-attachments/assets/de9c3ad1-6692-45ae-ac57-030e81e840a7" />
+
+[STL](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/faketec-case-model_files.zip)
 
 voici notre module à moins de 10 euros ; la consommation est extrêmement réduite avec le [nrf52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840) ; les 2 puces sont standards 
 
