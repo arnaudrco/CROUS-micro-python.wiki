@@ -12,7 +12,7 @@ Les puces nues sont difficiles à souder ; montage avec fils
 
 <img width="242" height="328" alt="image" src="https://github.com/user-attachments/assets/bfd5c4b0-0efd-46c2-939a-08ef83a9a41a" />
 
-## données constructeur
+## données du constructeur
 
 Le module émetteur-récepteur radio sous-GHz LLCC68 est idéal.
 pour les applications sans fil longue portée.Il est conçu pour une batterie longue durée
@@ -31,7 +31,13 @@ de toutes les principales bandes ISM sous-GHz à travers le monde.
 
 # commandes AT pour LLCC68
 
-Banc de test pour puce ; j'utilise la documentation [EBYTE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/E22-900T22D_UserManual_EN_v1.3.pdf)
+## Commandes Hayes
+
+la puce est souvent intégré avec un contrôleur : la puce s'utilise par des commandes Hayes "AT"
+
+## Banc de test pour puce
+
+ j'utilise la documentation [EBYTE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/E22-900T22D_UserManual_EN_v1.3.pdf)
 
 <img width="378" height="613" alt="image" src="https://github.com/user-attachments/assets/b52c156f-f7bb-410d-b798-01a5285d5565" />
 
