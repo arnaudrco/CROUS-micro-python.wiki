@@ -6,14 +6,14 @@ St Thomas ne croit que ce qu'il voit. Comprendre les composants est beuacoup plu
 
 <img width="392" height="451" alt="image" src="https://github.com/user-attachments/assets/43a3d76d-6412-43d5-ac51-d050d860ee09" />
 
+__TOC__
+
+Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je recommande de lire les cours [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS] ; j’ai remis quelques explications sommaires : comment trouver l’emplacement d’une LED ? Voici des photos et des exemples
 
 Pour les utilisateurs de Linux, souvent le module esp est inaccessible : utiliser usermod ou chmod comme pour une installation arduino ; pour le module [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico]: il rentre en mode clé USB ( OTG ) très facilement
 
     sudo usermod -a -G dialout ${USER}
 
-__TOC__
-
-Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je recommande de lire les cours [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS] ; j’ai remis quelques explications sommaires : comment trouver l’emplacement d’une LED ? Voici des photos et des exemples
 
 <div class="figure">
 
