@@ -270,10 +270,8 @@ cours d'Electricité de Pascal pour l' association "Auxilia"
 <img width="708" height="546" alt="image" src="https://github.com/user-attachments/assets/9f63057f-809b-47b5-8a52-245f8f890831" />
 
 
-Pages connexes :
+Pages connexes : 
 
-# [[#projets|Ateliers du CROUS]]
-# [https://github.com/arnaudrco/CROUS-micro-python/wiki/Tableau-de-correspondance-GPIO-DATA Tableau de correspondance GPIO DATA]
 # [https://github.com/anumby-source/raspberry-pico/wiki Raspberry pico]
 # [https://github.com/anumby-source/developpement-voiture/wiki/d%C3%A9veloppement-IA-en-python développement IA en python]
 # [https://github.com/anumby-source/developpements_raspberry Développements de code anumby]
