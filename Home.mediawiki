@@ -10,11 +10,6 @@ __TOC__
 
 Pas toujours facile de trouver la bonne documentation sur les contrôleurs. Je recommande de lire les cours [https://github.com/arnaudrco/CROUS-micro-python/wiki CROUS] ; j’ai remis quelques explications sommaires : comment trouver l’emplacement d’une LED ? Voici des photos et des exemples
 
-Pour les utilisateurs de Linux, souvent le module esp est inaccessible : utiliser usermod ou chmod comme pour une installation arduino ; pour le module [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico]: il rentre en mode clé USB ( OTG ) très facilement
-
-    sudo usermod -a -G dialout ${USER}
-
-
 <div class="figure">
 
 <img width="1665" height="300" alt="image" src="https://github.com/user-attachments/assets/006079cb-bc69-46fe-bb14-f3ffbedb2c33" />
@@ -23,6 +18,10 @@ Pour les utilisateurs de Linux, souvent le module esp est inaccessible : utilise
 
 <span id="documentation-constructeur esp32sxx"></span>
 == documentation constructeur esp32 ==
+
+Pour les utilisateurs de Linux, souvent le module esp est inaccessible : utiliser usermod ou chmod comme pour une installation arduino ; pour le module [https://github.com/anumby-source/raspberry-pico/wiki raspberry pico]: il rentre en mode clé USB ( OTG ) très facilement
+
+    sudo usermod -a -G dialout ${USER}
 
 [https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python_Tutorial.pdf tuto] [https://github.com/arnaudrco/CROUS-micro-python/tree/main/esp32S3/Python_Codes Exemples Python] pour esp32sxx
 
