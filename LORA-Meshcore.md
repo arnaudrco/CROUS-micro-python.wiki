@@ -2,6 +2,16 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+enregistrement du logiciel pour Jean Pierre
+
+    https://meshcore.co.uk/flasher.html
+
+<img width="1225" height="660" alt="image" src="https://github.com/user-attachments/assets/886d3c19-cdec-412a-b63a-5438dcf30031" />
+
+le Heltec v2 est reconnu ; en appuyant sur le bouton "user" en haut à gauche, les menus défilent 
+
+<img width="856" height="683" alt="image" src="https://github.com/user-attachments/assets/14a337a1-4996-49a4-89f6-a8c9b5c48e5c" />
+
 merci Pascal pour la préparation de l'impression 3D ! 
 
 <img width="835" height="671" alt="image" src="https://github.com/user-attachments/assets/fc2d4424-b0c0-4c5b-b154-49a6d9f90920" />
