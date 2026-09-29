@@ -2,6 +2,12 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+# puit canadien
+
+<img width="677" height="421" alt="image" src="https://github.com/user-attachments/assets/9b141cfe-a4cb-46e0-abad-5270c71c4a4a" />
+
+Source https://www.reno-info-maison.com/puits-canadien-interet-et-prix-_r_32_a_713.html
+
 # balise connectée pour pression, humidité et température
 
 [READ-ME](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
