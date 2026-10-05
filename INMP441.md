@@ -82,4 +82,9 @@ Pas facile d'utiliser la numérotation ; traduction en plaçant les définitions
 
 https://github.com/FastLED/FastLED/issues/2422
 
+# Liens
+
+* [ampli-microphone](https://github.com/anumby-source/jouets/wiki/Pr%C3%A9ampli-microphone)
+* [baregraph](https://github.com/arnaudrco/festisol/wiki#sonom%C3%A8tre-%C3%A0-baregraph)
+
 
