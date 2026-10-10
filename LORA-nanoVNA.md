@@ -2,13 +2,13 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="647" height="540" alt="image" src="https://github.com/user-attachments/assets/a6049ca2-0fd8-4490-bf8a-b11f2ba2fda4" />
 
-NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données au format Touchstone (.s1p/.s2p). Il propose notamment des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
+NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données, des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
 
 # Test antenne
 
 avec une antenne 433 MHz
 
-<img width="476" height="402" alt="image" src="https://github.com/user-attachments/assets/a0eaa712-0679-4eeb-a05e-0db29d712719" />
+<img width="489" height="401" alt="image" src="https://github.com/user-attachments/assets/7d1eb462-6fc8-4a27-936a-f713a169036a" />
 
 avec un simple fil
 
