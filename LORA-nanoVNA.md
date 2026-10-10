@@ -1,14 +1,13 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-<img width="647" height="540" alt="image" src="https://github.com/user-attachments/assets/a6049ca2-0fd8-4490-bf8a-b11f2ba2fda4" />
+<img width="788" height="595" alt="image" src="https://github.com/user-attachments/assets/846c8c8a-fd73-42a8-a8d2-0f7d24762096" />
+
+Très bizarre cet appareil sans documentation  ; j'ai connecté une antenne adaptée 433 sur CH0 et je lis en jaune la réponse sur un diagramme de Smith.
+
 
 NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données, des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
 
 # Test antenne
-
-avec une antenne 433 MHz
-
-<img width="489" height="401" alt="image" src="https://github.com/user-attachments/assets/7d1eb462-6fc8-4a27-936a-f713a169036a" />
 
 avec un simple fil
 
@@ -57,7 +56,9 @@ Cliquez pour connecter
 
 ## calibration
 
-Pas facile avec le manuel ; j'tulise l'assistant de calibration avec les bouchons "LOAD" ( résistance 30 ohms ) "OPEN" et "SHORT" ( court circuit )
+<img width="647" height="540" alt="image" src="https://github.com/user-attachments/assets/a6049ca2-0fd8-4490-bf8a-b11f2ba2fda4" />
+
+Pas facile avec le manuel ; j'utilise l'assistant de calibration avec les bouchons "LOAD" ( résistance 30 ohms ) "OPEN" et "SHORT" ( court circuit )
 
 <img width="285" height="277" alt="image" src="https://github.com/user-attachments/assets/028c408a-0715-4f47-a8ce-9948f66be187" />
 
