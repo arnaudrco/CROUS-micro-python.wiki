@@ -1,6 +1,10 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-# Antenne
+<img width="647" height="540" alt="image" src="https://github.com/user-attachments/assets/a6049ca2-0fd8-4490-bf8a-b11f2ba2fda4" />
+
+NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données au format Touchstone (.s1p/.s2p). Il propose notamment des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
+
+# Test antenne
 
 avec une antenne 433 MHz
 
@@ -20,8 +24,6 @@ Le TOS (taux d'onde stationnaire) mesure l’adaptation de l’antenne à votre 
 source http://nwatl.free.fr/Content/radio/tos.htm
 
 ## analyse vectorielle NanoVNA
-
-<img width="647" height="540" alt="image" src="https://github.com/user-attachments/assets/a6049ca2-0fd8-4490-bf8a-b11f2ba2fda4" />
 
 Nano a 2 ports noté CH0 (port 1) et CH1
 
@@ -48,7 +50,6 @@ pour installer Qt
     sudo apt update
     sudo apt install libxcb-cursor0
 
-NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données au format Touchstone (.s1p/.s2p). Il propose notamment des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
 
 Cliquez pour connecter
 
