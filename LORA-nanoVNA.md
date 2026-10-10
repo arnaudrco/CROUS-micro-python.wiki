@@ -61,6 +61,13 @@ Pas facile avec le manuel ; j'utilise l'assistant de calibration avec les boucho
 
 <img width="285" height="277" alt="image" src="https://github.com/user-attachments/assets/028c408a-0715-4f47-a8ce-9948f66be187" />
 
+## Screen Shot
+
+Pas facile à trouver ; "manage device" fait apparaître le menu 
+
+<img width="457" height="397" alt="image" src="https://github.com/user-attachments/assets/f6fc4ac9-6c3a-4271-a8f5-bcca04f83e04" />
+
+
 https://nanovna.com/?page_id=2
 
 # Liens 
