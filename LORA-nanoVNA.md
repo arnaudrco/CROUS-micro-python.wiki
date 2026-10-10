@@ -2,10 +2,9 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="788" height="595" alt="image" src="https://github.com/user-attachments/assets/846c8c8a-fd73-42a8-a8d2-0f7d24762096" />
 
-Très bizarre cet appareil sans documentation  ; j'ai connecté une antenne adaptée 433 sur CH0 et je lis en jaune la réponse sur un diagramme de Smith.
+Très bizarre cet appareil sans documentation  ; je déplace le curseur sur le diagramme de Smith de gauche à droite ; j'ai connecté une antenne adaptée 433 sur CH0 et je lis sur la ligne jaune la réponse avec un creux d'impédance vers 50 ohms .
 
-
-NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données, des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles
+"NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données, des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles". 
 
 # Test antenne
 
