@@ -2,9 +2,21 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 <img width="788" height="595" alt="image" src="https://github.com/user-attachments/assets/846c8c8a-fd73-42a8-a8d2-0f7d24762096" />
 
-Très bizarre cet appareil sans documentation  ; je déplace le curseur sur le diagramme de Smith de gauche à droite ; j'ai connecté une antenne adaptée 433 sur CH0 et je lis sur la ligne jaune la réponse avec un creux d'impédance vers 50 ohms .
+Très bizarre cet appareil sans documentation  ; je déplace le curseur sur le diagramme de Smith de gauche à droite ; j'ai connecté une antenne adaptée 433 sur CH0 et je lis sur la ligne jaune la réponse avec un creux d'impédance vers 50 ohms ; très pratique pour régler  une antenne non accordée 
 
 "NanoVNA Saver est un logiciel multiplateforme qui relie un NanoVNA à un ordinateur pour afficher et analyser les mesures, effectuer des balayages plus détaillés et enregistrer les données, des graphiques Smith, phase et ROS, des marqueurs et une fonction TDR pour mesurer des câbles". 
+
+# longueur de cable
+
+un cable cassé ? grace à l'analyse TDR, je sais ou s'est pordui la fracture ; j'evoie une impulsion, le signal est renvoyé au niveau de la fracture par réflexion, et j'analyse le signal reçu 
+
+<img width="767" height="568" alt="image" src="https://github.com/user-attachments/assets/0f1f7c8b-b8fb-458e-af37-40eb9833102e" />
+
+## TDR
+
+Le NanoVNA peut fonctionner en réflectomètre temporel (TDR) pour estimer la longueur d’un câble coaxial et repérer des défauts ou discontinuités
+
+source https://www.gunthard-kraus.de/fertig_NanoVNA/English/NanoVNA%20H2_English.pdf
 
 # Test antenne
 
