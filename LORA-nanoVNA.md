@@ -10,8 +10,9 @@ Si je raccorde High et Low tous les tests réussissent
 
 <img width="352" height="392" alt="image" src="https://github.com/user-attachments/assets/8cbda6d1-5117-4e48-bc9e-4628a585dfa7" />
 
+# Analyse vectorielle 
 
-NanoVNA
+NanoVNA donne l'impédance ( partie réelle et imaginaire ) 
 
 <img width="788" height="595" alt="image" src="https://github.com/user-attachments/assets/846c8c8a-fd73-42a8-a8d2-0f7d24762096" />
 
