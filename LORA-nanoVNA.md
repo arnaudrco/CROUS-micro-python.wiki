@@ -1,5 +1,18 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Analyse de spectre
+
+L'autotest du TinySA plante  
+
+<img width="759" height="582" alt="image" src="https://github.com/user-attachments/assets/6f0df69e-d2f0-4e16-ac74-e16fd56bd236" />
+
+Si je raccorde High et Low tous les tests réussissent
+
+<img width="352" height="392" alt="image" src="https://github.com/user-attachments/assets/8cbda6d1-5117-4e48-bc9e-4628a585dfa7" />
+
+
+NanoVNA
+
 <img width="788" height="595" alt="image" src="https://github.com/user-attachments/assets/846c8c8a-fd73-42a8-a8d2-0f7d24762096" />
 
 Très bizarre cet appareil sans documentation  ; je déplace le curseur sur le diagramme de Smith de gauche à droite ; j'ai connecté une antenne adaptée 433 sur CH0 et je lis sur la ligne jaune la réponse avec un creux d'impédance vers 50 ohms ; très pratique pour régler  une antenne non accordée 
