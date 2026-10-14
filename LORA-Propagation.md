@@ -162,6 +162,9 @@ reportage sur Arte https://youtube.com/watch?v=UTWrq_nS56A
 
 <img width="807" height="405" alt="image" src="https://github.com/user-attachments/assets/e25ddfd1-6a58-4ad6-a2c5-17133b152627" />
 
+# Liens
+
+* [Banc de test](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-nanoVNA)
 
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
