@@ -174,7 +174,8 @@ reportage sur Arte https://youtube.com/watch?v=UTWrq_nS56A
 
 # Liens
 
-* [Banc de test](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-nanoVNA)
+* [Banc de test](https://github.com/arnaudrco/exemples/wiki/Banc-de-test)
+* [Banc de test LORA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-nanoVNA)
 
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
