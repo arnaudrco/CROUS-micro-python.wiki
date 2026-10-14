@@ -2,6 +2,16 @@
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# Troposphere
+
+<img width="807" height="554" alt="image" src="https://github.com/user-attachments/assets/e59608cc-cb47-4ffb-9f68-a047275b9932" />
+
+La propagation est caprieuse ; comme la météo, il existe des prévisions ; pour suivre la propagation troposphérique (ducting) au-dessus de l’Île-de-France, consultez la carte de DMR75 
+
+<img width="672" height="548" alt="image" src="https://github.com/user-attachments/assets/1a5f6384-cc9f-412d-bce1-d573f3a22270" />
+
+Source https://dmr75.fr/tropo/  
+
 # Fabriquer son antenne
 
 <img width="602" height="447" alt="image" src="https://github.com/user-attachments/assets/e037b935-c41b-483a-aec7-5dcefe911c8b" />
