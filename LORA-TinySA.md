@@ -32,7 +32,7 @@ Pour commencer, choisissez une plage assez large, puis réduisez-la autour du si
 
 <img width="832" height="423" alt="image" src="https://github.com/user-attachments/assets/ec880053-6db2-4f95-82eb-946366f1fd7c" />
 
-sdr
+[rtl-sdr](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Propagation#outils-rtl-sdr)
 
 <img width="1024" height="925" alt="image" src="https://github.com/user-attachments/assets/559dd563-a3fc-41ad-8b90-99887cdf31ee" />
 
@@ -55,6 +55,9 @@ Si je raccorde High et Low tous les tests réussissent
 https://dfu.tinydevices.org/tinySA/DFU/tinySA_Firmware_Update_STM32CubeProgrammer.pdf
 
 # Liens 
+
+* [rtl-sdr](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Propagation#outils-rtl-sdr)
+* [nanoVNA](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-nanoVNA)
 
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
