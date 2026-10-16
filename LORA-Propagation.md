@@ -2,6 +2,14 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# Outils pour réseau
+
+Comment mesurer efficacement les antennes ? il est simple d'avoir l'impédance de son antenne avec les diagrammes de [Smith](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-nanoVNA#test-antenne) ; LORA fournit aussi des indications sur la propagation avec RSSI et SNR ; pour Paris j'utilise analyzer 
+
+<img width="839" height="639" alt="image" src="https://github.com/user-attachments/assets/6b5b5b35-360a-45d8-b0f1-840a7bda5e52" />
+
+Source https://analyzer.meshcore.paris/#/map
+
 # Troposphere
 
 <img width="807" height="554" alt="image" src="https://github.com/user-attachments/assets/e59608cc-cb47-4ffb-9f68-a047275b9932" />
