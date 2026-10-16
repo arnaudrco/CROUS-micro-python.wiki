@@ -22,9 +22,9 @@ Source https://fr.manuals.plus/tinysa/100khz-960mhz-spectrum-analyzer-manual
 Dans le mode Spectrum Analyzer :
 
 * Réglez une fréquence de début et une fréquence de fin, ou le centre et le span (la largeur de la plage observée).
-*     Lancez le balayage.
-*     Repérez les pics à l’écran : un pic correspond à un signal détecté à cette fréquence.
-*     Placez un marqueur sur un pic pour lire sa fréquence et, selon le modèle et le réglage, son niveau approximatif.
+* Lancez le balayage.
+* Repérez les pics à l’écran : un pic correspond à un signal détecté à cette fréquence.
+* Placez un marqueur sur un pic pour lire sa fréquence et, selon le modèle et le réglage, son niveau approximatif.
 
 Pour commencer, choisissez une plage assez large, puis réduisez-la autour du signal recherché. Une plage plus étroite facilite l’observation des détails.
 
