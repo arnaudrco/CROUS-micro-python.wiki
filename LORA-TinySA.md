@@ -1,21 +1,22 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
-Spécifications du mode d'entrée élevé :
+High input mode spec:
+* Input frequency range from 240MHz to 960MHz
+* As there is no input bandfilter strong signals outside the 240MHz to 960MHz range can cause distortion of the in band signals
+* Absolute maximum input level without attenuation of +10dBm
+* Input Intercept Point of third order modulation products (IIP3) of -5dBm
+* 1dB compression point at -6dBm with 0dB attenuation
+* Power detector resolution of 0.5dB and linearity versus frequency of +/-1dB
+* Absolute power level accuracy after power level calibration of +/- 1dB
+* Lowest discernible signal using a resolution bandwidth of 30kHz of -115dBm
+* Frequency accuracy equal to the selected resolution bandwidth
+* Spur free dynamic range when using a 30kHz resolution bandwidth of 50dB
+* Selectable (automatic and manual) resolution filters of 3, 10, 30, 100, 300 and 600kHz
+* Optional 25dB to 40dB frequency dependent input attenuator. The power level error with this attenuator activated increases to +/- 15dB
+* On screen resolution of 145 or 290 measurement points.
+* Scanning speed of over 1000 points/second using largest resolution filters.
+* Automatic optimization of actual scanning points to ensure coverage of the whole scan range regardless of the chosen resolution bandwidth
 
-* Plage de fréquence d'entrée de 240 MHz à 960 MHz Comme il n'y a pas de filtre de bande d'entrée, les signaux forts en dehors de la plage de 240 MHz à 960 MHz peuvent provoquer une distorsion des signaux dans la bande
-*     Niveau d'entrée maximal absolu sans atténuation de +10 dBm
-*     Point d'interception d'entrée des produits de modulation du troisième ordre (IIP3) de -5 dBm
-*     Point de compression de 1 dB à -6 dBm avec atténuation de 0 dB
-*     Résolution du détecteur de puissance de 0.5 dB et linéarité par rapport à la fréquence de +/- 1 dB
-*     Précision absolue du niveau de puissance après étalonnage du niveau de puissance de +/- 1 dB
-*     Signal le plus faible discernable en utilisant une bande passante de résolution de 30 kHz de -115 dBm
-*     Précision de fréquence égale à la bande passante de résolution sélectionnée
-*     Plage dynamique sans parasites lors de l'utilisation d'une bande passante de résolution de 30 kHz de 50 dB
-*     Filtres de résolution sélectionnables (automatiques et manuels) de 3, 10, 30, 100, 300 et 600 kHz
-*     Atténuateur d'entrée optionnel dépendant de la fréquence de 25 à 40 dB. L'erreur de niveau de puissance avec cet atténuateur activé atteint +/- 15 dB.
-*     Résolution à l'écran de 145 ou 290 points de mesure.
-*     Vitesse de numérisation de plus de 1000 points/seconde en utilisant les filtres de plus grande résolution.
-*     Optimisation automatique des points de numérisation réels pour garantir la couverture de toute la plage de numérisation, quelle que soit la bande passante de résolution choisie
 
 
 # Analyse de spectre
