@@ -1,5 +1,35 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# Passer de low a high 
+
+Je dois faire manuellement le passage entre les 2 entrées
+
+*Méthode rapide :*
+
+1.  Tu branches ton antenne/câble sur la prise du haut marquée *HIGH* (celle du bas c'est LOW)
+2.  Sur le tinySA, clic sur la molette (ou appui sur `MENU`)
+3.  `Mode` -> `High input`
+
+C'est tout. L'écran passe en fond rouge/orange pour te prévenir que tu es en HIGH.
+
+Pour repasser en LOW :
+`MENU` > `Mode` > `Low input` + tu rebranches sur la prise LOW.
+
+---
+
+*Notes importantes :*
+
+- *tinySA normal :* LOW = 0.1 à 350 MHz / HIGH = 240 à 960 MHz
+- *tinySA Ultra :* LOW = 0.1 à 800 MHz / HIGH = 800 MHz à 6 GHz. Sur l'Ultra tu as 4 modes dans `MODE`: `LOW IN`, `HIGH IN`, `LOW OUT`, `HIGH OUT`.
+
+- En HIGH, il est beaucoup plus fragile : *max 0 dBm / 10mW*. Ne mets jamais un émetteur direct sans atténuateur, tu le crames. En LOW tu peux monter à +10 dBm.
+
+- Si tu restes en `Low input` mais branché en HIGH, tu n'auras rien à l'écran. Et inversement.
+
+Si ton firmware est récent, tu as aussi le mode `AUTO` dans `Mode` qui essaye de deviner, mais je te déconseille, il se trompe souvent. Reste en manuel.
+
+Tu as un tinySA normal ou un Ultra ?
+
 # Documentation commerciale 
 
 High input mode spec:
