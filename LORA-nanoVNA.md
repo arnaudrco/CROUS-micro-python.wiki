@@ -24,6 +24,12 @@ source https://www.gunthard-kraus.de/fertig_NanoVNA/English/NanoVNA%20H2_English
 
 # Test antenne
 
+## mesure d'impédance
+
+l'impédance est complexe au sens mathématique ; une résistance se mesure sur l'axe central des abcisses
+
+<img width="688" height="428" alt="image" src="https://github.com/user-attachments/assets/8db453b2-e8ef-4a72-91b5-5f68289a26ed" />
+
 avec un simple fil
 
 <img width="321" height="274" alt="image" src="https://github.com/user-attachments/assets/78a338f7-9008-4b89-ac0d-a6ccbdac481a" />
