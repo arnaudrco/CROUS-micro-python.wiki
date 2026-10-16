@@ -180,6 +180,7 @@ reportage sur Arte https://youtube.com/watch?v=UTWrq_nS56A
 LORA
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
 * [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [Meshcore](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore)
 * [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
 * [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
 
