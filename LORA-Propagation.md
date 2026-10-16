@@ -4,7 +4,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Outils pour réseau
 
-Comment mesurer efficacement les antennes ? il est simple d'avoir l'impédance de son antenne avec les diagrammes de [Smith](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-nanoVNA#test-antenne) ; LORA fournit aussi des indications sur la propagation avec RSSI et SNR ; pour Paris j'utilise analyzer 
+Comment mesurer efficacement les antennes ? il est simple d'avoir l'impédance de son antenne avec les diagrammes de [Smith](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-nanoVNA#test-antenne) ; LORA fournit aussi des indications sur la propagation avec RSSI et SNR ; pour Paris j'utilise [analyzer](https://analyzer.meshcore.paris/#/map) 
 
 <img width="839" height="639" alt="image" src="https://github.com/user-attachments/assets/6b5b5b35-360a-45d8-b0f1-840a7bda5e52" />
 
