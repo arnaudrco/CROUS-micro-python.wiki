@@ -1,5 +1,22 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+High input :
+* Input frequency range from 240MHz to 960MHz
+* As there is no input bandfilter strong signals outside the 240MHz to 960MHz range can cause distortion of the in band signals
+* Absolute maximum input level without attenuation of +10dBm
+* Input Intercept Point of third order modulation products (IIP3) of -5dBm
+* 1dB compression point at -6dBm with 0dB attenuation
+* Power detector resolution of 0.5dB and linearity versus frequency of +/-1dB
+* Absolute power level accuracy after power level calibration of +/- 1dB
+* Lowest discernible signal using a resolution bandwidth of 30kHz of -115dBm
+* Frequency accuracy equal to the selected resolution bandwidth
+* Spur free dynamic range when using a 30kHz resolution bandwidth of 50dB
+* Selectable (automatic and manual) resolution filters of 3, 10, 30, 100, 300 and 600kHz
+* Optional 25dB to 40dB frequency dependent input attenuator. The power level error with this attenuator activated increases to +/- 15dB
+* On screen resolution of 145 or 290 measurement points.
+* Scanning speed of over 1000 points/second using largest resolution filters.
+* Automatic optimization of actual scanning points to ensure coverage of the whole scan range regardless of the chosen resolution bandwidth
+
 
 # Analyse de spectre
 
