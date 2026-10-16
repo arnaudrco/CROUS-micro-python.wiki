@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Passer de low a high 
 
-Je dois faire manuellement le passage entre les 2 entrées
+Je dois faire manuellement le passage entre les 2 entrées ; réponse IA
 
 *Méthode rapide :*
 
@@ -25,10 +25,6 @@ Pour repasser en LOW :
 - En HIGH, il est beaucoup plus fragile : *max 0 dBm / 10mW*. Ne mets jamais un émetteur direct sans atténuateur, tu le crames. En LOW tu peux monter à +10 dBm.
 
 - Si tu restes en `Low input` mais branché en HIGH, tu n'auras rien à l'écran. Et inversement.
-
-Si ton firmware est récent, tu as aussi le mode `AUTO` dans `Mode` qui essaye de deviner, mais je te déconseille, il se trompe souvent. Reste en manuel.
-
-Tu as un tinySA normal ou un Ultra ?
 
 # Documentation commerciale 
 
