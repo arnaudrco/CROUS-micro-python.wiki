@@ -63,6 +63,8 @@ Pour commencer, choisissez une plage assez large, puis réduisez-la autour du si
 
 ## comparaison avec SDR
 
+Ce qui est bien avec TinySA , c'est voir le signal comme sur un oscilloscope très performant sans passer par un PC et mesurer la puissance 
+
 <img width="832" height="423" alt="image" src="https://github.com/user-attachments/assets/ec880053-6db2-4f95-82eb-946366f1fd7c" />
 
 [rtl-sdr](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Propagation#outils-rtl-sdr)
