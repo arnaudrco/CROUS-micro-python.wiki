@@ -11,3 +11,20 @@ Carte wsprnet
 Carte depuis Toulon
 
 <img width="307" height="275" alt="image" src="https://github.com/user-attachments/assets/a0f89f6b-237a-43c3-8bf8-a9e620ce5dd0" />
+
+
+# Liens
+
+* [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
+* [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros)  
+* [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages 
+* [frugal](https://github.com/arnaudrco/exemples/wiki/LORA-frugal)  
+
+Comprendre les composants
+* [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) 
+* [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband)
+* [stm32](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-STM32)
+* [NRF52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840)
+* [SX1262](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-SX1262)
+* [LCD12864](https://github.com/arnaudrco/CROUS-micro-python/wiki/Affichage-LCD12864)
+* [LLCC68](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-LLCC68)
