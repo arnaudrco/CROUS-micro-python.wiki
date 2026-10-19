@@ -4,7 +4,7 @@ En radioamateur, "Weak Signal Propagation Reporter", pour la propagation des sig
 
 Source https://f4imj.fr/wspr-digimode/
 
-Carte 
+Carte wsprnet
 
 <img width="658" height="552" alt="image" src="https://github.com/user-attachments/assets/f93d42b3-3fc7-4641-a812-91fbb68bb645" />
 
