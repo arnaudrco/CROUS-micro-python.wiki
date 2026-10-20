@@ -2,7 +2,9 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
-# puit canadien
+# puits canadien
+
+Qustion de Philippe : contrôle d'un ventilateur en fonction de la température et/ou de l'hygrométrie. L'idée est d'utiliser un puits canadien sous-dimensionné au mieux : le dispositif couperait en intersaison selon des seuils haut et bas de température et d'hygrométrie. J'ai la possibilité de commencer avec un Raspberry mais je cherche une solution plus légère avec un ESP32? ou plus intégrée comme une solution à base de modules Shelly. 
 
 <img width="677" height="421" alt="image" src="https://github.com/user-attachments/assets/9b141cfe-a4cb-46e0-abad-5270c71c4a4a" />
 
