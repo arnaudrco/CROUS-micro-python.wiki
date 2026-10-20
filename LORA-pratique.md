@@ -8,6 +8,13 @@ Qustion de Philippe : contrôle d'un ventilateur en fonction de la température 
 
 <img width="677" height="421" alt="image" src="https://github.com/user-attachments/assets/9b141cfe-a4cb-46e0-abad-5270c71c4a4a" />
 
+Pour commander à distance le ventilateur d'un puits canadien, il est recommandé d'installer un système automatique piloté par un thermostat extérieur, permettant de réguler l'entrée d'air et d'optimiser le rafraîchissement selon les conditions climatiques
+
+* Marche/arrêt à distance : un relais connecté commande l’alimentation du ventilateur depuis une application ou une interface domotique.
+* Réglage de la vitesse : possible seulement si le moteur le permet. Un variateur ordinaire n’est pas compatible avec tous les ventilateurs ; il faut vérifier le type de moteur et les indications du fabricant.
+* Commande automatique : des sondes de température, et éventuellement d’humidité ou de CO₂, déclenchent ou arrêtent la ventilation selon des seuils définis.
+* Commande manuelle à distance : elle peut compléter l’automatisme, par exemple avec les modes « Auto », « Marche forcée » et « Arrêt ».
+
 Source https://www.reno-info-maison.com/puits-canadien-interet-et-prix-_r_32_a_713.html
 
 # balise connectée pour pression, humidité et température
