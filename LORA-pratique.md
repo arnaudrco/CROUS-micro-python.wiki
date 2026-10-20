@@ -17,6 +17,16 @@ Pour commander à distance le ventilateur d'un puits canadien, il est recommand�
 
 Source https://www.reno-info-maison.com/puits-canadien-interet-et-prix-_r_32_a_713.html
 
+## fonctionnement été/hiver
+
+<img width="386" height="268" alt="image" src="https://github.com/user-attachments/assets/a6601de1-21c9-4fe1-9ef2-ff81606badfb" />
+
+En été, le sol étant plus frais que l’air extérieur, et le puits permet de rafraîchir le logement. Tandis qu’en hiver, l’air contenu dans les tuyaux (enterrés dans le sol) est plus chaud que l’air ambiant, ce qui contribue à réchauffer l’habitation. En effet, la température du sol à une profondeur de 2 m est d’environ 15° en été et 5° en hiver (mais elle peut varier considérablement en fonction du climat)
+
+<img width="456" height="324" alt="image" src="https://github.com/user-attachments/assets/99cf0a8e-7cbb-4294-8d50-84dd8106bd69" />
+
+source https://www.toutvert.fr/puits-canadien
+
 # balise connectée pour pression, humidité et température
 
 [READ-ME](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
