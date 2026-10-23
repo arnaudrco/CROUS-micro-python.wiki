@@ -65,6 +65,8 @@ pour installer le logiciel NanoVNA-Saver
 
 <img width="442" height="176" alt="image" src="https://github.com/user-attachments/assets/f02ab43b-13ba-48a9-b712-413da14e7f43" />
 
+    NanoVNASaver
+
 pour installer Qt
 
     sudo apt update
