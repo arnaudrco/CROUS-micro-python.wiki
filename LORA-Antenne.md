@@ -17,15 +17,6 @@ Souvent associé au NanoVNA dans les ateliers radio, le tinySA (Spectrum Analyze
 
     À quoi ça sert ? Contrairement au NanoVNA qui injecte un signal pour tester un composant, le tinySA écoute l'environnement. Il sert à visualiser les signaux radio ambiants, détecter les interférences et analyser la puissance d'un émetteur.
 
-Résumé des différences pour vos antennes
-Appareil Fonction principale pour l'antenne Ce qu'il mesure
-NanoVNA Régler et accorder la géométrie de l'antenne. Le SWR (ROS), l'impédance (50 Ohms), la résonance.
-tinySA Observer les performances en émission réelle. La puissance du signal émis, les fréquences parasites.
-Si vous cherchez à fabriquer ou optimiser une antenne (par exemple pour du 433 MHz, du 868 MHz ou du Wi-Fi), le NanoVNA est l'outil qu'il vous faut. Pensez à toujours effectuer une calibration (Open, Short, Load) avec les bouchons fournis avant de faire vos mesures.
-YouTube·S. P. +4
-Souhaitez-vous de l'aide pour choisir un modèle de NanoVNA ou pour comprendre comment mesurer le SWR d'une antenne spécifique ?
-Les réponses de l'IA peuvent contenir des erreurs. En savoir plus
-Pour comparer deux antennes 868 MHz en puissance (c'est-à-dire comparer leur gain ou leur efficacité à émettre/recevoir) avec un tinySA, vous ne devez surtout pas brancher un émetteur directement sur l'appareil sous peine de le griller. La méthode la plus simple et la plus sûre est de faire un test de réception comparative "dans l'air" (Over-The-Air).
 
 Voici la méthode pas à pas pour y parvenir :
 Le matériel requis
