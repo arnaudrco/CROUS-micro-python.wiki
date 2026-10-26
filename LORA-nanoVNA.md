@@ -2,7 +2,7 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # NanoVNA Plus
 
-pour aller jusqu'à 2.7 GHz
+pour aller jusqu'à 2.7 GHz ; test d'une antenne 868 MHz ( tracé jaune )
 
 <img width="1094" height="741" alt="image" src="https://github.com/user-attachments/assets/32c715af-a5ba-44a8-aafe-3590f06313aa" />
 
