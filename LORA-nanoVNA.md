@@ -1,5 +1,12 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+# NanoVNA Plus
+
+pour aller jusqu'à 2.7 GHz
+
+<img width="1094" height="741" alt="image" src="https://github.com/user-attachments/assets/32c715af-a5ba-44a8-aafe-3590f06313aa" />
+
+
 # Analyse vectorielle 
 
 NanoVNA donne l'impédance ( partie réelle et imaginaire ) 
