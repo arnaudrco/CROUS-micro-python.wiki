@@ -10,9 +10,9 @@ Il faut étalonner, passer le "mode input" de low a high,  régler la bande d'an
 <img width="887" height="700" alt="image" src="https://github.com/user-attachments/assets/72b29f22-2dc2-4319-a6be-0e8d14d9c695" />
 
 
-# Passer de low a high 
+#  Lecture des fréquences avec TinySA 
 
-Je dois faire manuellement le passage entre les 2 entrées ; réponse IA
+Passer de low a high : je dois faire manuellement le passage entre les 2 entrées ; réponse IA
 
 *Méthode rapide :*
 
