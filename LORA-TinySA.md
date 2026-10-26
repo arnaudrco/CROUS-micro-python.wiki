@@ -4,13 +4,12 @@ Comment savoir ce qui est envoyé sur les ondes ? Pendant les manifestations du 
 
 <img width="376" height="501" alt="image" src="https://github.com/user-attachments/assets/bb7a45f5-5b5e-4093-9ae2-378536638a19" />
 
+#  Lecture des fréquences avec TinySA 
 
 Il faut étalonner, passer le "mode input" de low a high,  régler la bande d'analyse de 869 à 870 MHz, et je vois fonctionner LORA en mode Meshcore , le pic est presque sur 869,618 MHz
 
 <img width="887" height="700" alt="image" src="https://github.com/user-attachments/assets/72b29f22-2dc2-4319-a6be-0e8d14d9c695" />
 
-
-#  Lecture des fréquences avec TinySA 
 
 Passer de low a high : je dois faire manuellement le passage entre les 2 entrées ; réponse IA
 
