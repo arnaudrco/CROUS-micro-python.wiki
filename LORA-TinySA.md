@@ -1,5 +1,10 @@
 Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki)  [jouets](https://github.com/anumby-source/jouets/wiki) [developpement](https://github.com/anumby-source/developpement-voiture/wiki) [raspberry](https://github.com/anumby-source/raspberry-pico/wiki) [Blog](https://www.repaircafe-orsay.org/category/blog/)
 
+Comment savoir ce qui est envoyé sur les ondes ? Pendant les manifestations du 17 octobre 2026, des communications passaient en 430 MHz 
+
+<img width="376" height="501" alt="image" src="https://github.com/user-attachments/assets/bb7a45f5-5b5e-4093-9ae2-378536638a19" />
+
+
 Il faut étalonner, passer le "mode input" de low a high,  régler la bande d'analyse de 869 à 870 MHz, et je vois fonctionner LORA en mode Meshcore , le pic est presque sur 869,618 MHz
 
 <img width="887" height="700" alt="image" src="https://github.com/user-attachments/assets/72b29f22-2dc2-4319-a6be-0e8d14d9c695" />
