@@ -93,6 +93,75 @@ Si je raccorde High et Low tous les tests réussissent
 
 https://dfu.tinydevices.org/tinySA/DFU/tinySA_Firmware_Update_STM32CubeProgrammer.pdf
 
+# Mode d'emploi
+
+
+Pour analyser précisément vos trames MeshCore LoRa en France sur la fréquence exacte de 869,618 MHz (canal privilégié avec SF8, CR8 et une bande passante de 62,5 kHz), votre tinySA est redoutable. Comme le LoRa émet par impulsions très courtes (bursts), un réglage standard de l'appareil ne vous montrera rien. [1] (https://rf-market.fr/blogs/135_guide-meshcore.html)
+Pour capturer et mesurer vos nœuds MeshCore (Heltec V3, Lilygo T-Deck, etc.), appliquez la configuration chirurgicale suivante : [1] (https://rf-market.fr/blogs/135_guide-meshcore.html)
+
+1. Le réglage "Chasse au LoRa" sur le tinySA
+
+Pour zoomer sur le signal sans rater les paquets éphémères, configurez vos menus ainsi :
+• FREQUENCY :
+ • CENTER : 869.618 MHz (la fréquence nominale du preset France).
+ • SPAN : 500 kHz (permet de bien voir la forme de la modulation chirps de 62,5 kHz et les bruits adjacents). [1] (https://rf-market.fr/blogs/135_guide-meshcore.html), [2] (https://groups.io/g/tinysa/topic/settings_for_measure_lora/111700313)
+• TRACE :
+ • Sélectionnez une trace (ex: Trace 1) et activez le mode MAX HOLD.
+ • Pourquoi ? Le LoRa émet par impulsions. Le mode MAX HOLD va "garder en mémoire" le sommet de chaque impulsion. Après quelques transmissions MeshCore, vous verrez se dessiner la signature spectrale parfaite (un rectangle plat très net de la largeur de votre bande passante). [1] (https://groups.io/g/tinysa/topic/settings_for_measure_lora/111700313)
+• DISPLAY :
+ • Activez le mode WATERFALL (spectrogramme défilant). C'est l'outil ultime pour le MeshCore : il vous permet de voir l'historique des trames sous forme de lignes lumineuses qui descendent sur l'écran, ce qui permet de mesurer visuellement le Duty Cycle (temps d'occupation du canal). [1] (https://rf-market.fr/blogs/148_meshcore-le-guide-complet-pour-debutants.html), [2] (https://tinysa.org/wiki/pmwiki.php?n=Main.MenuTree), [3] (https://www.localmesh.nl/en/meshcore-performance-tuning/)
+
+2. Pièges et précautions : Attention à la casse ! ⚠️
+
+• Ne connectez JAMAIS votre nœud LoRa en direct sur le tinySA avec un câble, à moins d'utiliser un atténuateur RF d'au moins 20 dB ou 30 dB. Les modules LoRa crachent généralement jusqu'à +22 dBm (160 mW). Or, l'entrée du tinySA (Basic ou Ultra) tolère au maximum +6 dBm à +10 dBm. Sans atténuateur, vous allez griller instantanément le mélangeur d'entrée de votre tinySA. [1] (https://www.passion-radio.fr/index.php?controller=attachment&id_attachment=1234), [2] (https://tinysa.org/wiki/pmwiki.php?n=Main.FirstUse)
+• La méthode sûre (Over-The-Air) : Vissez la petite antenne fouet fournie sur le tinySA. Placez votre nœud MeshCore à 1 ou 2 mètres de distance et lancez un ping ou un message de télémétrie. C'est amplement suffisant pour capturer le signal proprement. [1] (https://www.localmesh.nl/en/meshcore-performance-tuning/), [2] (https://tinysa.org/wiki/pmwiki.php?n=Main.FirstUse)
+
+3. Les documentations indispensables à télécharger
+
+Pour vous accompagner pas à pas sur le terrain, téléchargez ces documents de référence :
+• Le manuel complet en français : Traduit par la communauté, le Guide utilisateur TinySA en français par Kurt (OZ7OU) est disponible en téléchargement direct chez Passion Radio. Il détaille parfaitement l'usage des marqueurs de mesure. [1] (https://www.passion-radio.fr/appareils-mesure-rf/tiny-sa-1075.html), [2] (https://tinysa.org/wiki/pmwiki.php?n=Main.MenuTree)
+• Pour la version Ultra (si vous l'avez) : Le Manuel TinySA Ultra en français (PDF) explique comment utiliser le grand écran et le bouton rotatif pour analyser les signaux UHF complexes. [1] (https://www.researchgate.net/publication/392472598_tinySA_ULTRA_Spectrum_Analyzer_User_Guide), [2] (https://www.passion-radio.fr/index.php?controller=attachment&id_attachment=1234)
+• L'arborescence des menus : Pour retrouver instantanément où se cachent le Max Hold ou le Waterfall, gardez sous les yeux le Tableau de structure des menus TinySA. [1] (https://www.passion-radio.fr/index.php?controller=attachment&id_attachment=1233)
+Une fois votre profil de transmission capturé en MAX HOLD, vous pourrez placer un MARKER au centre pour vérifier que votre module ne dérive pas en fréquence et que sa puissance relative est correcte par rapport à vos autres nœuds ! [1] (https://tinysa.org/wiki/pmwiki.php?n=Main.MenuTree)
+Pour affiner l'analyse, possédez-vous le tinySA classique (petit écran) ou la version tinySA Ultra (écran 4 pouces) ? Dites-moi également si vous observez des pertes de paquets ou des problèmes de portée sur votre réseau MeshCore.
+
+
+C'est un excellent début d'utiliser le tinySA ! C'est un outil formidable pour repérer où une antenne rayonne (le pic d'émission) ou analyser la pureté d'un signal. Cependant, pour mesurer efficacement et régler une antenne, le tinySA montre ses limites car il ne mesure que la puissance brute. [1] (https://www.reddit.com/r/amateurradio/comments/lhmzoe/tinysa_or_nanovna/?tl=fr), [2] (https://www.youtube.com/watch?v=Xb5NvqfSJi4&t=2)
+Pour aller plus loin, les radioamateurs utilisent un VNA (Vector Network Analyzer), généralement le très populaire et abordable NanoVNA. [1] (https://www.youtube.com/watch?v=CPBmGfs4J8U&t=41), [2] (https://www.reddit.com/r/amateurradio/comments/lhmzoe/tinysa_or_nanovna/?tl=fr)
+Voici la documentation essentielle et la méthode pour passer à la vitesse supérieure, ainsi que les pistes pour dénicher votre "nid" de radioamateurs.
+
+1. Pourquoi le VNA est indispensable (et complémentaire au tinySA)
+
+Là où le tinySA écoute le signal ambiant, le VNA injecte son propre signal dans l'antenne pour mesurer ce qui lui revient. Il permet de mesurer : [1] (https://www.sdrstore.eu/nanovna-setup-guide-calibration-swr-smith-chart-antenna-testing/), [2] (https://www.reddit.com/r/amateurradio/comments/lhmzoe/tinysa_or_nanovna/?tl=fr)
+• Le SWR (ROS - Rapport d'Ondes Stationnaires) : Pour savoir si l'énergie est rayonnée ou si elle retourne vers l'émetteur (ce qui peut le griller). On cherche une valeur la plus proche possible de 1:1.
+• L'Impédance (Abaque de Smith) : Pour voir si votre antenne fait bien 50 Ohms (la norme en radio).
+• Le point de résonance exact : Repéré par le "creux" (dip) le plus bas sur la courbe SWR. [1] (https://www.youtube.com/watch?v=4KMBHha5y0I&t=2), [2] (https://hamanalyst.org/nanovna-guide-complet-pour-bien-demarrer-calibration-mesures-tdr/), [3] (https://www.youtube.com/watch?v=03gbJbTBORY), [4] (https://www.youtube.com/watch?v=Svyc0dAJEVY&vl=fr-FR&t=1), [5] (https://www.youtube.com/watch?v=CPBmGfs4J8U&t=41)
+
+2. Guide méthodologique pour mesurer une antenne
+
+Pour faire une mesure propre, voici la procédure standard partagée par la communauté : [1] (https://www.youtube.com/watch?v=cZ9BEub_OlI), [2] (https://ref85.r-e-f.org/wp-content/uploads/2024/02/NanoVNA_F5NDL.pdf)
+1. Définir la plage (Stimulus) : Réglez votre fréquence de départ (Start) et d'arrêt (Stop) juste autour de la bande à tester (ex: 140 MHz à 150 MHz pour la bande VHF des 2 mètres). [1] (https://www.youtube.com/watch?v=Y3ZHIe-zFi4), [2] (https://www.youtube.com/watch?v=cZ9BEub_OlI)
+2. L'étalonnage (Étape CRUCIALE) : Un VNA ment si on ne le calibre pas avec le câble qui servira à la mesure. Utilisez le kit de 3 bouchons fournis :
+ • Open (ouvert).
+ • Short (court-circuit).
+ • Load (charge fictive de 50 Ohms). [1] (https://www.youtube.com/watch?v=CPBmGfs4J8U&t=41), [2] (https://www.youtube.com/watch?v=cZ9BEub_OlI)
+3. La lecture : Connectez votre antenne sur le port CH0 (S11). Affichez la trace en format SWR. Le point le plus bas de la courbe correspond à la fréquence où l'antenne est la plus efficace. [1] (https://www.youtube.com/watch?v=CPBmGfs4J8U&t=41), [2] (https://hamanalyst.org/nanovna-guide-complet-pour-bien-demarrer-calibration-mesures-tdr/), [3] (https://www.youtube.com/watch?v=cZ9BEub_OlI)
+
+3. Les meilleures documentations en français
+
+Pour ne pas vous perdre dans les menus, voici d'excellents guides pratiques :
+• Le Guide Complet HamAnalyst : Le Guide complet du NanoVNA par HamAnalyst détaille pas à pas la calibration et la mesure de SWR. [1] (https://hamanalyst.org/nanovna-guide-complet-pour-bien-demarrer-calibration-mesures-tdr/)
+• Le PDF de référence (F5NDL) : Très épuré et parfait à imprimer, le Guide NanoVNA de F5NDL sur le Réseau des Émetteurs Français résume les configurations à appliquer. [1] (https://ref85.r-e-f.org/wp-content/uploads/2024/02/NanoVNA_F5NDL.pdf)
+• Le manuel complet traduit : Disponible chez Passion Radio, le Manuel utilisateur NanoVNA en français vous servira de dictionnaire pour l'appareil. [1] (https://www.passion-radio.fr/index.php?controller=attachment&id_attachment=490)
+
+4. Où trouver votre "nid" de Radioamateurs ? 🕊️
+
+Les radioamateurs adorent transmettre leur savoir, fabriquer des antennes ("le homebrew") et prêter du matériel de labo. Pour les trouver :
+• L'annuaire des Radioclubs du REF : L'association nationale (Réseau des Émetteurs Français) propose une carte interactive des radioclubs (cherchez l'onglet "Les Clubs" ou "Le REF dans votre département"). Il y en a forcément un près de chez vous qui se réunit le vendredi soir ou le samedi.
+• Le forum de discussion Radioamateur.org : C'est le plus gros point de rassemblement en ligne francophone. Vous pouvez poster dans la section "Antennes" ou "Mesures", la communauté y est très réactive.
+• Les salons radio (BroBro) : Si vous avez l'occasion, visitez un rassemblement local (comme Ond'Expo, Fisme, ou les puces radio régionales). C'est le paradis pour voir des démos de VNA en direct et récupérer des conseils.
+Prochaine étape : Si vous avez un budget de ~50-60€, procurez-vous un NanoVNA-H ou H4 (écran 4 pouces, plus lisible). Avec votre tinySA à côté, vous aurez un labo RF portable digne des pros ! [1] (https://museeradio.fr/wp-content/uploads/2024/12/20231214-vna-pratique_1.pdf)
+
 # Liens 
 
 * [rtl-sdr](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Propagation#outils-rtl-sdr)
