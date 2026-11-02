@@ -48,7 +48,7 @@ Dans platformio.ini ajoute ça pour forcer l’upload via STLink/DAP :ini[env:dx
 debug_tool = stlinkPuis flash avec le bouton → ou pio run -t uploadSi tu n’as pas de STLink, passe en DFU :Mets BOOT0 à 1 et resetupload_protocol = dfu4. Alternative sans STM32CubeProgrammer
 Tu peux aussi utiliser st-flash ou dfu-util mais PlatformIO cherche par défaut le CLI de ST.Commande directe si tu as le .bin :javascriptSTM32_Programmer_CLI -c port=swd -w firmware.bin 0x08000000 -v -rstEn résumé : installe STM32CubeProgrammer → ajoute .../bin au PATH → relance VSCode.
 
-<img width="1020" height="697" alt="image" src="https://github.com/user-attachments/assets/ffefedb6-1cf1-4ae9-b6b8-53699af612fa" />
+<img width="1079" height="520" alt="image" src="https://github.com/user-attachments/assets/93056bc5-3485-4bd5-b0a9-6b8480eb2beb" />
 
 # liens
 * [LORA pur](https://github.com/arnaudrco/exemples/wiki/LORA)
