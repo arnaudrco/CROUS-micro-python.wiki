@@ -8,7 +8,7 @@ afficher l'amplitude du son (rms)
 
 <img width="166" height="163" alt="image" src="https://github.com/user-attachments/assets/7e56b3a8-7373-45b7-af70-72d8b8d58120" />
 
-CODE
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/inmp-rms)
 
 # micro Bluetooth
 
