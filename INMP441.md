@@ -2,6 +2,7 @@
 
 # classification
 
+comment faire de la reconnaissance multi-locuteurs ? on peut déjà reconnaître un locuteur 
 
 ### 1. Dans Edge Impulse Studio
 
