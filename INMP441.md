@@ -1,5 +1,96 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# classification
+
+
+### 1. Dans Edge Impulse Studio
+
+Tu crées pas un projet "keyword", tu crées un projet *Audio Classification*.
+
+Tes classes :
+- `silence`
+- `bruit`
+- `locuteur_1` (toi)
+- `locuteur_2` (l'autre personne)
+- `inconnu`
+
+Il faut *au minimum 2 min par locuteur*, dans 2 pièces différentes, proche / loin du micro. Sinon le modèle apprend la pièce, pas la voix.
+
+Processing block : `MFE` + `Spectral Features`
+Learning block : `Classification (Keras)`
+
+Fenêtre : 1 seconde, c'est le meilleur compromis pour l'ESP32.
+
+### 2. Tu déploies pour ESP32
+
+`Deploy > Arduino library > Build`
+Tu récupères le .zip, tu l'installes dans Arduino IDE.
+
+### 3. Code ESP32 + INMP441
+
+C'est le code officiel `esp32_microphone_continuous` mais modifié pour l'INMP441 :
+#include <EdgeImpulse_Locuteur_inferencing.h>
+#include "driver/i2s.h"
+
+#define I2S_SD 32
+#define I2S_WS 25
+#define I2S_SCK 26
+
+// Buffer Edge Impulse
+static int16_t audio_buffer[EI_CLASSIFIER_RAW_SAMPLE_COUNT];
+static int audio_idx = 0;
+
+void setupI2S() {
+  i2s_config_t cfg = {
+    .mode = (i2s_mode_t)(I2S_MODE_MASTER | I2S_MODE_RX),
+    .sample_rate = EI_CLASSIFIER_FREQUENCY, // 16000 Hz
+    .bits_per_sample = I2S_BITS_PER_SAMPLE_32BIT,
+    .channel_format = I2S_CHANNEL_FMT_ONLY_LEFT,
+    .communication_format = I2S_COMM_FORMAT_STAND_I2S,
+    .intr_alloc_flags = 0,
+    .dma_buf_count = 8,
+    .dma_buf_len = 1024,
+    .use_apll = false
+  };
+  i2s_pin_config_t pins = {
+    .bck_io_num = I2S_SCK,
+    .ws_io_num = I2S_WS,
+    .data_out_num = I2S_PIN_NO_CHANGE,
+    .data_in_num = I2S_SD
+  };
+  i2s_driver_install(I2S_NUM_0, &cfg, 0, NULL);
+  i2s_set_pin(I2S_NUM_0, &pins);
+}
+
+void loop() {
+  // 1. On remplit le buffer avec l'INMP441
+  size_t bytes_read;
+  int32_t raw[512];
+  i2s_read(I2S_NUM_0, raw, sizeof(raw), &bytes_read, portMAX_DELAY);
+  int samples = bytes_read / 4;
+  for (int i = 0; i < samples; i++) {
+    audio_buffer[audio_idx++] = raw[i] >> 14; // 32 bits -> 16 bits
+    if (audio_idx >= EI_CLASSIFIER_RAW_SAMPLE_COUNT) {
+      audio_idx = 0;
+      // 2. On lance l'inférence
+      signal_t signal;
+      signal.total_length = EI_CLASSIFIER_RAW_SAMPLE_COUNT;
+      signal.get_data = [](size_t offset, size_t length, float *out) {
+        for (size_t i = 0; i < length; i++) out[i] = audio_buffer[offset+i];
+        return 0;
+      };
+      ei_impulse_result_t result;
+      run_classifier(&signal, &result, false);
+      // 3. Résultat
+      for (size_t i = 0; i < EI_CLASSIFIER_LABEL_COUNT; i++) {
+        if (result.classification[i].value > 0.7) {
+          Serial.printf("C'est : %s (%.0f%%)\n", result.classification[i].label, result.classification[i].value*100);
+        }
+      }
+    }
+  }
+}
+
 # Baregraph
 
 <img width="504" height="351" alt="image" src="https://github.com/user-attachments/assets/15dd341f-2e47-40a7-b184-4fe6b164ec10" />
