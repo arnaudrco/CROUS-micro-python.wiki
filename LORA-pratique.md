@@ -8,13 +8,15 @@ merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un min
 
 <img width="510" height="411" alt="image" src="https://github.com/user-attachments/assets/828ab00c-ccd2-4b7d-a4cd-72cbd67351db" />
 
-la puce sx1278 
+##  puce sx1278 
 
 <img width="357" height="272" alt="image" src="https://github.com/user-attachments/assets/eb1d064e-a63b-4247-8992-b623ad978cb0" />
 
+## puce LLCC68
 
-https://github.com/arnaudrco/CROUS-micro-python/tree/main/LORA/lora_esp32c3
+<img width="181" height="183" alt="image" src="https://github.com/user-attachments/assets/ac14ab24-c14e-4770-931b-975e97405e27" />
 
+[PCB](https://github.com/arnaudrco/CROUS-micro-python/tree/main/LORA/lora_esp32c3) 
 
 # balise connectée pour pression, humidité et température
 
