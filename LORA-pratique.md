@@ -2,6 +2,19 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+# PCB pour LORA 
+
+merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un mini esp32c3
+
+<img width="510" height="411" alt="image" src="https://github.com/user-attachments/assets/828ab00c-ccd2-4b7d-a4cd-72cbd67351db" />
+
+la puce sx1278 
+
+<img width="357" height="272" alt="image" src="https://github.com/user-attachments/assets/eb1d064e-a63b-4247-8992-b623ad978cb0" />
+
+
+https://github.com/arnaudrco/CROUS-micro-python/tree/main/LORA/lora_esp32c3
+
 
 # balise connectée pour pression, humidité et température
 
