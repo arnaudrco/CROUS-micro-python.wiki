@@ -4,7 +4,7 @@ Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arna
 
 # PCB pour LORA 
 
-merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un mini esp32c3
+merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un super mini esp32c3 avec deux versions 433 et 868 MHz
 
 <img width="510" height="411" alt="image" src="https://github.com/user-attachments/assets/828ab00c-ccd2-4b7d-a4cd-72cbd67351db" />
 
