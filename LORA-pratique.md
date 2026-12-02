@@ -16,6 +16,10 @@ merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un min
 
 <img width="181" height="183" alt="image" src="https://github.com/user-attachments/assets/ac14ab24-c14e-4770-931b-975e97405e27" />
 
+liste du matériel
+
+<img width="594" height="321" alt="image" src="https://github.com/user-attachments/assets/b821ab56-e8a8-4535-9b45-3fdacc484a33" />
+
 [PCB](https://github.com/arnaudrco/CROUS-micro-python/tree/main/LORA/lora_esp32c3) 
 
 # balise connectée pour pression, humidité et température
