@@ -22,7 +22,9 @@ liste du matériel
 
 [PCB](https://github.com/arnaudrco/CROUS-micro-python/tree/main/LORA/lora_esp32c3) 
 
-# balise connectée pour pression, humidité et température
+# balise connectée 
+
+le capteur fournit pression, humidité et température
 
 [READ-ME](https://github.com/arnaudrco/exemples/tree/main/LORA-blink)
 
