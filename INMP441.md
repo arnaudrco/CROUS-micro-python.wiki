@@ -1,5 +1,14 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
+# reconnaissance de mot clé
+
+Bonjour ESP !
+
+<img width="604" height="450" alt="image" src="https://github.com/user-attachments/assets/1c2f781d-e6e1-4930-90f4-b5451fbd7457" />
+
+
+https://github.com/espressif/esp-sr
+
 # classification
 
 comment faire de la reconnaissance multi-locuteurs ? on peut déjà reconnaître un locuteur 
