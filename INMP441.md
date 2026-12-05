@@ -8,10 +8,9 @@ Bonjour ESP !
 
 <img width="604" height="450" alt="image" src="https://github.com/user-attachments/assets/1c2f781d-e6e1-4930-90f4-b5451fbd7457" />
 
-librairie 
+librairie ESP-SR "WakeNet"
 
 <img width="534" height="369" alt="image" src="https://github.com/user-attachments/assets/63954c56-942d-4d37-900b-f463226e52a3" />
-
 
 https://github.com/espressif/esp-sr
 
