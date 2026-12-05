@@ -4,7 +4,7 @@
 
 <img width="281" height="180" alt="image" src="https://github.com/user-attachments/assets/a04c76d5-b32b-4773-8c6a-d0fc7ad637d4" />
 
-Bonjour ESP !
+Bonjour ESP ! Je réveille un appareil avec le  mot clé ; dans toutes les langues !
 
 <img width="604" height="450" alt="image" src="https://github.com/user-attachments/assets/1c2f781d-e6e1-4930-90f4-b5451fbd7457" />
 
