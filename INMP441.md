@@ -14,6 +14,10 @@ librairie ESP-SR "WakeNet"
 
 https://github.com/espressif/esp-sr
 
+déploiement
+
+<img width="832" height="637" alt="image" src="https://github.com/user-attachments/assets/248b625d-f5fb-43ed-9b90-aca4380b097d" />
+
 # classification
 
 comment faire de la reconnaissance multi-locuteurs ? on peut déjà reconnaître un locuteur 
