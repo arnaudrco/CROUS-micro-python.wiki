@@ -18,6 +18,22 @@ déploiement
 
 <img width="832" height="637" alt="image" src="https://github.com/user-attachments/assets/248b625d-f5fb-43ed-9b90-aca4380b097d" />
 
+le nuage de points
+
+<img width="464" height="277" alt="image" src="https://github.com/user-attachments/assets/b8e4140f-a0dc-402b-8866-af3091a3fc21" />
+
+https://github.com/edgeimpulse/example-standalone-inferencing-multi-impulse-arduino-esp32/tree/main
+
+### liens 
+
+Mathématiquement , nous pouvons aussi trier par une analyse par composantes principales 
+
+https://bookdown.org/evraloui/lbira2110/analyse-en-composantes-principales-acp.html
+
+<img width="759" height="517" alt="image" src="https://github.com/user-attachments/assets/b585df6e-b313-444e-bc41-ba489433a120" />
+
+[tri geometrique par K plus proches voisins ](https://github.com/arnaudrco/exemples/wiki/Cam%C3%A9l%C3%A9on)
+
 # classification
 
 comment faire de la reconnaissance multi-locuteurs ? on peut déjà reconnaître un locuteur 
