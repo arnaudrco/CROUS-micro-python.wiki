@@ -58,7 +58,7 @@ https://bookdown.org/evraloui/lbira2110/analyse-en-composantes-principales-acp.h
 
 # classification
 
-comment faire de la reconnaissance multi-locuteurs ? on peut déjà reconnaître un locuteur 
+comment faire de la reconnaissance multi-locuteurs ; on peut déjà reconnaître un locuteur ; mode d'emploi donné par IA 
 
 ### 1. Dans Edge Impulse Studio
 
