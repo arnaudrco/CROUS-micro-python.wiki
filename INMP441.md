@@ -8,6 +8,11 @@ le composant INMP441 gère une voie audio et nous pouvons en mettre 2 ( droit et
 
 <img width="353" height="349" alt="image" src="https://github.com/user-attachments/assets/3d4339e9-35be-4ce1-a01e-062ad8da72aa" />
 
+Filtrage des échos ( si haut parleur intégré )
+
+<img width="366" height="225" alt="image" src="https://github.com/user-attachments/assets/bf3e7113-0403-416b-b51d-cdebaf761cf9" />
+
+
 filtrage audio AFE
 
 <img width="813" height="424" alt="image" src="https://github.com/user-attachments/assets/eb7f62f9-b82c-4c23-ae5f-abc3fc1311cc" />
