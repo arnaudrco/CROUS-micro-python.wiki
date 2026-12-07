@@ -10,6 +10,10 @@ le composant INMP441 gère une voie audio et nous pouvons en mettre 2 ( droit et
 
 filtrage audio AFE
 
+<img width="813" height="424" alt="image" src="https://github.com/user-attachments/assets/eb7f62f9-b82c-4c23-ae5f-abc3fc1311cc" />
+
+suppression du bruit
+
 <img width="475" height="276" alt="image" src="https://github.com/user-attachments/assets/cecf2166-82e0-4a73-a609-9f41868ae5df" />
 
 
