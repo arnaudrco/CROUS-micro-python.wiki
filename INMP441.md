@@ -8,7 +8,10 @@ le composant INMP441 gère une voie audio et nous pouvons en mettre 2 ( droit et
 
 <img width="353" height="349" alt="image" src="https://github.com/user-attachments/assets/3d4339e9-35be-4ce1-a01e-062ad8da72aa" />
 
-filtrage AFE
+filtrage audio AFE
+
+<img width="475" height="276" alt="image" src="https://github.com/user-attachments/assets/cecf2166-82e0-4a73-a609-9f41868ae5df" />
+
 
 # reconnaissance de mot clé
 
