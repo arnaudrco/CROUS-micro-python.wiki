@@ -46,6 +46,8 @@ le nuage de points
 
 https://github.com/edgeimpulse/example-standalone-inferencing-multi-impulse-arduino-esp32/tree/main
 
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/tree/main/Inference-inmp)
+
 ### liens 
 
 Mathématiquement , nous pouvons aussi trier par une analyse par composantes principales 
