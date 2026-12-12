@@ -1,11 +1,21 @@
 8 dépôts github : [exemples-de-montages](https://github.com/arnaudrco/exemples/wiki) [festisol](https://github.com/arnaudrco/festisol/wiki) [CROUS-micro-python](https://github.com/arnaudrco/CROUS-micro-python/wiki) [piano](https://github.com/arnaudrco/piano-pour-adulte-debutant/wiki) [visio](https://github.com/arnaudrco/visio/wiki) anumby [jouets](https://github.com/anumby-source/jouets/wiki) [developpement-voiture](https://github.com/anumby-source/developpement-voiture/wiki)  [raspberry-pico](https://github.com/anumby-source/raspberry-pico/wiki) Blog ateliers numériques [Repair Café d'Orsay](https://www.repaircafe-orsay.org/category/blog/ateliers-numeriques-blog/) 
 
-# esp-sr
+# Test esp-sr
+
+Paramètres
+
+* Outils > Type de carte : ESP32S3 Dev Module
+* Outils > Flash Size : 16MB (128Mb) -> c'est ça qui te manquait, tu étais en 4MB
+* Outils > Partition Scheme : ESP SR 16M (3MB APP / 7MB SPIFFS / 2.9MB MODEL)
+* Outils > PSRAM : OPI PSRAM -> N16R8 = 8MB PSRAM en OPI, obligatoire
+* Outils > Flash Mode : QIO
+* Outils > Erase All Flash Before Sketch Upload : Enabled
+
 
 <img width="739" height="171" alt="image" src="https://github.com/user-attachments/assets/7b398994-bbe6-4812-80c5-f349ffa2eafc" />
 
-     Quantized wakenet9: wakeNet9_v1h24_Hi,ESP_3_0.63_0.635, tigger:v4, mode:4, p:0, (Oct 17 2025 17:48:44)
-     Quantized8 Multinet5: MN5Q8_v2_english_8_0.9_0.90, beam search:v2, (Oct 17 2025 17:48:44)
+     Quantized wakenet9: wakeNet9_v1h24_Hi,ESP_3_0.63_0.635, tigger:v4, mode:4, p:0
+     Quantized8 Multinet5: MN5Q8_v2_english_8_0.9_0.90, beam search:v2
 
 
 Il existe des micros intelligents ; nous allons fabriquer les notres ; maquette avec INMP441 avec esp32s3 
