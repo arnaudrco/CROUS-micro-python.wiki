@@ -2,8 +2,9 @@
 
 # Test esp-sr
 
-Paramètres
+Pas facile à faire fonctionner sous arduino ; voici les paramètres qui marchent
 
+* Gestionnaire de cartes > esp32 > version 3.3.11
 * Outils > Type de carte : ESP32S3 Dev Module
 * Outils > Flash Size : 16MB (128Mb) -> c'est ça qui te manquait, tu étais en 4MB
 * Outils > Partition Scheme : ESP SR 16M (3MB APP / 7MB SPIFFS / 2.9MB MODEL)
