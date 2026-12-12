@@ -2,17 +2,10 @@
 
 # esp-sr
 
-ESP-ROM:esp32s3-20210327
-Build:Mar 27 2021
-rst:0x1 (POWERON),boot:0x2b (SPI_FAST_FLASH_BOOT)
-SPIWP:0xee
-mode:DIO, clock div:1
-load:0x3fce2820,len:0x116c
-load:0x403c8700,len:0xc2c
-load:0x403cb700,len:0x3108
-entry 0x403c88b8
-MC Quantized wakenet9: wakeNet9_v1h24_Hi,ESP_3_0.63_0.635, tigger:v4, mode:4, p:0, (Oct 17 2025 17:48:44)
-Quantized8 Multinet5: MN5Q8_v2_english_8_0.9_0.90, beam search:v2, (Oct 17 2025 17:48:44)
+<img width="739" height="171" alt="image" src="https://github.com/user-attachments/assets/7b398994-bbe6-4812-80c5-f349ffa2eafc" />
+
+     Quantized wakenet9: wakeNet9_v1h24_Hi,ESP_3_0.63_0.635, tigger:v4, mode:4, p:0, (Oct 17 2025 17:48:44)
+     Quantized8 Multinet5: MN5Q8_v2_english_8_0.9_0.90, beam search:v2, (Oct 17 2025 17:48:44)
 
 
 Il existe des micros intelligents ; nous allons fabriquer les notres ; maquette avec INMP441 avec esp32s3 
