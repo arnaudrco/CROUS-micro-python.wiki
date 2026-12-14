@@ -2,6 +2,13 @@
 
 Applications pratiques de LORA ; monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique. 
 
+# Boitier pour LORA
+
+Merci Gilles pour ce superbe boitier avec batterie intégrée 18650
+
+<img width="628" height="450" alt="image" src="https://github.com/user-attachments/assets/84cbef3c-4438-4cb3-807f-1ad40e1628b5" />
+
+
 # PCB pour LORA 
 
 <img width="264" height="201" alt="image" src="https://github.com/user-attachments/assets/cc88a5b8-9bc5-4f84-8f46-41d9f29422d0" />
