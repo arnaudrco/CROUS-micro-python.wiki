@@ -2,7 +2,7 @@
 
 # Test esp-sr
 
-Pas facile à faire fonctionner sous arduino ; voici les paramètres qui marchent
+Pas facile à faire fonctionner sous arduino ; voici les paramètres 
 
 * Gestionnaire de cartes > esp32 > version 3.3.11
 * Outils > Type de carte : ESP32S3 Dev Module
@@ -34,7 +34,6 @@ Filtrage des échos ( si haut parleur intégré )
 
 <img width="366" height="225" alt="image" src="https://github.com/user-attachments/assets/bf3e7113-0403-416b-b51d-cdebaf761cf9" />
 
-
 filtrage audio AFE
 
 <img width="813" height="424" alt="image" src="https://github.com/user-attachments/assets/eb7f62f9-b82c-4c23-ae5f-abc3fc1311cc" />
@@ -42,7 +41,6 @@ filtrage audio AFE
 suppression du bruit NS
 
 <img width="475" height="276" alt="image" src="https://github.com/user-attachments/assets/cecf2166-82e0-4a73-a609-9f41868ae5df" />
-
 
 # reconnaissance de mot clé
 
