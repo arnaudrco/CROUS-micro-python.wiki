@@ -17,6 +17,9 @@ merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un sup
 
 <img width="510" height="411" alt="image" src="https://github.com/user-attachments/assets/828ab00c-ccd2-4b7d-a4cd-72cbd67351db" />
 
+[ht-ct62
+](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#meshcore-ht-ct62)
+
 ##  puce sx1278 
 
 <img width="357" height="272" alt="image" src="https://github.com/user-attachments/assets/eb1d064e-a63b-4247-8992-b623ad978cb0" />
