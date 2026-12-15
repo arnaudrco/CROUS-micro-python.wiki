@@ -2,6 +2,8 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 # Apprendre la cuisine 
 
+Apprendre a faire des crêpes pour des étudiants étrangers du campus est très amusant
+
 Marie (USA)
 
 <img width="374" height="580" alt="image" src="https://github.com/user-attachments/assets/c48583c0-d46b-4e73-bb65-a1c7bc4e41cf" />
