@@ -10,6 +10,10 @@ Pour flasher esp32c3 et sx1262
 
 <img width="989" height="611" alt="image" src="https://github.com/user-attachments/assets/b67f1e75-4551-4a84-b04c-6544bea30ad0" />
 
+Pour le module Heltec HT-CT62 (ESP32-C3 + SX1262)
+* carte « ESP32 C3 Dev Module », 
+* SPI.begin(10, 6, 7) avant radio.begin(), 
+* SX1262 radio = new Module(8, 3, 5, 4) // (NSS=8, DIO1=3, RST=5, BUSY=4). ⁠
 
 # Nouveaux boutons 
 
