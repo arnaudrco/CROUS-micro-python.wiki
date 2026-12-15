@@ -4,6 +4,9 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Meshcore HT-CT62
 
+<img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/046daa42-ce2e-429b-ae83-7408f26bd7cb" />
+
+
 Le module HT-CT62 contient esp32c3 et sx1262
 
      https://dt267.github.io/lpf-web-flasher/
