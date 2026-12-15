@@ -6,8 +6,7 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 <img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/046daa42-ce2e-429b-ae83-7408f26bd7cb" />
 
-
-Le module HT-CT62 contient esp32c3 et sx1262
+Heltec a un module spécifique. Le module HT-CT62 contient à la fois esp32c3 et sx1262 ; il se soude sur un PCB. 
 
      https://dt267.github.io/lpf-web-flasher/
 
