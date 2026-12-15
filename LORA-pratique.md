@@ -20,33 +20,6 @@ merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un sup
 [ht-ct62
 ](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Meshcore#meshcore-ht-ct62)
 
-## Python
-
-from sx1262 import SX1262
-from machine import Pin, SPI
-import time
-
-#Pins SPI (à adapter selon votre câblage ESP32-C3)
-spi = SPI(1, baudrate=2000000,
-          sck=Pin(10), mosi=Pin(7), miso=Pin(6))
-
-sx = SX1262(spi_bus=1, clk=10, mosi=7, miso=6,
-            cs=5, irq=20, rst=21, gpio=4)
-
-#Fréquence 868 MHz (bande EU), BW 125 kHz, SF 9
-sx.begin(freq=868.0, bw=125.0, sf=9, cr=7, syncWord=0x12,
-         power=14, currentLimit=60.0, preambleLength=8,
-         implicit=False, implicitLen=0xFF,
-         crcOn=True, txIq=False, rxIq=False,
-         tcxoVoltage=1.8, useRegulatorLDO=False, blocking=True)
-
-#Envoi
-sx.send(b"Hello LoRa")
-
-#Réception
-if sx.available():
-    data = sx.read()
-    print(data)   
 
 ##  puce sx1278 
 
