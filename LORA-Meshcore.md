@@ -2,7 +2,16 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
-Nouveaux boutons 
+# Meshcore 
+
+Pour flasher esp32c3 et sx1262
+
+     https://dt267.github.io/lpf-web-flasher/
+
+<img width="989" height="611" alt="image" src="https://github.com/user-attachments/assets/b67f1e75-4551-4a84-b04c-6544bea30ad0" />
+
+
+# Nouveaux boutons 
 
 <img width="704" height="655" alt="image" src="https://github.com/user-attachments/assets/91bc2a65-29ff-42c4-b8c0-9f12e733b892" />
 
