@@ -4,13 +4,13 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # Meshcore HT-CT62
 
-<img width="474" height="474" alt="image" src="https://github.com/user-attachments/assets/046daa42-ce2e-429b-ae83-7408f26bd7cb" />
+<img width="474" alt="image" src="https://github.com/user-attachments/assets/046daa42-ce2e-429b-ae83-7408f26bd7cb" />
 
 Heltec a un module spécifique. Le module HT-CT62 contient à la fois esp32c3 et sx1262 ; il se soude sur un PCB. 
 
      https://dt267.github.io/lpf-web-flasher/
 
-<img width="989" height="611" alt="image" src="https://github.com/user-attachments/assets/b67f1e75-4551-4a84-b04c-6544bea30ad0" />
+<img width="989"  alt="image" src="https://github.com/user-attachments/assets/b67f1e75-4551-4a84-b04c-6544bea30ad0" />
 
 Pour le module Heltec HT-CT62 (ESP32-C3 + SX1262)
 * carte « ESP32 C3 Dev Module », 
@@ -19,66 +19,66 @@ Pour le module Heltec HT-CT62 (ESP32-C3 + SX1262)
 
 # Nouveaux boutons 
 
-<img width="704" height="655" alt="image" src="https://github.com/user-attachments/assets/91bc2a65-29ff-42c4-b8c0-9f12e733b892" />
+<img width="704"  alt="image" src="https://github.com/user-attachments/assets/91bc2a65-29ff-42c4-b8c0-9f12e733b892" />
 
 
 enregistrement du logiciel pour Jean Pierre sur une version commerciale Heltec
 
     https://meshcore.co.uk/flasher.html
 
-<img width="1225" height="660" alt="image" src="https://github.com/user-attachments/assets/886d3c19-cdec-412a-b63a-5438dcf30031" />
+<img width="1225"  alt="image" src="https://github.com/user-attachments/assets/886d3c19-cdec-412a-b63a-5438dcf30031" />
 
 le Heltec v2 est reconnu ; en appuyant sur le bouton "user" en haut à gauche, les menus défilent 
 
-<img width="856" height="683" alt="image" src="https://github.com/user-attachments/assets/14a337a1-4996-49a4-89f6-a8c9b5c48e5c" />
+<img width="856"  alt="image" src="https://github.com/user-attachments/assets/14a337a1-4996-49a4-89f6-a8c9b5c48e5c" />
 
 merci Pascal pour la préparation de l'impression 3D sur le PCB Faketec ! 
 
-<img width="835" height="671" alt="image" src="https://github.com/user-attachments/assets/fc2d4424-b0c0-4c5b-b154-49a6d9f90920" />
+<img width="835" alt="image" src="https://github.com/user-attachments/assets/fc2d4424-b0c0-4c5b-b154-49a6d9f90920" />
 
 
 # boîtier 3D
 
 
 
-<img width="245" height="319" alt="image" src="https://github.com/user-attachments/assets/de9c3ad1-6692-45ae-ac57-030e81e840a7" />
+<img width="245"  alt="image" src="https://github.com/user-attachments/assets/de9c3ad1-6692-45ae-ac57-030e81e840a7" />
 
 [STL](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/faketec-case-model_files.zip)
 
 voici notre module à moins de 10 euros ; la consommation est extrêmement réduite avec le [nrf52840](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-NRF52840) ; les 2 puces sont standards 
 
-<img width="550" height="399" alt="image" src="https://github.com/user-attachments/assets/a0609ec0-c85d-49b2-89cd-c55de6600b83" />
+<img width="550"  alt="image" src="https://github.com/user-attachments/assets/a0609ec0-c85d-49b2-89cd-c55de6600b83" />
 
 869.618 MHz • BW = 62.5 kHz • SF = 8 • CR = 8 • Région fr
 
-<img width="715" height="600" alt="image" src="https://github.com/user-attachments/assets/bae13444-5ef9-4371-9c2b-6028f8a4ac48" />
+<img width="715"  alt="image" src="https://github.com/user-attachments/assets/bae13444-5ef9-4371-9c2b-6028f8a4ac48" />
 
 
 installation du logiciel 
 
     https://meshcore.co.uk/configurator/
 
-<img width="749" height="495" alt="image" src="https://github.com/user-attachments/assets/2f8ce860-680e-432f-8217-76a683198ac6" />
+<img width="749"  alt="image" src="https://github.com/user-attachments/assets/2f8ce860-680e-432f-8217-76a683198ac6" />
 
 envoi et réception de message EU en 869,618 MHz avec BW=62.5 KHz, SF=8, CR=8, avec l'application téléphone "meshcore" ou une connexion sur PC 
 
     https://app.meshcore.nz/
 
-<img width="497" height="589" alt="image" src="https://github.com/user-attachments/assets/5a7feb10-47ea-472b-ae09-c1c7e766da80" />
+<img width="497"  alt="image" src="https://github.com/user-attachments/assets/5a7feb10-47ea-472b-ae09-c1c7e766da80" />
 
 Construisez vous même votre répéteur LORA Meshcore ou Meshstatic avec l'impression 3D d'un boitier et un circuit PCB. Moins de 10 € !
 
-<img width="392" height="339" alt="image" src="https://github.com/user-attachments/assets/33bc4d1a-68e0-4de0-982e-1382afc9db55" />
+<img width="392"  alt="image" src="https://github.com/user-attachments/assets/33bc4d1a-68e0-4de0-982e-1382afc9db55" />
 
 fichier d'impression [STL](https://github.com/arnaudrco/exemples/blob/main/LORA-blink/Heltec%20V2%20boitier/Bottom_Test01%2B.stl)
 
-<img width="349" height="242" alt="image" src="https://github.com/user-attachments/assets/bcc7eaa9-4c30-4962-a617-854a70d7fce6" />
+<img width="349"  alt="image" src="https://github.com/user-attachments/assets/bcc7eaa9-4c30-4962-a617-854a70d7fce6" />
 
 # Module C3
 
 Sur une seule puce  C3 et LORA : HT-CT62 ESP32C3 SX1262 
 
-<img width="472" height="500" alt="image" src="https://github.com/user-attachments/assets/d29af9fd-046c-43d5-b5b5-69a15b05ec36" />
+<img width="472"  alt="image" src="https://github.com/user-attachments/assets/d29af9fd-046c-43d5-b5b5-69a15b05ec36" />
 
 https://github.com/joyel24/CheapMesh
 
@@ -88,13 +88,13 @@ pour le logiciel https://github.com/f4goh/CheapMesh/tree/main/firmware
 
 Une multitude de constructeurs 
 
-<img width="919" height="507" alt="image" src="https://github.com/user-attachments/assets/a4a77926-50ac-414a-80b9-645ab2b1a473" />
+<img width="919"  alt="image" src="https://github.com/user-attachments/assets/a4a77926-50ac-414a-80b9-645ab2b1a473" />
 
 https://meshcore.co.uk/flasher.html
 
 écran avec l'application android LIAM COTTLE 
 
-<img width="239" height="289" alt="image" src="https://github.com/user-attachments/assets/bdef9c55-1997-40a2-95b8-aec308695790" />
+<img width="239"  alt="image" src="https://github.com/user-attachments/assets/bdef9c55-1997-40a2-95b8-aec308695790" />
 
 https://github.com/meshcore-dev/meshcore
 
@@ -106,7 +106,7 @@ https://github.com/meshcore-dev/meshcore
 * Réduire la consommation avec des composants frugaux NRF, RPI0 ST7568 ...
 
 
-<img width="213" height="340" alt="image" src="https://github.com/user-attachments/assets/efc6ada5-9456-464d-adeb-ddd567b03b11" />
+<img width="213"  alt="image" src="https://github.com/user-attachments/assets/efc6ada5-9456-464d-adeb-ddd567b03b11" />
 
 # répéteur MeshCore
 
@@ -150,7 +150,7 @@ Points clés T114 en répéteur :
 
 Message de Thibault
 
-<img width="721" height="477" alt="image" src="https://github.com/user-attachments/assets/a441edf3-7b97-4536-a740-8bc79884faf8" />
+<img width="721"  alt="image" src="https://github.com/user-attachments/assets/a441edf3-7b97-4536-a740-8bc79884faf8" />
 
 
 Meshtastic a une approche sans infrastructure : les messages sont relayés par les appareils utilisés pour communiquer, donc portés par les utilisateurs. C'est complètement peer-to-peer. L'approche est pratique et viable quand les gens se rassemblent pour des évènements par exemple, mais elle a prouvé ses limites dans le contexte d'une agglomération ou d'un pays. Raisons techniques assez évidentes... Donc Meshcore prend le relais en introduisant un maillage de répéteurs, pour résoudre plusieurs problèmes. Tout en ayant un mode "dégradé" pour l'utiliser quand même en absence de couverture.
@@ -173,7 +173,7 @@ Plus pratique, avec des outils pour calculer les lignes de vue entre relais et s
 
 # références
 
-<img width="470" height="389" alt="image" src="https://github.com/user-attachments/assets/b088c4ad-c46f-47f8-b7ca-acdf6f6e6495" />
+<img width="470" alt="image" src="https://github.com/user-attachments/assets/b088c4ad-c46f-47f8-b7ca-acdf6f6e6495" />
 
 https://www.la-resilience.fr/2026/05/fabriquer-un-repeteur-territorial-meshcore/
 
