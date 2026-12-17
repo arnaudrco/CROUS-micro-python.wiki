@@ -10,9 +10,7 @@ Merci Gilles pour ce superbe boitier avec batterie intégrée 18650
 
 [STL](https://github.com/gildeb/Meshcore)
 
-https://github.com/gildeb/Meshcore
-
-<img width="482" height="310" alt="image" src="https://github.com/user-attachments/assets/6ea8b132-bca0-461c-9466-1adce384a1b5" />
+<img width="482" alt="image" src="https://github.com/user-attachments/assets/6ea8b132-bca0-461c-9466-1adce384a1b5" />
 
 
 # PCB pour LORA 
