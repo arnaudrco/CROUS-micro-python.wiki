@@ -21,13 +21,13 @@ L'ESP32-C3 n'a qu'un seul bus SPI (FSPI) — pas de choix VSPI/HSPI comme sur l'
 Ces broches ne sont pas les pins par défaut de l'IO MUX du FSPI (qui seraient GPIO 11/13/12), donc le bus passe par la GPIO matrix et la vitesse max est limitée à ~40 MHz (suffisant pour le SX1262 qui est limité à ~32 MHz).
 Si tu branches un second périphérique SPI (OLED, carte SD…), il faudra utiliser les broches restantes (GPIO 18/19 pour I²C, ou d'autres GPIO libres) via SPI1.begin() ou SPI2 selon la librairie
 
--D P_LORA_SCLK=10
--D P_LORA_MISO=6
--D P_LORA_MOSI=7
--D P_LORA_NSS=8
--D P_LORA_RESET=5
--D P_LORA_BUSY=4
--D P_LORA_DIO_1=3   
+* SCLK=10
+* MISO=6
+* MOSI=7
+* NSS=8
+* RESET=5
+* BUSY=4
+* DIO_1=3   
 
 # Nouveaux boutons 
 
