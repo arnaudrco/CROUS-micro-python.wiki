@@ -17,6 +17,18 @@ Pour le module Heltec HT-CT62 (ESP32-C3 + SX1262)
 * SPI.begin(10, 6, 7) avant radio.begin(), 
 * SX1262 radio = new Module(8, 3, 5, 4) // (NSS=8, DIO1=3, RST=5, BUSY=4). ⁠
 
+L'ESP32-C3 n'a qu'un seul bus SPI (FSPI) — pas de choix VSPI/HSPI comme sur l'ESP32 classique.
+Ces broches ne sont pas les pins par défaut de l'IO MUX du FSPI (qui seraient GPIO 11/13/12), donc le bus passe par la GPIO matrix et la vitesse max est limitée à ~40 MHz (suffisant pour le SX1262 qui est limité à ~32 MHz).
+Si tu branches un second périphérique SPI (OLED, carte SD…), il faudra utiliser les broches restantes (GPIO 18/19 pour I²C, ou d'autres GPIO libres) via SPI1.begin() ou SPI2 selon la librairie
+
+-D P_LORA_SCLK=10
+-D P_LORA_MISO=6
+-D P_LORA_MOSI=7
+-D P_LORA_NSS=8
+-D P_LORA_RESET=5
+-D P_LORA_BUSY=4
+-D P_LORA_DIO_1=3   
+
 # Nouveaux boutons 
 
 <img width="704"  alt="image" src="https://github.com/user-attachments/assets/91bc2a65-29ff-42c4-b8c0-9f12e733b892" />
