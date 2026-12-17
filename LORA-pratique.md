@@ -11,6 +11,10 @@ Merci Gilles pour ce superbe boitier avec batterie intégrée 18650
 
 # PCB pour LORA 
 
+<img width="740" height="669" alt="image" src="https://github.com/user-attachments/assets/22931645-80a7-4be6-8a79-eb2a10bb1402" />
+
+PCB généré par IA (!)
+
 <img width="264" height="201" alt="image" src="https://github.com/user-attachments/assets/cc88a5b8-9bc5-4f84-8f46-41d9f29422d0" />
 
 merci Franco pour le calcul du PCB pour un LORA simplement réalisé avec un super mini esp32c3 avec deux versions 433 et 868 MHz
