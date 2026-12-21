@@ -4,7 +4,7 @@ comment avoir un sapin de Noel sur l'écran TTGO ? nous avons des supers écrans
 
 <img width="405" height="397" alt="image" src="https://github.com/user-attachments/assets/3ea23f5e-dd53-4bc7-bae3-10efdbb33a1e" />
 
-https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python/README.md
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/Python/README.md)
 
 # Lien
 
