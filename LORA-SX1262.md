@@ -4,11 +4,15 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # XIAO
 
-SX1262 avec broche XIAO
+les couples SX1262 et esp32 ou RP2040 sans PCB ; assemblage facile sans soudure ; SX1262 avec broche XIAO
 
 <img width="536" height="503" alt="image" src="https://github.com/user-attachments/assets/265c9b7a-39f5-4f9e-85d1-266088b830ee" />
 
-processeur XIAO
+XIAO esp32s3
+
+<img width="457" height="345" alt="image" src="https://github.com/user-attachments/assets/5401618b-e733-4575-b0aa-5ac12e655446" />
+
+processeur XIAO rp2040
 
 <img width="444" height="262" alt="image" src="https://github.com/user-attachments/assets/57dcebd7-09e4-4086-b824-bfd21f3b81f0" />
 
