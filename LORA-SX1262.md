@@ -4,8 +4,15 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # XIAO
 
+SX1262 avec broche XIAO
+
+<img width="536" height="503" alt="image" src="https://github.com/user-attachments/assets/265c9b7a-39f5-4f9e-85d1-266088b830ee" />
+
+processeur XIAO
+
 <img width="444" height="262" alt="image" src="https://github.com/user-attachments/assets/57dcebd7-09e4-4086-b824-bfd21f3b81f0" />
 
+[CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
 # Tester le composant SX1262
 
