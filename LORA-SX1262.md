@@ -4,17 +4,19 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # XIAO
 
+<img width="186" alt="image" src="https://github.com/user-attachments/assets/c651af11-fe72-431f-8870-ea3472e0c606" />
+
 les couples SX1262 et esp32 ou RP2040 sans PCB ; assemblage facile sans soudure ; SX1262 avec broche XIAO
 
-<img width="536" height="503" alt="image" src="https://github.com/user-attachments/assets/265c9b7a-39f5-4f9e-85d1-266088b830ee" />
+<img width="536" alt="image" src="https://github.com/user-attachments/assets/265c9b7a-39f5-4f9e-85d1-266088b830ee" />
 
 XIAO esp32s3
 
-<img width="457" height="345" alt="image" src="https://github.com/user-attachments/assets/5401618b-e733-4575-b0aa-5ac12e655446" />
+<img width="457" " alt="image" src="https://github.com/user-attachments/assets/5401618b-e733-4575-b0aa-5ac12e655446" />
 
 processeur XIAO rp2040
 
-<img width="444" height="262" alt="image" src="https://github.com/user-attachments/assets/57dcebd7-09e4-4086-b824-bfd21f3b81f0" />
+<img width="444"  alt="image" src="https://github.com/user-attachments/assets/57dcebd7-09e4-4086-b824-bfd21f3b81f0" />
 
 [CODE](https://github.com/arnaudrco/CROUS-micro-python/blob/main/LORA/README.md)
 
