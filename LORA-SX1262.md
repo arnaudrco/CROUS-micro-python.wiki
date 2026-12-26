@@ -24,7 +24,7 @@ les couples SX1262 et esp32 ou RP2040 sans PCB ; assemblage facile sans soudure 
 
 XIAO esp32s3
 
-<img width="457" " alt="image" src="https://github.com/user-attachments/assets/5401618b-e733-4575-b0aa-5ac12e655446" />
+<img width="457" alt="image" src="https://github.com/user-attachments/assets/5401618b-e733-4575-b0aa-5ac12e655446" />
 
 processeur XIAO rp2040
 
