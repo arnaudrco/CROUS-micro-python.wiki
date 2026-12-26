@@ -2,6 +2,16 @@ Dépôts [exemples](https://github.com/arnaudrco/exemples/wiki) [festisol](https
 
 monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [programmation](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-programmable) avec [sideband](https://github.com/arnaudrco/CROUS-micro-python/wiki/LORA-Sideband), [MESHSTATIC](https://github.com/arnaudrco/exemples/wiki/LORA-pour-les-pros) ou [RETICULUM](https://github.com/arnaudrco/exemples/wiki/LORA-reticulum) demandent des niveaux croissants de calcul ; j'ai testé des montages pour des applications frugales pour faire des répéteurs ou des postes autonomes à [faible consommation](https://github.com/arnaudrco/exemples/wiki/LORA-frugal) énergétique 
 
+# sx1262 avec RP2040
+
+     https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
+
+arduino-pico (Earle Philhower) : 
+
+SPI = SPI0 sur GP2/GP3/GP4/GP5, 
+
+SPI1 = SPI1 sur GP14/GP12/GP15/GP13
+
 # XIAO
 
 <img width="186" alt="image" src="https://github.com/user-attachments/assets/c651af11-fe72-431f-8870-ea3472e0c606" />
