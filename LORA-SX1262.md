@@ -4,6 +4,10 @@ monter une radio [LORA](https://github.com/arnaudrco/exemples/wiki/LORA), avec [
 
 # sx1262 avec RP2040
 
+Raspberry Pi zero avec XIAO sx1262 avec les broches du SPI0 ; ça marche !
+
+<img width="393"  alt="image" src="https://github.com/user-attachments/assets/fa1db2e4-76d2-4614-bd09-a6a068d10f4e" />
+
      https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
 
 arduino-pico (Earle Philhower) : 
