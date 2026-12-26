@@ -10,11 +10,9 @@ Raspberry Pi zero avec XIAO sx1262 avec les broches du SPI0 ; ça marche !
 
      https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json
 
-arduino-pico (Earle Philhower) : 
+arduino-pico (Earle Philhower) et SPI = SPI0 sur GP2/GP3/GP4/GP5, 
 
-SPI = SPI0 sur GP2/GP3/GP4/GP5, 
-
-SPI1 = SPI1 sur GP14/GP12/GP15/GP13
+CODE rp2040.ino
 
 # XIAO
 
